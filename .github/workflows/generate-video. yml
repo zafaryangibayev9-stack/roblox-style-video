@@ -1,0 +1,69 @@
+
+name: RBlox Tales - Generate Video
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: rblox-tales-video
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    name: Generate Roblox Short
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
+      - name: Check generator
+        run: |
+          node --version
+          ffmpeg -version
+          test -f templates/custom_story_spec.json
+          test -f scripts/render_preview.mjs
+
+      - name: Generate Roblox video
+        run: |
+          node scripts/render_preview.mjs \
+            --spec templates/custom_story_spec.json \
+            --out-dir out/subway-demo \
+            --backend auto \
+            --style clear \
+            --force
+
+      - name: Check generated files
+        run: |
+          echo "Generated files:"
+          find out/subway-demo -type f
+          echo "Checking MP4..."
+          find out/subway-demo -type f -name "*.mp4"
+
+          if ! find out/subway-demo -type f -name "*.mp4" | grep -q .; then
+            echo "ERROR: MP4 was not generated"
+            exit 1
+          fi
+
+      - name: Upload video artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: RBlox-Tales-First-Video
+          path: out/subway-demo/
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 0
