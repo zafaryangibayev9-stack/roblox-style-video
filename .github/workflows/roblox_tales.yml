@@ -1,0 +1,48 @@
+
+name: RBlox Tales 3D Video
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: rblox-tales-3d-video
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Create Roblox 3D Video
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Blender
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y blender ffmpeg
+
+      - name: Create output folders
+        run: |
+          mkdir -p output/frames
+
+      - name: Run Blender animation
+        run: |
+          blender --background --python blender_scene.py
+
+      - name: Upload video artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: rblox-tales-video
+          path: output/
+          if-no-files-found: error
+          retention-days: 7
