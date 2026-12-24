@@ -1,0 +1,81 @@
+name: RBlox Tales - YouTube Ready Short
+
+on:
+  workflow_dispatch:
+    inputs:
+      quality:
+        description: Render quality
+        required: true
+        type: choice
+        options:
+          - standard
+          - high
+        default: standard
+
+permissions:
+  contents: read
+
+concurrency:
+  group: rblox-tales-youtube-short
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    name: Render YouTube Short
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
+      - name: Verify project files
+        run: |
+          node --version
+          ffmpeg -version
+          test -f scripts/render_preview.mjs
+          test -f templates/custom_story_spec.json
+
+      - name: Render Roblox video and YouTube publish kit
+        run: |
+          node scripts/render_preview.mjs \
+            --spec templates/custom_story_spec.json \
+            --out-dir out/rblox-tales-youtube-short \
+            --backend auto \
+            --style clear \
+            --quality "${{ inputs.quality }}" \
+            --force
+
+      - name: Verify MP4 and publish assets
+        shell: bash
+        run: |
+          echo "Generated files:"
+          find out/rblox-tales-youtube-short -maxdepth 3 -type f -printf '%p (%s bytes)\\n'
+          MP4="$(find out/rblox-tales-youtube-short -maxdepth 1 -type f -name '*.mp4' -print -quit)"
+          if [ -z "$MP4" ]; then
+            echo "ERROR: No MP4 video was generated."
+            exit 1
+          fi
+          test -s "$MP4"
+          echo "VIDEO_FILE=$MP4" >> "$GITHUB_ENV"
+          echo "MP4 ready: $MP4"
+
+      - name: Upload YouTube-ready files
+        uses: actions/upload-artifact@v4
+        with:
+          name: RBlox-Tales-YouTube-Ready-Short
+          path: |
+            out/rblox-tales-youtube-short/
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 0
