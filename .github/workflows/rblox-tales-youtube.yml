@@ -55,6 +55,9 @@ jobs:
           test -f scripts/add_voiceover.py
           test -f templates/custom_story_spec.json
 
+      - name: Set video length from story script
+        run: python scripts/prepare_story_timing.py
+
       - name: Render Roblox MP4
         run: |
           node scripts/render_preview.mjs \
