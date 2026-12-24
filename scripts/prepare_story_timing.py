@@ -79,7 +79,7 @@ spec["durationSeconds"] = target_seconds
 
 with SPEC_PATH.open("w", encoding="utf-8") as f:
     json.dump(spec, f, ensure_ascii=False, indent=2)
-    f.write("\\n")
+    f.write("\n")
 
 print(f"Selected episode {episode_index + 1}/100: {story['id']}")
 print(f"Title: {story['title']}")
