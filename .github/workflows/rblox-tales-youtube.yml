@@ -11,6 +11,15 @@ on:
           - standard
           - high
         default: standard
+      visibility:
+        description: YouTube visibility after upload
+        required: true
+        type: choice
+        options:
+          - unlisted
+          - private
+          - public
+        default: unlisted
 
 permissions:
   contents: read
@@ -44,7 +53,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y ffmpeg
           python -m pip install --upgrade pip
-          python -m pip install edge-tts
+          python -m pip install edge-tts google-api-python-client google-auth
 
       - name: Verify project files
         run: |
@@ -94,7 +103,15 @@ jobs:
             --platform shorts \
             --lang en
 
-      - name: Upload YouTube-ready files
+      - name: Upload Short to YouTube
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_VISIBILITY: ${{ inputs.visibility }}
+        run: python scripts/upload_to_youtube.py
+
+      - name: Upload YouTube-ready backup files
         uses: actions/upload-artifact@v4
         with:
           name: RBlox-Tales-YouTube-Ready-Short-Voice
