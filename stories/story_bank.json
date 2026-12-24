@@ -84,8 +84,8 @@
       "sceneRoute": [
         "subway_car",
         "street",
-        "convenience_store",
-        "neon_tower"
+        "neon_tower",
+        "convenience_store"
       ]
     },
     {
@@ -126,8 +126,8 @@
       ],
       "sceneRoute": [
         "subway_car",
-        "street",
         "convenience_store",
+        "street",
         "neon_tower"
       ]
     },
@@ -169,9 +169,9 @@
       ],
       "sceneRoute": [
         "subway_car",
-        "street",
         "convenience_store",
-        "neon_tower"
+        "neon_tower",
+        "street"
       ]
     },
     {
@@ -212,9 +212,9 @@
       ],
       "sceneRoute": [
         "subway_car",
+        "neon_tower",
         "street",
-        "convenience_store",
-        "neon_tower"
+        "convenience_store"
       ]
     },
     {
@@ -255,9 +255,9 @@
       ],
       "sceneRoute": [
         "subway_car",
-        "street",
+        "neon_tower",
         "convenience_store",
-        "neon_tower"
+        "street"
       ]
     },
     {
@@ -342,8 +342,8 @@
       "sceneRoute": [
         "subway_car",
         "street",
-        "convenience_store",
-        "neon_tower"
+        "neon_tower",
+        "convenience_store"
       ]
     },
     {
@@ -384,8 +384,8 @@
       ],
       "sceneRoute": [
         "subway_car",
-        "street",
         "convenience_store",
+        "street",
         "neon_tower"
       ]
     },
@@ -427,9 +427,9 @@
       ],
       "sceneRoute": [
         "subway_car",
-        "street",
         "convenience_store",
-        "neon_tower"
+        "neon_tower",
+        "street"
       ]
     },
     {
@@ -470,9 +470,9 @@
       ],
       "sceneRoute": [
         "convenience_store",
+        "bedroom",
         "supermarket_aisle",
-        "street",
-        "bedroom"
+        "street"
       ]
     },
     {
@@ -513,9 +513,9 @@
       ],
       "sceneRoute": [
         "convenience_store",
-        "supermarket_aisle",
+        "bedroom",
         "street",
-        "bedroom"
+        "supermarket_aisle"
       ]
     },
     {
@@ -600,8 +600,8 @@
       "sceneRoute": [
         "convenience_store",
         "supermarket_aisle",
-        "street",
-        "bedroom"
+        "bedroom",
+        "street"
       ]
     },
     {
@@ -642,8 +642,8 @@
       ],
       "sceneRoute": [
         "convenience_store",
-        "supermarket_aisle",
         "street",
+        "supermarket_aisle",
         "bedroom"
       ]
     },
@@ -685,9 +685,9 @@
       ],
       "sceneRoute": [
         "convenience_store",
-        "supermarket_aisle",
         "street",
-        "bedroom"
+        "bedroom",
+        "supermarket_aisle"
       ]
     },
     {
@@ -728,9 +728,9 @@
       ],
       "sceneRoute": [
         "convenience_store",
+        "bedroom",
         "supermarket_aisle",
-        "street",
-        "bedroom"
+        "street"
       ]
     },
     {
@@ -771,9 +771,9 @@
       ],
       "sceneRoute": [
         "convenience_store",
-        "supermarket_aisle",
+        "bedroom",
         "street",
-        "bedroom"
+        "supermarket_aisle"
       ]
     },
     {
@@ -858,8 +858,8 @@
       "sceneRoute": [
         "convenience_store",
         "supermarket_aisle",
-        "street",
-        "bedroom"
+        "bedroom",
+        "street"
       ]
     },
     {
@@ -900,8 +900,8 @@
       ],
       "sceneRoute": [
         "supermarket_aisle",
-        "convenience_store",
         "adoption_plaza",
+        "convenience_store",
         "street"
       ]
     },
@@ -943,9 +943,9 @@
       ],
       "sceneRoute": [
         "supermarket_aisle",
-        "convenience_store",
         "adoption_plaza",
-        "street"
+        "street",
+        "convenience_store"
       ]
     },
     {
@@ -986,9 +986,9 @@
       ],
       "sceneRoute": [
         "supermarket_aisle",
+        "street",
         "convenience_store",
-        "adoption_plaza",
-        "street"
+        "adoption_plaza"
       ]
     },
     {
@@ -1029,9 +1029,9 @@
       ],
       "sceneRoute": [
         "supermarket_aisle",
-        "convenience_store",
+        "street",
         "adoption_plaza",
-        "street"
+        "convenience_store"
       ]
     },
     {
@@ -1116,8 +1116,8 @@
       "sceneRoute": [
         "supermarket_aisle",
         "convenience_store",
-        "adoption_plaza",
-        "street"
+        "street",
+        "adoption_plaza"
       ]
     },
     {
@@ -1158,8 +1158,8 @@
       ],
       "sceneRoute": [
         "supermarket_aisle",
-        "convenience_store",
         "adoption_plaza",
+        "convenience_store",
         "street"
       ]
     },
@@ -1201,9 +1201,9 @@
       ],
       "sceneRoute": [
         "supermarket_aisle",
-        "convenience_store",
         "adoption_plaza",
-        "street"
+        "street",
+        "convenience_store"
       ]
     },
     {
@@ -1244,9 +1244,9 @@
       ],
       "sceneRoute": [
         "supermarket_aisle",
+        "street",
         "convenience_store",
-        "adoption_plaza",
-        "street"
+        "adoption_plaza"
       ]
     },
     {
@@ -1287,9 +1287,9 @@
       ],
       "sceneRoute": [
         "supermarket_aisle",
-        "convenience_store",
+        "street",
         "adoption_plaza",
-        "street"
+        "convenience_store"
       ]
     },
     {
@@ -1374,8 +1374,8 @@
       "sceneRoute": [
         "adoption_plaza",
         "neon_tower",
-        "obby_sky",
-        "street"
+        "street",
+        "obby_sky"
       ]
     },
     {
@@ -1416,8 +1416,8 @@
       ],
       "sceneRoute": [
         "adoption_plaza",
-        "neon_tower",
         "obby_sky",
+        "neon_tower",
         "street"
       ]
     },
@@ -1459,9 +1459,9 @@
       ],
       "sceneRoute": [
         "adoption_plaza",
-        "neon_tower",
         "obby_sky",
-        "street"
+        "street",
+        "neon_tower"
       ]
     },
     {
@@ -1502,9 +1502,9 @@
       ],
       "sceneRoute": [
         "adoption_plaza",
+        "street",
         "neon_tower",
-        "obby_sky",
-        "street"
+        "obby_sky"
       ]
     },
     {
@@ -1545,9 +1545,9 @@
       ],
       "sceneRoute": [
         "adoption_plaza",
-        "neon_tower",
+        "street",
         "obby_sky",
-        "street"
+        "neon_tower"
       ]
     },
     {
@@ -1632,8 +1632,8 @@
       "sceneRoute": [
         "adoption_plaza",
         "neon_tower",
-        "obby_sky",
-        "street"
+        "street",
+        "obby_sky"
       ]
     },
     {
@@ -1674,8 +1674,8 @@
       ],
       "sceneRoute": [
         "adoption_plaza",
-        "neon_tower",
         "obby_sky",
+        "neon_tower",
         "street"
       ]
     },
@@ -1717,9 +1717,9 @@
       ],
       "sceneRoute": [
         "adoption_plaza",
-        "neon_tower",
         "obby_sky",
-        "street"
+        "street",
+        "neon_tower"
       ]
     },
     {
@@ -1760,9 +1760,9 @@
       ],
       "sceneRoute": [
         "neon_tower",
+        "obby_sky",
         "hotel_corridor",
-        "street",
-        "obby_sky"
+        "street"
       ]
     },
     {
@@ -1803,9 +1803,9 @@
       ],
       "sceneRoute": [
         "neon_tower",
-        "hotel_corridor",
+        "obby_sky",
         "street",
-        "obby_sky"
+        "hotel_corridor"
       ]
     },
     {
@@ -1890,8 +1890,8 @@
       "sceneRoute": [
         "neon_tower",
         "hotel_corridor",
-        "street",
-        "obby_sky"
+        "obby_sky",
+        "street"
       ]
     },
     {
@@ -1932,8 +1932,8 @@
       ],
       "sceneRoute": [
         "neon_tower",
-        "hotel_corridor",
         "street",
+        "hotel_corridor",
         "obby_sky"
       ]
     },
@@ -1975,9 +1975,9 @@
       ],
       "sceneRoute": [
         "neon_tower",
-        "hotel_corridor",
         "street",
-        "obby_sky"
+        "obby_sky",
+        "hotel_corridor"
       ]
     },
     {
@@ -2018,9 +2018,9 @@
       ],
       "sceneRoute": [
         "neon_tower",
+        "obby_sky",
         "hotel_corridor",
-        "street",
-        "obby_sky"
+        "street"
       ]
     },
     {
@@ -2061,9 +2061,9 @@
       ],
       "sceneRoute": [
         "neon_tower",
-        "hotel_corridor",
+        "obby_sky",
         "street",
-        "obby_sky"
+        "hotel_corridor"
       ]
     },
     {
@@ -2148,8 +2148,8 @@
       "sceneRoute": [
         "neon_tower",
         "hotel_corridor",
-        "street",
-        "obby_sky"
+        "obby_sky",
+        "street"
       ]
     },
     {
@@ -2190,8 +2190,8 @@
       ],
       "sceneRoute": [
         "bedroom",
-        "convenience_store",
         "street",
+        "convenience_store",
         "hotel_corridor"
       ]
     },
@@ -2233,9 +2233,9 @@
       ],
       "sceneRoute": [
         "bedroom",
-        "convenience_store",
         "street",
-        "hotel_corridor"
+        "hotel_corridor",
+        "convenience_store"
       ]
     },
     {
@@ -2276,9 +2276,9 @@
       ],
       "sceneRoute": [
         "bedroom",
+        "hotel_corridor",
         "convenience_store",
-        "street",
-        "hotel_corridor"
+        "street"
       ]
     },
     {
@@ -2319,9 +2319,9 @@
       ],
       "sceneRoute": [
         "bedroom",
-        "convenience_store",
+        "hotel_corridor",
         "street",
-        "hotel_corridor"
+        "convenience_store"
       ]
     },
     {
@@ -2406,8 +2406,8 @@
       "sceneRoute": [
         "bedroom",
         "convenience_store",
-        "street",
-        "hotel_corridor"
+        "hotel_corridor",
+        "street"
       ]
     },
     {
@@ -2448,8 +2448,8 @@
       ],
       "sceneRoute": [
         "bedroom",
-        "convenience_store",
         "street",
+        "convenience_store",
         "hotel_corridor"
       ]
     },
@@ -2491,9 +2491,9 @@
       ],
       "sceneRoute": [
         "bedroom",
-        "convenience_store",
         "street",
-        "hotel_corridor"
+        "hotel_corridor",
+        "convenience_store"
       ]
     },
     {
@@ -2534,9 +2534,9 @@
       ],
       "sceneRoute": [
         "bedroom",
+        "hotel_corridor",
         "convenience_store",
-        "street",
-        "hotel_corridor"
+        "street"
       ]
     },
     {
@@ -2577,9 +2577,9 @@
       ],
       "sceneRoute": [
         "bedroom",
-        "convenience_store",
+        "hotel_corridor",
         "street",
-        "hotel_corridor"
+        "convenience_store"
       ]
     },
     {
@@ -2664,8 +2664,8 @@
       "sceneRoute": [
         "obby_sky",
         "lava_bridge",
-        "neon_tower",
-        "street"
+        "street",
+        "neon_tower"
       ]
     },
     {
@@ -2706,8 +2706,8 @@
       ],
       "sceneRoute": [
         "obby_sky",
-        "lava_bridge",
         "neon_tower",
+        "lava_bridge",
         "street"
       ]
     },
@@ -2749,9 +2749,9 @@
       ],
       "sceneRoute": [
         "obby_sky",
-        "lava_bridge",
         "neon_tower",
-        "street"
+        "street",
+        "lava_bridge"
       ]
     },
     {
@@ -2792,9 +2792,9 @@
       ],
       "sceneRoute": [
         "obby_sky",
+        "street",
         "lava_bridge",
-        "neon_tower",
-        "street"
+        "neon_tower"
       ]
     },
     {
@@ -2835,9 +2835,9 @@
       ],
       "sceneRoute": [
         "obby_sky",
-        "lava_bridge",
+        "street",
         "neon_tower",
-        "street"
+        "lava_bridge"
       ]
     },
     {
@@ -2922,8 +2922,8 @@
       "sceneRoute": [
         "obby_sky",
         "lava_bridge",
-        "neon_tower",
-        "street"
+        "street",
+        "neon_tower"
       ]
     },
     {
@@ -2964,8 +2964,8 @@
       ],
       "sceneRoute": [
         "obby_sky",
-        "lava_bridge",
         "neon_tower",
+        "lava_bridge",
         "street"
       ]
     },
@@ -3007,9 +3007,9 @@
       ],
       "sceneRoute": [
         "obby_sky",
-        "lava_bridge",
         "neon_tower",
-        "street"
+        "street",
+        "lava_bridge"
       ]
     },
     {
@@ -3050,9 +3050,9 @@
       ],
       "sceneRoute": [
         "street",
+        "neon_tower",
         "supermarket_aisle",
-        "hotel_corridor",
-        "neon_tower"
+        "hotel_corridor"
       ]
     },
     {
@@ -3093,9 +3093,9 @@
       ],
       "sceneRoute": [
         "street",
-        "supermarket_aisle",
+        "neon_tower",
         "hotel_corridor",
-        "neon_tower"
+        "supermarket_aisle"
       ]
     },
     {
@@ -3180,8 +3180,8 @@
       "sceneRoute": [
         "street",
         "supermarket_aisle",
-        "hotel_corridor",
-        "neon_tower"
+        "neon_tower",
+        "hotel_corridor"
       ]
     },
     {
@@ -3222,8 +3222,8 @@
       ],
       "sceneRoute": [
         "street",
-        "supermarket_aisle",
         "hotel_corridor",
+        "supermarket_aisle",
         "neon_tower"
       ]
     },
@@ -3265,9 +3265,9 @@
       ],
       "sceneRoute": [
         "street",
-        "supermarket_aisle",
         "hotel_corridor",
-        "neon_tower"
+        "neon_tower",
+        "supermarket_aisle"
       ]
     },
     {
@@ -3308,9 +3308,9 @@
       ],
       "sceneRoute": [
         "street",
+        "neon_tower",
         "supermarket_aisle",
-        "hotel_corridor",
-        "neon_tower"
+        "hotel_corridor"
       ]
     },
     {
@@ -3351,9 +3351,9 @@
       ],
       "sceneRoute": [
         "street",
-        "supermarket_aisle",
+        "neon_tower",
         "hotel_corridor",
-        "neon_tower"
+        "supermarket_aisle"
       ]
     },
     {
@@ -3438,8 +3438,8 @@
       "sceneRoute": [
         "street",
         "supermarket_aisle",
-        "hotel_corridor",
-        "neon_tower"
+        "neon_tower",
+        "hotel_corridor"
       ]
     },
     {
@@ -3480,8 +3480,8 @@
       ],
       "sceneRoute": [
         "hotel_corridor",
-        "bedroom",
         "street",
+        "bedroom",
         "neon_tower"
       ]
     },
@@ -3523,9 +3523,9 @@
       ],
       "sceneRoute": [
         "hotel_corridor",
-        "bedroom",
         "street",
-        "neon_tower"
+        "neon_tower",
+        "bedroom"
       ]
     },
     {
@@ -3566,9 +3566,9 @@
       ],
       "sceneRoute": [
         "hotel_corridor",
+        "neon_tower",
         "bedroom",
-        "street",
-        "neon_tower"
+        "street"
       ]
     },
     {
@@ -3609,9 +3609,9 @@
       ],
       "sceneRoute": [
         "hotel_corridor",
-        "bedroom",
+        "neon_tower",
         "street",
-        "neon_tower"
+        "bedroom"
       ]
     },
     {
@@ -3696,8 +3696,8 @@
       "sceneRoute": [
         "hotel_corridor",
         "bedroom",
-        "street",
-        "neon_tower"
+        "neon_tower",
+        "street"
       ]
     },
     {
@@ -3738,8 +3738,8 @@
       ],
       "sceneRoute": [
         "hotel_corridor",
-        "bedroom",
         "street",
+        "bedroom",
         "neon_tower"
       ]
     },
@@ -3781,9 +3781,9 @@
       ],
       "sceneRoute": [
         "hotel_corridor",
-        "bedroom",
         "street",
-        "neon_tower"
+        "neon_tower",
+        "bedroom"
       ]
     },
     {
@@ -3824,9 +3824,9 @@
       ],
       "sceneRoute": [
         "hotel_corridor",
+        "neon_tower",
         "bedroom",
-        "street",
-        "neon_tower"
+        "street"
       ]
     },
     {
@@ -3867,9 +3867,9 @@
       ],
       "sceneRoute": [
         "hotel_corridor",
-        "bedroom",
+        "neon_tower",
         "street",
-        "neon_tower"
+        "bedroom"
       ]
     },
     {
@@ -3954,8 +3954,8 @@
       "sceneRoute": [
         "lava_bridge",
         "obby_sky",
-        "street",
-        "neon_tower"
+        "neon_tower",
+        "street"
       ]
     },
     {
@@ -3996,8 +3996,8 @@
       ],
       "sceneRoute": [
         "lava_bridge",
-        "obby_sky",
         "street",
+        "obby_sky",
         "neon_tower"
       ]
     },
@@ -4039,9 +4039,9 @@
       ],
       "sceneRoute": [
         "lava_bridge",
-        "obby_sky",
         "street",
-        "neon_tower"
+        "neon_tower",
+        "obby_sky"
       ]
     },
     {
@@ -4082,9 +4082,9 @@
       ],
       "sceneRoute": [
         "lava_bridge",
+        "neon_tower",
         "obby_sky",
-        "street",
-        "neon_tower"
+        "street"
       ]
     },
     {
@@ -4125,9 +4125,9 @@
       ],
       "sceneRoute": [
         "lava_bridge",
-        "obby_sky",
+        "neon_tower",
         "street",
-        "neon_tower"
+        "obby_sky"
       ]
     },
     {
@@ -4212,8 +4212,8 @@
       "sceneRoute": [
         "lava_bridge",
         "obby_sky",
-        "street",
-        "neon_tower"
+        "neon_tower",
+        "street"
       ]
     },
     {
@@ -4254,8 +4254,8 @@
       ],
       "sceneRoute": [
         "lava_bridge",
-        "obby_sky",
         "street",
+        "obby_sky",
         "neon_tower"
       ]
     },
@@ -4297,9 +4297,9 @@
       ],
       "sceneRoute": [
         "lava_bridge",
-        "obby_sky",
         "street",
-        "neon_tower"
+        "neon_tower",
+        "obby_sky"
       ]
     }
   ]
