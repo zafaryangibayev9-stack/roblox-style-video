@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Create one continuous narrator voice-over for a 45-second RBlox Tales Short."""
+"""Create narration from the story spec and fit it to the rendered video."""
 import asyncio
 import subprocess
 from pathlib import Path
 import edge_tts
+import json
 
 ROOT = Path("out/rblox-tales-youtube-short")
 VIDEO = next((p for p in ROOT.glob("*.mp4") if p.name != "rblox_tales_voiceover.mp4"), None)
@@ -15,15 +16,12 @@ VOICE_DIR.mkdir(parents=True, exist_ok=True)
 VOICE_FILE = VOICE_DIR / "full_story.mp3"
 OUTPUT = ROOT / "rblox_tales_voiceover.mp4"
 
-# Continuous narration designed for the 45-second Short.
-STORY = (
-    "Rush hour is chaos, and Mo has just spotted the last empty seat on the subway. "
-    "He looks at Noob, then back at the seat. It is a race! Mo charges down the aisle, "
-    "sure that victory is his. But Noob calmly takes a shortcut and sits down first. "
-    "Mo skids to a stop. He cannot believe it. The train suddenly jolts, and Mo grabs "
-    "the overhead strap to keep from falling. Now he is dangling beside Noob like a "
-    "human keychain. Noob barely even looks up. Mo sighs and says, what a terrible commute!"
-)
+SPEC_FILE = Path("templates/custom_story_spec.json")
+with SPEC_FILE.open("r", encoding="utf-8") as f:
+    SPEC = json.load(f)
+STORY = str(SPEC.get("narrationEn", "")).strip()
+if not STORY:
+    raise SystemExit("narrationEn is missing from templates/custom_story_spec.json")
 
 PREFERRED_VOICE = "en-US-GuyNeural"
 FALLBACK_VOICES = ["en-US-ChristopherNeural", "en-US-EricNeural"]
