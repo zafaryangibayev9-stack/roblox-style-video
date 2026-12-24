@@ -1,0 +1,3706 @@
+{
+  "version": 1,
+  "description": "100 original RBlox Tales Shorts story combinations. Episode selection is based on the workflow run number.",
+  "stories": [
+    {
+      "id": "episode_001",
+      "title": "The Last Train Ticket: A Tiny Mix-Up",
+      "backdrop": "subway_car",
+      "hook": "THE LAST TRAIN TICKET!",
+      "narration": "Mo and Noob race through a crowded subway carriage after spotting one glowing ticket on the floor. The train doors begin to close while both friends reach for it. At the last moment, the plan goes completely wrong in the funniest possible way. The ticket is only a silly coupon for one free banana. Noob calmly points out the one tiny detail Mo missed.",
+      "beats": [
+        "Mo and Noob race through a crowded subway carriage after spotting one glowing ticket on the floor.",
+        "The train doors begin to close while both friends reach for it.",
+        "At the last moment, the plan goes completely wrong in the funniest possible way.",
+        "The ticket is only a silly coupon for one free banana. Noob calmly points out the one tiny detail Mo missed."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Last Train Ticket",
+        "A Tiny Mix-Up",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "recoil",
+        "cheer"
+      ],
+      "expressions": [
+        "shocked",
+        "angry",
+        "shocked",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_002",
+      "title": "The Last Train Ticket: The Secret Helper",
+      "backdrop": "subway_car",
+      "hook": "THE LAST TRAIN TICKET!",
+      "narration": "Mo and Noob race through a crowded subway carriage after spotting one glowing ticket on the floor. The train doors begin to close while both friends reach for it. A mysterious helper appears and changes everything. The ticket is only a silly coupon for one free banana. It turns out the helper was quietly helping them all along.",
+      "beats": [
+        "Mo and Noob race through a crowded subway carriage after spotting one glowing ticket on the floor.",
+        "The train doors begin to close while both friends reach for it.",
+        "A mysterious helper appears and changes everything.",
+        "The ticket is only a silly coupon for one free banana. It turns out the helper was quietly helping them all along."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Last Train Ticket",
+        "The Secret Helper",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "recoil",
+        "run",
+        "sit"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "smirk",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_003",
+      "title": "The Last Train Ticket: The Wrong Button",
+      "backdrop": "subway_car",
+      "hook": "THE LAST TRAIN TICKET!",
+      "narration": "Mo and Noob race through a crowded subway carriage after spotting one glowing ticket on the floor. The train doors begin to close while both friends reach for it. Mo presses the wrong button and triggers a ridiculous chain reaction. The ticket is only a silly coupon for one free banana. The button was actually the reset button, and everything returns to normal.",
+      "beats": [
+        "Mo and Noob race through a crowded subway carriage after spotting one glowing ticket on the floor.",
+        "The train doors begin to close while both friends reach for it.",
+        "Mo presses the wrong button and triggers a ridiculous chain reaction.",
+        "The ticket is only a silly coupon for one free banana. The button was actually the reset button, and everything returns to normal."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Last Train Ticket",
+        "The Wrong Button",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "sit",
+        "cheer"
+      ],
+      "expressions": [
+        "smile",
+        "shocked",
+        "dizzy",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_004",
+      "title": "The Last Train Ticket: The Unexpected Winner",
+      "backdrop": "subway_car",
+      "hook": "THE LAST TRAIN TICKET!",
+      "narration": "Mo and Noob race through a crowded subway carriage after spotting one glowing ticket on the floor. The train doors begin to close while both friends reach for it. Mo is certain he has won, but Noob quietly takes the lead. The ticket is only a silly coupon for one free banana. The real winner is the tiny side character nobody noticed.",
+      "beats": [
+        "Mo and Noob race through a crowded subway carriage after spotting one glowing ticket on the floor.",
+        "The train doors begin to close while both friends reach for it.",
+        "Mo is certain he has won, but Noob quietly takes the lead.",
+        "The ticket is only a silly coupon for one free banana. The real winner is the tiny side character nobody noticed."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Last Train Ticket",
+        "The Unexpected Winner",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "run",
+        "recoil",
+        "idle"
+      ],
+      "expressions": [
+        "shocked",
+        "angry",
+        "smirk",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_005",
+      "title": "The Last Train Ticket: The Copycat",
+      "backdrop": "subway_car",
+      "hook": "THE LAST TRAIN TICKET!",
+      "narration": "Mo and Noob race through a crowded subway carriage after spotting one glowing ticket on the floor. The train doors begin to close while both friends reach for it. A strange copy of Mo appears and repeats every move. The ticket is only a silly coupon for one free banana. The copycat is only a reflection in a shiny surface.",
+      "beats": [
+        "Mo and Noob race through a crowded subway carriage after spotting one glowing ticket on the floor.",
+        "The train doors begin to close while both friends reach for it.",
+        "A strange copy of Mo appears and repeats every move.",
+        "The ticket is only a silly coupon for one free banana. The copycat is only a reflection in a shiny surface."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Last Train Ticket",
+        "The Copycat",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "recoil",
+        "run",
+        "cheer"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "deadpan",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_006",
+      "title": "The Last Train Ticket: The Surprise Swap",
+      "backdrop": "subway_car",
+      "hook": "THE LAST TRAIN TICKET!",
+      "narration": "Mo and Noob race through a crowded subway carriage after spotting one glowing ticket on the floor. The train doors begin to close while both friends reach for it. The friends suddenly find their places switched. The ticket is only a silly coupon for one free banana. They discover they were standing on a rotating platform.",
+      "beats": [
+        "Mo and Noob race through a crowded subway carriage after spotting one glowing ticket on the floor.",
+        "The train doors begin to close while both friends reach for it.",
+        "The friends suddenly find their places switched.",
+        "The ticket is only a silly coupon for one free banana. They discover they were standing on a rotating platform."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Last Train Ticket",
+        "The Surprise Swap",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "sit",
+        "idle",
+        "recoil",
+        "walk"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "shocked",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_007",
+      "title": "The Last Train Ticket: The Silly Alarm",
+      "backdrop": "subway_car",
+      "hook": "THE LAST TRAIN TICKET!",
+      "narration": "Mo and Noob race through a crowded subway carriage after spotting one glowing ticket on the floor. The train doors begin to close while both friends reach for it. A loud alarm makes both friends freeze. The ticket is only a silly coupon for one free banana. It is only a microwave timer ringing nearby.",
+      "beats": [
+        "Mo and Noob race through a crowded subway carriage after spotting one glowing ticket on the floor.",
+        "The train doors begin to close while both friends reach for it.",
+        "A loud alarm makes both friends freeze.",
+        "The ticket is only a silly coupon for one free banana. It is only a microwave timer ringing nearby."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Last Train Ticket",
+        "The Silly Alarm",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "run",
+        "recoil",
+        "walk",
+        "cheer"
+      ],
+      "expressions": [
+        "grin",
+        "shocked",
+        "worried",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_008",
+      "title": "The Last Train Ticket: The Hidden Shortcut",
+      "backdrop": "subway_car",
+      "hook": "THE LAST TRAIN TICKET!",
+      "narration": "Mo and Noob race through a crowded subway carriage after spotting one glowing ticket on the floor. The train doors begin to close while both friends reach for it. Noob disappears and reappears ahead of Mo. The ticket is only a silly coupon for one free banana. He found a normal doorway that Mo somehow walked past.",
+      "beats": [
+        "Mo and Noob race through a crowded subway carriage after spotting one glowing ticket on the floor.",
+        "The train doors begin to close while both friends reach for it.",
+        "Noob disappears and reappears ahead of Mo.",
+        "The ticket is only a silly coupon for one free banana. He found a normal doorway that Mo somehow walked past."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Last Train Ticket",
+        "The Hidden Shortcut",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "idle",
+        "run",
+        "recoil"
+      ],
+      "expressions": [
+        "shocked",
+        "smirk",
+        "shocked",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_009",
+      "title": "The Last Train Ticket: The Kindest Ending",
+      "backdrop": "subway_car",
+      "hook": "THE LAST TRAIN TICKET!",
+      "narration": "Mo and Noob race through a crowded subway carriage after spotting one glowing ticket on the floor. The train doors begin to close while both friends reach for it. The challenge becomes harder than either expected. The ticket is only a silly coupon for one free banana. They stop competing and solve it by helping each other.",
+      "beats": [
+        "Mo and Noob race through a crowded subway carriage after spotting one glowing ticket on the floor.",
+        "The train doors begin to close while both friends reach for it.",
+        "The challenge becomes harder than either expected.",
+        "The ticket is only a silly coupon for one free banana. They stop competing and solve it by helping each other."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Last Train Ticket",
+        "The Kindest Ending",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "cheer",
+        "sit"
+      ],
+      "expressions": [
+        "deadpan",
+        "shocked",
+        "grin",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_010",
+      "title": "The Last Train Ticket: The Big Reveal",
+      "backdrop": "subway_car",
+      "hook": "THE LAST TRAIN TICKET!",
+      "narration": "Mo and Noob race through a crowded subway carriage after spotting one glowing ticket on the floor. The train doors begin to close while both friends reach for it. Mo prepares for a huge dramatic reveal. The ticket is only a silly coupon for one free banana. The surprise is wonderfully ordinary, and both burst out laughing.",
+      "beats": [
+        "Mo and Noob race through a crowded subway carriage after spotting one glowing ticket on the floor.",
+        "The train doors begin to close while both friends reach for it.",
+        "Mo prepares for a huge dramatic reveal.",
+        "The ticket is only a silly coupon for one free banana. The surprise is wonderfully ordinary, and both burst out laughing."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Last Train Ticket",
+        "The Big Reveal",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "recoil",
+        "walk",
+        "run",
+        "cheer"
+      ],
+      "expressions": [
+        "shocked",
+        "worried",
+        "smirk",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_011",
+      "title": "The Midnight Snack Mystery: A Tiny Mix-Up",
+      "backdrop": "convenience_store",
+      "hook": "THE MIDNIGHT SNACK MYSTERY!",
+      "narration": "Mo guards the final strawberry donut at a tiny 24-hour shop while Noob insists he has not touched it. The donut vanishes whenever Mo looks away. At the last moment, the plan goes completely wrong in the funniest possible way. A tiny shopping robot has been carefully rolling it behind the counter. Noob calmly points out the one tiny detail Mo missed.",
+      "beats": [
+        "Mo guards the final strawberry donut at a tiny 24-hour shop while Noob insists he has not touched it.",
+        "The donut vanishes whenever Mo looks away.",
+        "At the last moment, the plan goes completely wrong in the funniest possible way.",
+        "A tiny shopping robot has been carefully rolling it behind the counter. Noob calmly points out the one tiny detail Mo missed."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Midnight Snack Mystery",
+        "A Tiny Mix-Up",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "recoil",
+        "cheer"
+      ],
+      "expressions": [
+        "shocked",
+        "angry",
+        "shocked",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_012",
+      "title": "The Midnight Snack Mystery: The Secret Helper",
+      "backdrop": "convenience_store",
+      "hook": "THE MIDNIGHT SNACK MYSTERY!",
+      "narration": "Mo guards the final strawberry donut at a tiny 24-hour shop while Noob insists he has not touched it. The donut vanishes whenever Mo looks away. A mysterious helper appears and changes everything. A tiny shopping robot has been carefully rolling it behind the counter. It turns out the helper was quietly helping them all along.",
+      "beats": [
+        "Mo guards the final strawberry donut at a tiny 24-hour shop while Noob insists he has not touched it.",
+        "The donut vanishes whenever Mo looks away.",
+        "A mysterious helper appears and changes everything.",
+        "A tiny shopping robot has been carefully rolling it behind the counter. It turns out the helper was quietly helping them all along."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Midnight Snack Mystery",
+        "The Secret Helper",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "recoil",
+        "run",
+        "sit"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "smirk",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_013",
+      "title": "The Midnight Snack Mystery: The Wrong Button",
+      "backdrop": "convenience_store",
+      "hook": "THE MIDNIGHT SNACK MYSTERY!",
+      "narration": "Mo guards the final strawberry donut at a tiny 24-hour shop while Noob insists he has not touched it. The donut vanishes whenever Mo looks away. Mo presses the wrong button and triggers a ridiculous chain reaction. A tiny shopping robot has been carefully rolling it behind the counter. The button was actually the reset button, and everything returns to normal.",
+      "beats": [
+        "Mo guards the final strawberry donut at a tiny 24-hour shop while Noob insists he has not touched it.",
+        "The donut vanishes whenever Mo looks away.",
+        "Mo presses the wrong button and triggers a ridiculous chain reaction.",
+        "A tiny shopping robot has been carefully rolling it behind the counter. The button was actually the reset button, and everything returns to normal."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Midnight Snack Mystery",
+        "The Wrong Button",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "sit",
+        "cheer"
+      ],
+      "expressions": [
+        "smile",
+        "shocked",
+        "dizzy",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_014",
+      "title": "The Midnight Snack Mystery: The Unexpected Winner",
+      "backdrop": "convenience_store",
+      "hook": "THE MIDNIGHT SNACK MYSTERY!",
+      "narration": "Mo guards the final strawberry donut at a tiny 24-hour shop while Noob insists he has not touched it. The donut vanishes whenever Mo looks away. Mo is certain he has won, but Noob quietly takes the lead. A tiny shopping robot has been carefully rolling it behind the counter. The real winner is the tiny side character nobody noticed.",
+      "beats": [
+        "Mo guards the final strawberry donut at a tiny 24-hour shop while Noob insists he has not touched it.",
+        "The donut vanishes whenever Mo looks away.",
+        "Mo is certain he has won, but Noob quietly takes the lead.",
+        "A tiny shopping robot has been carefully rolling it behind the counter. The real winner is the tiny side character nobody noticed."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Midnight Snack Mystery",
+        "The Unexpected Winner",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "run",
+        "recoil",
+        "idle"
+      ],
+      "expressions": [
+        "shocked",
+        "angry",
+        "smirk",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_015",
+      "title": "The Midnight Snack Mystery: The Copycat",
+      "backdrop": "convenience_store",
+      "hook": "THE MIDNIGHT SNACK MYSTERY!",
+      "narration": "Mo guards the final strawberry donut at a tiny 24-hour shop while Noob insists he has not touched it. The donut vanishes whenever Mo looks away. A strange copy of Mo appears and repeats every move. A tiny shopping robot has been carefully rolling it behind the counter. The copycat is only a reflection in a shiny surface.",
+      "beats": [
+        "Mo guards the final strawberry donut at a tiny 24-hour shop while Noob insists he has not touched it.",
+        "The donut vanishes whenever Mo looks away.",
+        "A strange copy of Mo appears and repeats every move.",
+        "A tiny shopping robot has been carefully rolling it behind the counter. The copycat is only a reflection in a shiny surface."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Midnight Snack Mystery",
+        "The Copycat",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "recoil",
+        "run",
+        "cheer"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "deadpan",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_016",
+      "title": "The Midnight Snack Mystery: The Surprise Swap",
+      "backdrop": "convenience_store",
+      "hook": "THE MIDNIGHT SNACK MYSTERY!",
+      "narration": "Mo guards the final strawberry donut at a tiny 24-hour shop while Noob insists he has not touched it. The donut vanishes whenever Mo looks away. The friends suddenly find their places switched. A tiny shopping robot has been carefully rolling it behind the counter. They discover they were standing on a rotating platform.",
+      "beats": [
+        "Mo guards the final strawberry donut at a tiny 24-hour shop while Noob insists he has not touched it.",
+        "The donut vanishes whenever Mo looks away.",
+        "The friends suddenly find their places switched.",
+        "A tiny shopping robot has been carefully rolling it behind the counter. They discover they were standing on a rotating platform."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Midnight Snack Mystery",
+        "The Surprise Swap",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "sit",
+        "idle",
+        "recoil",
+        "walk"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "shocked",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_017",
+      "title": "The Midnight Snack Mystery: The Silly Alarm",
+      "backdrop": "convenience_store",
+      "hook": "THE MIDNIGHT SNACK MYSTERY!",
+      "narration": "Mo guards the final strawberry donut at a tiny 24-hour shop while Noob insists he has not touched it. The donut vanishes whenever Mo looks away. A loud alarm makes both friends freeze. A tiny shopping robot has been carefully rolling it behind the counter. It is only a microwave timer ringing nearby.",
+      "beats": [
+        "Mo guards the final strawberry donut at a tiny 24-hour shop while Noob insists he has not touched it.",
+        "The donut vanishes whenever Mo looks away.",
+        "A loud alarm makes both friends freeze.",
+        "A tiny shopping robot has been carefully rolling it behind the counter. It is only a microwave timer ringing nearby."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Midnight Snack Mystery",
+        "The Silly Alarm",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "run",
+        "recoil",
+        "walk",
+        "cheer"
+      ],
+      "expressions": [
+        "grin",
+        "shocked",
+        "worried",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_018",
+      "title": "The Midnight Snack Mystery: The Hidden Shortcut",
+      "backdrop": "convenience_store",
+      "hook": "THE MIDNIGHT SNACK MYSTERY!",
+      "narration": "Mo guards the final strawberry donut at a tiny 24-hour shop while Noob insists he has not touched it. The donut vanishes whenever Mo looks away. Noob disappears and reappears ahead of Mo. A tiny shopping robot has been carefully rolling it behind the counter. He found a normal doorway that Mo somehow walked past.",
+      "beats": [
+        "Mo guards the final strawberry donut at a tiny 24-hour shop while Noob insists he has not touched it.",
+        "The donut vanishes whenever Mo looks away.",
+        "Noob disappears and reappears ahead of Mo.",
+        "A tiny shopping robot has been carefully rolling it behind the counter. He found a normal doorway that Mo somehow walked past."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Midnight Snack Mystery",
+        "The Hidden Shortcut",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "idle",
+        "run",
+        "recoil"
+      ],
+      "expressions": [
+        "shocked",
+        "smirk",
+        "shocked",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_019",
+      "title": "The Midnight Snack Mystery: The Kindest Ending",
+      "backdrop": "convenience_store",
+      "hook": "THE MIDNIGHT SNACK MYSTERY!",
+      "narration": "Mo guards the final strawberry donut at a tiny 24-hour shop while Noob insists he has not touched it. The donut vanishes whenever Mo looks away. The challenge becomes harder than either expected. A tiny shopping robot has been carefully rolling it behind the counter. They stop competing and solve it by helping each other.",
+      "beats": [
+        "Mo guards the final strawberry donut at a tiny 24-hour shop while Noob insists he has not touched it.",
+        "The donut vanishes whenever Mo looks away.",
+        "The challenge becomes harder than either expected.",
+        "A tiny shopping robot has been carefully rolling it behind the counter. They stop competing and solve it by helping each other."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Midnight Snack Mystery",
+        "The Kindest Ending",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "cheer",
+        "sit"
+      ],
+      "expressions": [
+        "deadpan",
+        "shocked",
+        "grin",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_020",
+      "title": "The Midnight Snack Mystery: The Big Reveal",
+      "backdrop": "convenience_store",
+      "hook": "THE MIDNIGHT SNACK MYSTERY!",
+      "narration": "Mo guards the final strawberry donut at a tiny 24-hour shop while Noob insists he has not touched it. The donut vanishes whenever Mo looks away. Mo prepares for a huge dramatic reveal. A tiny shopping robot has been carefully rolling it behind the counter. The surprise is wonderfully ordinary, and both burst out laughing.",
+      "beats": [
+        "Mo guards the final strawberry donut at a tiny 24-hour shop while Noob insists he has not touched it.",
+        "The donut vanishes whenever Mo looks away.",
+        "Mo prepares for a huge dramatic reveal.",
+        "A tiny shopping robot has been carefully rolling it behind the counter. The surprise is wonderfully ordinary, and both burst out laughing."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Midnight Snack Mystery",
+        "The Big Reveal",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "recoil",
+        "walk",
+        "run",
+        "cheer"
+      ],
+      "expressions": [
+        "shocked",
+        "worried",
+        "smirk",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_021",
+      "title": "The Shopping Cart Showdown: A Tiny Mix-Up",
+      "backdrop": "supermarket_aisle",
+      "hook": "THE SHOPPING CART SHOWDOWN!",
+      "narration": "Mo pushes a runaway shopping cart down a supermarket aisle while Noob tries to stop it. The cart swerves around shelves and sends harmless snack boxes flying. At the last moment, the plan goes completely wrong in the funniest possible way. Noob discovers the cart is being pulled by a long ribbon tied to Mo's backpack. Noob calmly points out the one tiny detail Mo missed.",
+      "beats": [
+        "Mo pushes a runaway shopping cart down a supermarket aisle while Noob tries to stop it.",
+        "The cart swerves around shelves and sends harmless snack boxes flying.",
+        "At the last moment, the plan goes completely wrong in the funniest possible way.",
+        "Noob discovers the cart is being pulled by a long ribbon tied to Mo's backpack. Noob calmly points out the one tiny detail Mo missed."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Shopping Cart Showdown",
+        "A Tiny Mix-Up",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "recoil",
+        "cheer"
+      ],
+      "expressions": [
+        "shocked",
+        "angry",
+        "shocked",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_022",
+      "title": "The Shopping Cart Showdown: The Secret Helper",
+      "backdrop": "supermarket_aisle",
+      "hook": "THE SHOPPING CART SHOWDOWN!",
+      "narration": "Mo pushes a runaway shopping cart down a supermarket aisle while Noob tries to stop it. The cart swerves around shelves and sends harmless snack boxes flying. A mysterious helper appears and changes everything. Noob discovers the cart is being pulled by a long ribbon tied to Mo's backpack. It turns out the helper was quietly helping them all along.",
+      "beats": [
+        "Mo pushes a runaway shopping cart down a supermarket aisle while Noob tries to stop it.",
+        "The cart swerves around shelves and sends harmless snack boxes flying.",
+        "A mysterious helper appears and changes everything.",
+        "Noob discovers the cart is being pulled by a long ribbon tied to Mo's backpack. It turns out the helper was quietly helping them all along."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Shopping Cart Showdown",
+        "The Secret Helper",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "recoil",
+        "run",
+        "sit"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "smirk",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_023",
+      "title": "The Shopping Cart Showdown: The Wrong Button",
+      "backdrop": "supermarket_aisle",
+      "hook": "THE SHOPPING CART SHOWDOWN!",
+      "narration": "Mo pushes a runaway shopping cart down a supermarket aisle while Noob tries to stop it. The cart swerves around shelves and sends harmless snack boxes flying. Mo presses the wrong button and triggers a ridiculous chain reaction. Noob discovers the cart is being pulled by a long ribbon tied to Mo's backpack. The button was actually the reset button, and everything returns to normal.",
+      "beats": [
+        "Mo pushes a runaway shopping cart down a supermarket aisle while Noob tries to stop it.",
+        "The cart swerves around shelves and sends harmless snack boxes flying.",
+        "Mo presses the wrong button and triggers a ridiculous chain reaction.",
+        "Noob discovers the cart is being pulled by a long ribbon tied to Mo's backpack. The button was actually the reset button, and everything returns to normal."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Shopping Cart Showdown",
+        "The Wrong Button",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "sit",
+        "cheer"
+      ],
+      "expressions": [
+        "smile",
+        "shocked",
+        "dizzy",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_024",
+      "title": "The Shopping Cart Showdown: The Unexpected Winner",
+      "backdrop": "supermarket_aisle",
+      "hook": "THE SHOPPING CART SHOWDOWN!",
+      "narration": "Mo pushes a runaway shopping cart down a supermarket aisle while Noob tries to stop it. The cart swerves around shelves and sends harmless snack boxes flying. Mo is certain he has won, but Noob quietly takes the lead. Noob discovers the cart is being pulled by a long ribbon tied to Mo's backpack. The real winner is the tiny side character nobody noticed.",
+      "beats": [
+        "Mo pushes a runaway shopping cart down a supermarket aisle while Noob tries to stop it.",
+        "The cart swerves around shelves and sends harmless snack boxes flying.",
+        "Mo is certain he has won, but Noob quietly takes the lead.",
+        "Noob discovers the cart is being pulled by a long ribbon tied to Mo's backpack. The real winner is the tiny side character nobody noticed."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Shopping Cart Showdown",
+        "The Unexpected Winner",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "run",
+        "recoil",
+        "idle"
+      ],
+      "expressions": [
+        "shocked",
+        "angry",
+        "smirk",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_025",
+      "title": "The Shopping Cart Showdown: The Copycat",
+      "backdrop": "supermarket_aisle",
+      "hook": "THE SHOPPING CART SHOWDOWN!",
+      "narration": "Mo pushes a runaway shopping cart down a supermarket aisle while Noob tries to stop it. The cart swerves around shelves and sends harmless snack boxes flying. A strange copy of Mo appears and repeats every move. Noob discovers the cart is being pulled by a long ribbon tied to Mo's backpack. The copycat is only a reflection in a shiny surface.",
+      "beats": [
+        "Mo pushes a runaway shopping cart down a supermarket aisle while Noob tries to stop it.",
+        "The cart swerves around shelves and sends harmless snack boxes flying.",
+        "A strange copy of Mo appears and repeats every move.",
+        "Noob discovers the cart is being pulled by a long ribbon tied to Mo's backpack. The copycat is only a reflection in a shiny surface."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Shopping Cart Showdown",
+        "The Copycat",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "recoil",
+        "run",
+        "cheer"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "deadpan",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_026",
+      "title": "The Shopping Cart Showdown: The Surprise Swap",
+      "backdrop": "supermarket_aisle",
+      "hook": "THE SHOPPING CART SHOWDOWN!",
+      "narration": "Mo pushes a runaway shopping cart down a supermarket aisle while Noob tries to stop it. The cart swerves around shelves and sends harmless snack boxes flying. The friends suddenly find their places switched. Noob discovers the cart is being pulled by a long ribbon tied to Mo's backpack. They discover they were standing on a rotating platform.",
+      "beats": [
+        "Mo pushes a runaway shopping cart down a supermarket aisle while Noob tries to stop it.",
+        "The cart swerves around shelves and sends harmless snack boxes flying.",
+        "The friends suddenly find their places switched.",
+        "Noob discovers the cart is being pulled by a long ribbon tied to Mo's backpack. They discover they were standing on a rotating platform."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Shopping Cart Showdown",
+        "The Surprise Swap",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "sit",
+        "idle",
+        "recoil",
+        "walk"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "shocked",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_027",
+      "title": "The Shopping Cart Showdown: The Silly Alarm",
+      "backdrop": "supermarket_aisle",
+      "hook": "THE SHOPPING CART SHOWDOWN!",
+      "narration": "Mo pushes a runaway shopping cart down a supermarket aisle while Noob tries to stop it. The cart swerves around shelves and sends harmless snack boxes flying. A loud alarm makes both friends freeze. Noob discovers the cart is being pulled by a long ribbon tied to Mo's backpack. It is only a microwave timer ringing nearby.",
+      "beats": [
+        "Mo pushes a runaway shopping cart down a supermarket aisle while Noob tries to stop it.",
+        "The cart swerves around shelves and sends harmless snack boxes flying.",
+        "A loud alarm makes both friends freeze.",
+        "Noob discovers the cart is being pulled by a long ribbon tied to Mo's backpack. It is only a microwave timer ringing nearby."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Shopping Cart Showdown",
+        "The Silly Alarm",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "run",
+        "recoil",
+        "walk",
+        "cheer"
+      ],
+      "expressions": [
+        "grin",
+        "shocked",
+        "worried",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_028",
+      "title": "The Shopping Cart Showdown: The Hidden Shortcut",
+      "backdrop": "supermarket_aisle",
+      "hook": "THE SHOPPING CART SHOWDOWN!",
+      "narration": "Mo pushes a runaway shopping cart down a supermarket aisle while Noob tries to stop it. The cart swerves around shelves and sends harmless snack boxes flying. Noob disappears and reappears ahead of Mo. Noob discovers the cart is being pulled by a long ribbon tied to Mo's backpack. He found a normal doorway that Mo somehow walked past.",
+      "beats": [
+        "Mo pushes a runaway shopping cart down a supermarket aisle while Noob tries to stop it.",
+        "The cart swerves around shelves and sends harmless snack boxes flying.",
+        "Noob disappears and reappears ahead of Mo.",
+        "Noob discovers the cart is being pulled by a long ribbon tied to Mo's backpack. He found a normal doorway that Mo somehow walked past."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Shopping Cart Showdown",
+        "The Hidden Shortcut",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "idle",
+        "run",
+        "recoil"
+      ],
+      "expressions": [
+        "shocked",
+        "smirk",
+        "shocked",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_029",
+      "title": "The Shopping Cart Showdown: The Kindest Ending",
+      "backdrop": "supermarket_aisle",
+      "hook": "THE SHOPPING CART SHOWDOWN!",
+      "narration": "Mo pushes a runaway shopping cart down a supermarket aisle while Noob tries to stop it. The cart swerves around shelves and sends harmless snack boxes flying. The challenge becomes harder than either expected. Noob discovers the cart is being pulled by a long ribbon tied to Mo's backpack. They stop competing and solve it by helping each other.",
+      "beats": [
+        "Mo pushes a runaway shopping cart down a supermarket aisle while Noob tries to stop it.",
+        "The cart swerves around shelves and sends harmless snack boxes flying.",
+        "The challenge becomes harder than either expected.",
+        "Noob discovers the cart is being pulled by a long ribbon tied to Mo's backpack. They stop competing and solve it by helping each other."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Shopping Cart Showdown",
+        "The Kindest Ending",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "cheer",
+        "sit"
+      ],
+      "expressions": [
+        "deadpan",
+        "shocked",
+        "grin",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_030",
+      "title": "The Shopping Cart Showdown: The Big Reveal",
+      "backdrop": "supermarket_aisle",
+      "hook": "THE SHOPPING CART SHOWDOWN!",
+      "narration": "Mo pushes a runaway shopping cart down a supermarket aisle while Noob tries to stop it. The cart swerves around shelves and sends harmless snack boxes flying. Mo prepares for a huge dramatic reveal. Noob discovers the cart is being pulled by a long ribbon tied to Mo's backpack. The surprise is wonderfully ordinary, and both burst out laughing.",
+      "beats": [
+        "Mo pushes a runaway shopping cart down a supermarket aisle while Noob tries to stop it.",
+        "The cart swerves around shelves and sends harmless snack boxes flying.",
+        "Mo prepares for a huge dramatic reveal.",
+        "Noob discovers the cart is being pulled by a long ribbon tied to Mo's backpack. The surprise is wonderfully ordinary, and both burst out laughing."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Shopping Cart Showdown",
+        "The Big Reveal",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "recoil",
+        "walk",
+        "run",
+        "cheer"
+      ],
+      "expressions": [
+        "shocked",
+        "worried",
+        "smirk",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_031",
+      "title": "The Mystery Pet Egg: A Tiny Mix-Up",
+      "backdrop": "adoption_plaza",
+      "hook": "THE MYSTERY PET EGG!",
+      "narration": "Mo and Noob find a mysterious egg at the adoption plaza and argue over who should protect it. The egg begins to wobble and glow brighter with every step. At the last moment, the plan goes completely wrong in the funniest possible way. It hatches into a tiny blocky duck that follows both of them. Noob calmly points out the one tiny detail Mo missed.",
+      "beats": [
+        "Mo and Noob find a mysterious egg at the adoption plaza and argue over who should protect it.",
+        "The egg begins to wobble and glow brighter with every step.",
+        "At the last moment, the plan goes completely wrong in the funniest possible way.",
+        "It hatches into a tiny blocky duck that follows both of them. Noob calmly points out the one tiny detail Mo missed."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Mystery Pet Egg",
+        "A Tiny Mix-Up",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "recoil",
+        "cheer"
+      ],
+      "expressions": [
+        "shocked",
+        "angry",
+        "shocked",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_032",
+      "title": "The Mystery Pet Egg: The Secret Helper",
+      "backdrop": "adoption_plaza",
+      "hook": "THE MYSTERY PET EGG!",
+      "narration": "Mo and Noob find a mysterious egg at the adoption plaza and argue over who should protect it. The egg begins to wobble and glow brighter with every step. A mysterious helper appears and changes everything. It hatches into a tiny blocky duck that follows both of them. It turns out the helper was quietly helping them all along.",
+      "beats": [
+        "Mo and Noob find a mysterious egg at the adoption plaza and argue over who should protect it.",
+        "The egg begins to wobble and glow brighter with every step.",
+        "A mysterious helper appears and changes everything.",
+        "It hatches into a tiny blocky duck that follows both of them. It turns out the helper was quietly helping them all along."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Mystery Pet Egg",
+        "The Secret Helper",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "recoil",
+        "run",
+        "sit"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "smirk",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_033",
+      "title": "The Mystery Pet Egg: The Wrong Button",
+      "backdrop": "adoption_plaza",
+      "hook": "THE MYSTERY PET EGG!",
+      "narration": "Mo and Noob find a mysterious egg at the adoption plaza and argue over who should protect it. The egg begins to wobble and glow brighter with every step. Mo presses the wrong button and triggers a ridiculous chain reaction. It hatches into a tiny blocky duck that follows both of them. The button was actually the reset button, and everything returns to normal.",
+      "beats": [
+        "Mo and Noob find a mysterious egg at the adoption plaza and argue over who should protect it.",
+        "The egg begins to wobble and glow brighter with every step.",
+        "Mo presses the wrong button and triggers a ridiculous chain reaction.",
+        "It hatches into a tiny blocky duck that follows both of them. The button was actually the reset button, and everything returns to normal."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Mystery Pet Egg",
+        "The Wrong Button",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "sit",
+        "cheer"
+      ],
+      "expressions": [
+        "smile",
+        "shocked",
+        "dizzy",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_034",
+      "title": "The Mystery Pet Egg: The Unexpected Winner",
+      "backdrop": "adoption_plaza",
+      "hook": "THE MYSTERY PET EGG!",
+      "narration": "Mo and Noob find a mysterious egg at the adoption plaza and argue over who should protect it. The egg begins to wobble and glow brighter with every step. Mo is certain he has won, but Noob quietly takes the lead. It hatches into a tiny blocky duck that follows both of them. The real winner is the tiny side character nobody noticed.",
+      "beats": [
+        "Mo and Noob find a mysterious egg at the adoption plaza and argue over who should protect it.",
+        "The egg begins to wobble and glow brighter with every step.",
+        "Mo is certain he has won, but Noob quietly takes the lead.",
+        "It hatches into a tiny blocky duck that follows both of them. The real winner is the tiny side character nobody noticed."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Mystery Pet Egg",
+        "The Unexpected Winner",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "run",
+        "recoil",
+        "idle"
+      ],
+      "expressions": [
+        "shocked",
+        "angry",
+        "smirk",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_035",
+      "title": "The Mystery Pet Egg: The Copycat",
+      "backdrop": "adoption_plaza",
+      "hook": "THE MYSTERY PET EGG!",
+      "narration": "Mo and Noob find a mysterious egg at the adoption plaza and argue over who should protect it. The egg begins to wobble and glow brighter with every step. A strange copy of Mo appears and repeats every move. It hatches into a tiny blocky duck that follows both of them. The copycat is only a reflection in a shiny surface.",
+      "beats": [
+        "Mo and Noob find a mysterious egg at the adoption plaza and argue over who should protect it.",
+        "The egg begins to wobble and glow brighter with every step.",
+        "A strange copy of Mo appears and repeats every move.",
+        "It hatches into a tiny blocky duck that follows both of them. The copycat is only a reflection in a shiny surface."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Mystery Pet Egg",
+        "The Copycat",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "recoil",
+        "run",
+        "cheer"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "deadpan",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_036",
+      "title": "The Mystery Pet Egg: The Surprise Swap",
+      "backdrop": "adoption_plaza",
+      "hook": "THE MYSTERY PET EGG!",
+      "narration": "Mo and Noob find a mysterious egg at the adoption plaza and argue over who should protect it. The egg begins to wobble and glow brighter with every step. The friends suddenly find their places switched. It hatches into a tiny blocky duck that follows both of them. They discover they were standing on a rotating platform.",
+      "beats": [
+        "Mo and Noob find a mysterious egg at the adoption plaza and argue over who should protect it.",
+        "The egg begins to wobble and glow brighter with every step.",
+        "The friends suddenly find their places switched.",
+        "It hatches into a tiny blocky duck that follows both of them. They discover they were standing on a rotating platform."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Mystery Pet Egg",
+        "The Surprise Swap",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "sit",
+        "idle",
+        "recoil",
+        "walk"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "shocked",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_037",
+      "title": "The Mystery Pet Egg: The Silly Alarm",
+      "backdrop": "adoption_plaza",
+      "hook": "THE MYSTERY PET EGG!",
+      "narration": "Mo and Noob find a mysterious egg at the adoption plaza and argue over who should protect it. The egg begins to wobble and glow brighter with every step. A loud alarm makes both friends freeze. It hatches into a tiny blocky duck that follows both of them. It is only a microwave timer ringing nearby.",
+      "beats": [
+        "Mo and Noob find a mysterious egg at the adoption plaza and argue over who should protect it.",
+        "The egg begins to wobble and glow brighter with every step.",
+        "A loud alarm makes both friends freeze.",
+        "It hatches into a tiny blocky duck that follows both of them. It is only a microwave timer ringing nearby."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Mystery Pet Egg",
+        "The Silly Alarm",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "run",
+        "recoil",
+        "walk",
+        "cheer"
+      ],
+      "expressions": [
+        "grin",
+        "shocked",
+        "worried",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_038",
+      "title": "The Mystery Pet Egg: The Hidden Shortcut",
+      "backdrop": "adoption_plaza",
+      "hook": "THE MYSTERY PET EGG!",
+      "narration": "Mo and Noob find a mysterious egg at the adoption plaza and argue over who should protect it. The egg begins to wobble and glow brighter with every step. Noob disappears and reappears ahead of Mo. It hatches into a tiny blocky duck that follows both of them. He found a normal doorway that Mo somehow walked past.",
+      "beats": [
+        "Mo and Noob find a mysterious egg at the adoption plaza and argue over who should protect it.",
+        "The egg begins to wobble and glow brighter with every step.",
+        "Noob disappears and reappears ahead of Mo.",
+        "It hatches into a tiny blocky duck that follows both of them. He found a normal doorway that Mo somehow walked past."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Mystery Pet Egg",
+        "The Hidden Shortcut",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "idle",
+        "run",
+        "recoil"
+      ],
+      "expressions": [
+        "shocked",
+        "smirk",
+        "shocked",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_039",
+      "title": "The Mystery Pet Egg: The Kindest Ending",
+      "backdrop": "adoption_plaza",
+      "hook": "THE MYSTERY PET EGG!",
+      "narration": "Mo and Noob find a mysterious egg at the adoption plaza and argue over who should protect it. The egg begins to wobble and glow brighter with every step. The challenge becomes harder than either expected. It hatches into a tiny blocky duck that follows both of them. They stop competing and solve it by helping each other.",
+      "beats": [
+        "Mo and Noob find a mysterious egg at the adoption plaza and argue over who should protect it.",
+        "The egg begins to wobble and glow brighter with every step.",
+        "The challenge becomes harder than either expected.",
+        "It hatches into a tiny blocky duck that follows both of them. They stop competing and solve it by helping each other."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Mystery Pet Egg",
+        "The Kindest Ending",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "cheer",
+        "sit"
+      ],
+      "expressions": [
+        "deadpan",
+        "shocked",
+        "grin",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_040",
+      "title": "The Mystery Pet Egg: The Big Reveal",
+      "backdrop": "adoption_plaza",
+      "hook": "THE MYSTERY PET EGG!",
+      "narration": "Mo and Noob find a mysterious egg at the adoption plaza and argue over who should protect it. The egg begins to wobble and glow brighter with every step. Mo prepares for a huge dramatic reveal. It hatches into a tiny blocky duck that follows both of them. The surprise is wonderfully ordinary, and both burst out laughing.",
+      "beats": [
+        "Mo and Noob find a mysterious egg at the adoption plaza and argue over who should protect it.",
+        "The egg begins to wobble and glow brighter with every step.",
+        "Mo prepares for a huge dramatic reveal.",
+        "It hatches into a tiny blocky duck that follows both of them. The surprise is wonderfully ordinary, and both burst out laughing."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Mystery Pet Egg",
+        "The Big Reveal",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "recoil",
+        "walk",
+        "run",
+        "cheer"
+      ],
+      "expressions": [
+        "shocked",
+        "worried",
+        "smirk",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_041",
+      "title": "The Elevator Button: A Tiny Mix-Up",
+      "backdrop": "neon_tower",
+      "hook": "THE ELEVATOR BUTTON!",
+      "narration": "Mo presses every button in a neon tower elevator while Noob calmly watches the floor numbers spin. The elevator stops at a strange floor that neither friend selected. At the last moment, the plan goes completely wrong in the funniest possible way. A friendly maintenance bot has been giving them a surprise rooftop tour. Noob calmly points out the one tiny detail Mo missed.",
+      "beats": [
+        "Mo presses every button in a neon tower elevator while Noob calmly watches the floor numbers spin.",
+        "The elevator stops at a strange floor that neither friend selected.",
+        "At the last moment, the plan goes completely wrong in the funniest possible way.",
+        "A friendly maintenance bot has been giving them a surprise rooftop tour. Noob calmly points out the one tiny detail Mo missed."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Elevator Button",
+        "A Tiny Mix-Up",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "recoil",
+        "cheer"
+      ],
+      "expressions": [
+        "shocked",
+        "angry",
+        "shocked",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_042",
+      "title": "The Elevator Button: The Secret Helper",
+      "backdrop": "neon_tower",
+      "hook": "THE ELEVATOR BUTTON!",
+      "narration": "Mo presses every button in a neon tower elevator while Noob calmly watches the floor numbers spin. The elevator stops at a strange floor that neither friend selected. A mysterious helper appears and changes everything. A friendly maintenance bot has been giving them a surprise rooftop tour. It turns out the helper was quietly helping them all along.",
+      "beats": [
+        "Mo presses every button in a neon tower elevator while Noob calmly watches the floor numbers spin.",
+        "The elevator stops at a strange floor that neither friend selected.",
+        "A mysterious helper appears and changes everything.",
+        "A friendly maintenance bot has been giving them a surprise rooftop tour. It turns out the helper was quietly helping them all along."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Elevator Button",
+        "The Secret Helper",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "recoil",
+        "run",
+        "sit"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "smirk",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_043",
+      "title": "The Elevator Button: The Wrong Button",
+      "backdrop": "neon_tower",
+      "hook": "THE ELEVATOR BUTTON!",
+      "narration": "Mo presses every button in a neon tower elevator while Noob calmly watches the floor numbers spin. The elevator stops at a strange floor that neither friend selected. Mo presses the wrong button and triggers a ridiculous chain reaction. A friendly maintenance bot has been giving them a surprise rooftop tour. The button was actually the reset button, and everything returns to normal.",
+      "beats": [
+        "Mo presses every button in a neon tower elevator while Noob calmly watches the floor numbers spin.",
+        "The elevator stops at a strange floor that neither friend selected.",
+        "Mo presses the wrong button and triggers a ridiculous chain reaction.",
+        "A friendly maintenance bot has been giving them a surprise rooftop tour. The button was actually the reset button, and everything returns to normal."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Elevator Button",
+        "The Wrong Button",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "sit",
+        "cheer"
+      ],
+      "expressions": [
+        "smile",
+        "shocked",
+        "dizzy",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_044",
+      "title": "The Elevator Button: The Unexpected Winner",
+      "backdrop": "neon_tower",
+      "hook": "THE ELEVATOR BUTTON!",
+      "narration": "Mo presses every button in a neon tower elevator while Noob calmly watches the floor numbers spin. The elevator stops at a strange floor that neither friend selected. Mo is certain he has won, but Noob quietly takes the lead. A friendly maintenance bot has been giving them a surprise rooftop tour. The real winner is the tiny side character nobody noticed.",
+      "beats": [
+        "Mo presses every button in a neon tower elevator while Noob calmly watches the floor numbers spin.",
+        "The elevator stops at a strange floor that neither friend selected.",
+        "Mo is certain he has won, but Noob quietly takes the lead.",
+        "A friendly maintenance bot has been giving them a surprise rooftop tour. The real winner is the tiny side character nobody noticed."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Elevator Button",
+        "The Unexpected Winner",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "run",
+        "recoil",
+        "idle"
+      ],
+      "expressions": [
+        "shocked",
+        "angry",
+        "smirk",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_045",
+      "title": "The Elevator Button: The Copycat",
+      "backdrop": "neon_tower",
+      "hook": "THE ELEVATOR BUTTON!",
+      "narration": "Mo presses every button in a neon tower elevator while Noob calmly watches the floor numbers spin. The elevator stops at a strange floor that neither friend selected. A strange copy of Mo appears and repeats every move. A friendly maintenance bot has been giving them a surprise rooftop tour. The copycat is only a reflection in a shiny surface.",
+      "beats": [
+        "Mo presses every button in a neon tower elevator while Noob calmly watches the floor numbers spin.",
+        "The elevator stops at a strange floor that neither friend selected.",
+        "A strange copy of Mo appears and repeats every move.",
+        "A friendly maintenance bot has been giving them a surprise rooftop tour. The copycat is only a reflection in a shiny surface."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Elevator Button",
+        "The Copycat",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "recoil",
+        "run",
+        "cheer"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "deadpan",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_046",
+      "title": "The Elevator Button: The Surprise Swap",
+      "backdrop": "neon_tower",
+      "hook": "THE ELEVATOR BUTTON!",
+      "narration": "Mo presses every button in a neon tower elevator while Noob calmly watches the floor numbers spin. The elevator stops at a strange floor that neither friend selected. The friends suddenly find their places switched. A friendly maintenance bot has been giving them a surprise rooftop tour. They discover they were standing on a rotating platform.",
+      "beats": [
+        "Mo presses every button in a neon tower elevator while Noob calmly watches the floor numbers spin.",
+        "The elevator stops at a strange floor that neither friend selected.",
+        "The friends suddenly find their places switched.",
+        "A friendly maintenance bot has been giving them a surprise rooftop tour. They discover they were standing on a rotating platform."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Elevator Button",
+        "The Surprise Swap",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "sit",
+        "idle",
+        "recoil",
+        "walk"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "shocked",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_047",
+      "title": "The Elevator Button: The Silly Alarm",
+      "backdrop": "neon_tower",
+      "hook": "THE ELEVATOR BUTTON!",
+      "narration": "Mo presses every button in a neon tower elevator while Noob calmly watches the floor numbers spin. The elevator stops at a strange floor that neither friend selected. A loud alarm makes both friends freeze. A friendly maintenance bot has been giving them a surprise rooftop tour. It is only a microwave timer ringing nearby.",
+      "beats": [
+        "Mo presses every button in a neon tower elevator while Noob calmly watches the floor numbers spin.",
+        "The elevator stops at a strange floor that neither friend selected.",
+        "A loud alarm makes both friends freeze.",
+        "A friendly maintenance bot has been giving them a surprise rooftop tour. It is only a microwave timer ringing nearby."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Elevator Button",
+        "The Silly Alarm",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "run",
+        "recoil",
+        "walk",
+        "cheer"
+      ],
+      "expressions": [
+        "grin",
+        "shocked",
+        "worried",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_048",
+      "title": "The Elevator Button: The Hidden Shortcut",
+      "backdrop": "neon_tower",
+      "hook": "THE ELEVATOR BUTTON!",
+      "narration": "Mo presses every button in a neon tower elevator while Noob calmly watches the floor numbers spin. The elevator stops at a strange floor that neither friend selected. Noob disappears and reappears ahead of Mo. A friendly maintenance bot has been giving them a surprise rooftop tour. He found a normal doorway that Mo somehow walked past.",
+      "beats": [
+        "Mo presses every button in a neon tower elevator while Noob calmly watches the floor numbers spin.",
+        "The elevator stops at a strange floor that neither friend selected.",
+        "Noob disappears and reappears ahead of Mo.",
+        "A friendly maintenance bot has been giving them a surprise rooftop tour. He found a normal doorway that Mo somehow walked past."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Elevator Button",
+        "The Hidden Shortcut",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "idle",
+        "run",
+        "recoil"
+      ],
+      "expressions": [
+        "shocked",
+        "smirk",
+        "shocked",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_049",
+      "title": "The Elevator Button: The Kindest Ending",
+      "backdrop": "neon_tower",
+      "hook": "THE ELEVATOR BUTTON!",
+      "narration": "Mo presses every button in a neon tower elevator while Noob calmly watches the floor numbers spin. The elevator stops at a strange floor that neither friend selected. The challenge becomes harder than either expected. A friendly maintenance bot has been giving them a surprise rooftop tour. They stop competing and solve it by helping each other.",
+      "beats": [
+        "Mo presses every button in a neon tower elevator while Noob calmly watches the floor numbers spin.",
+        "The elevator stops at a strange floor that neither friend selected.",
+        "The challenge becomes harder than either expected.",
+        "A friendly maintenance bot has been giving them a surprise rooftop tour. They stop competing and solve it by helping each other."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Elevator Button",
+        "The Kindest Ending",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "cheer",
+        "sit"
+      ],
+      "expressions": [
+        "deadpan",
+        "shocked",
+        "grin",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_050",
+      "title": "The Elevator Button: The Big Reveal",
+      "backdrop": "neon_tower",
+      "hook": "THE ELEVATOR BUTTON!",
+      "narration": "Mo presses every button in a neon tower elevator while Noob calmly watches the floor numbers spin. The elevator stops at a strange floor that neither friend selected. Mo prepares for a huge dramatic reveal. A friendly maintenance bot has been giving them a surprise rooftop tour. The surprise is wonderfully ordinary, and both burst out laughing.",
+      "beats": [
+        "Mo presses every button in a neon tower elevator while Noob calmly watches the floor numbers spin.",
+        "The elevator stops at a strange floor that neither friend selected.",
+        "Mo prepares for a huge dramatic reveal.",
+        "A friendly maintenance bot has been giving them a surprise rooftop tour. The surprise is wonderfully ordinary, and both burst out laughing."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Elevator Button",
+        "The Big Reveal",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "recoil",
+        "walk",
+        "run",
+        "cheer"
+      ],
+      "expressions": [
+        "shocked",
+        "worried",
+        "smirk",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_051",
+      "title": "The 3 A.M. Footstep: A Tiny Mix-Up",
+      "backdrop": "bedroom",
+      "hook": "THE 3 A.M. FOOTSTEP!",
+      "narration": "Mo hears a mysterious sound in the bedroom and wakes Noob to investigate. A shadow moves behind the curtains and the floor creaks again. At the last moment, the plan goes completely wrong in the funniest possible way. The scary shadow is just their blanket draped over a rolling desk chair. Noob calmly points out the one tiny detail Mo missed.",
+      "beats": [
+        "Mo hears a mysterious sound in the bedroom and wakes Noob to investigate.",
+        "A shadow moves behind the curtains and the floor creaks again.",
+        "At the last moment, the plan goes completely wrong in the funniest possible way.",
+        "The scary shadow is just their blanket draped over a rolling desk chair. Noob calmly points out the one tiny detail Mo missed."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The 3 A.M. Footstep",
+        "A Tiny Mix-Up",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "recoil",
+        "cheer"
+      ],
+      "expressions": [
+        "shocked",
+        "angry",
+        "shocked",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_052",
+      "title": "The 3 A.M. Footstep: The Secret Helper",
+      "backdrop": "bedroom",
+      "hook": "THE 3 A.M. FOOTSTEP!",
+      "narration": "Mo hears a mysterious sound in the bedroom and wakes Noob to investigate. A shadow moves behind the curtains and the floor creaks again. A mysterious helper appears and changes everything. The scary shadow is just their blanket draped over a rolling desk chair. It turns out the helper was quietly helping them all along.",
+      "beats": [
+        "Mo hears a mysterious sound in the bedroom and wakes Noob to investigate.",
+        "A shadow moves behind the curtains and the floor creaks again.",
+        "A mysterious helper appears and changes everything.",
+        "The scary shadow is just their blanket draped over a rolling desk chair. It turns out the helper was quietly helping them all along."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The 3 A.M. Footstep",
+        "The Secret Helper",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "recoil",
+        "run",
+        "sit"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "smirk",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_053",
+      "title": "The 3 A.M. Footstep: The Wrong Button",
+      "backdrop": "bedroom",
+      "hook": "THE 3 A.M. FOOTSTEP!",
+      "narration": "Mo hears a mysterious sound in the bedroom and wakes Noob to investigate. A shadow moves behind the curtains and the floor creaks again. Mo presses the wrong button and triggers a ridiculous chain reaction. The scary shadow is just their blanket draped over a rolling desk chair. The button was actually the reset button, and everything returns to normal.",
+      "beats": [
+        "Mo hears a mysterious sound in the bedroom and wakes Noob to investigate.",
+        "A shadow moves behind the curtains and the floor creaks again.",
+        "Mo presses the wrong button and triggers a ridiculous chain reaction.",
+        "The scary shadow is just their blanket draped over a rolling desk chair. The button was actually the reset button, and everything returns to normal."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The 3 A.M. Footstep",
+        "The Wrong Button",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "sit",
+        "cheer"
+      ],
+      "expressions": [
+        "smile",
+        "shocked",
+        "dizzy",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_054",
+      "title": "The 3 A.M. Footstep: The Unexpected Winner",
+      "backdrop": "bedroom",
+      "hook": "THE 3 A.M. FOOTSTEP!",
+      "narration": "Mo hears a mysterious sound in the bedroom and wakes Noob to investigate. A shadow moves behind the curtains and the floor creaks again. Mo is certain he has won, but Noob quietly takes the lead. The scary shadow is just their blanket draped over a rolling desk chair. The real winner is the tiny side character nobody noticed.",
+      "beats": [
+        "Mo hears a mysterious sound in the bedroom and wakes Noob to investigate.",
+        "A shadow moves behind the curtains and the floor creaks again.",
+        "Mo is certain he has won, but Noob quietly takes the lead.",
+        "The scary shadow is just their blanket draped over a rolling desk chair. The real winner is the tiny side character nobody noticed."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The 3 A.M. Footstep",
+        "The Unexpected Winner",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "run",
+        "recoil",
+        "idle"
+      ],
+      "expressions": [
+        "shocked",
+        "angry",
+        "smirk",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_055",
+      "title": "The 3 A.M. Footstep: The Copycat",
+      "backdrop": "bedroom",
+      "hook": "THE 3 A.M. FOOTSTEP!",
+      "narration": "Mo hears a mysterious sound in the bedroom and wakes Noob to investigate. A shadow moves behind the curtains and the floor creaks again. A strange copy of Mo appears and repeats every move. The scary shadow is just their blanket draped over a rolling desk chair. The copycat is only a reflection in a shiny surface.",
+      "beats": [
+        "Mo hears a mysterious sound in the bedroom and wakes Noob to investigate.",
+        "A shadow moves behind the curtains and the floor creaks again.",
+        "A strange copy of Mo appears and repeats every move.",
+        "The scary shadow is just their blanket draped over a rolling desk chair. The copycat is only a reflection in a shiny surface."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The 3 A.M. Footstep",
+        "The Copycat",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "recoil",
+        "run",
+        "cheer"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "deadpan",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_056",
+      "title": "The 3 A.M. Footstep: The Surprise Swap",
+      "backdrop": "bedroom",
+      "hook": "THE 3 A.M. FOOTSTEP!",
+      "narration": "Mo hears a mysterious sound in the bedroom and wakes Noob to investigate. A shadow moves behind the curtains and the floor creaks again. The friends suddenly find their places switched. The scary shadow is just their blanket draped over a rolling desk chair. They discover they were standing on a rotating platform.",
+      "beats": [
+        "Mo hears a mysterious sound in the bedroom and wakes Noob to investigate.",
+        "A shadow moves behind the curtains and the floor creaks again.",
+        "The friends suddenly find their places switched.",
+        "The scary shadow is just their blanket draped over a rolling desk chair. They discover they were standing on a rotating platform."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The 3 A.M. Footstep",
+        "The Surprise Swap",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "sit",
+        "idle",
+        "recoil",
+        "walk"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "shocked",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_057",
+      "title": "The 3 A.M. Footstep: The Silly Alarm",
+      "backdrop": "bedroom",
+      "hook": "THE 3 A.M. FOOTSTEP!",
+      "narration": "Mo hears a mysterious sound in the bedroom and wakes Noob to investigate. A shadow moves behind the curtains and the floor creaks again. A loud alarm makes both friends freeze. The scary shadow is just their blanket draped over a rolling desk chair. It is only a microwave timer ringing nearby.",
+      "beats": [
+        "Mo hears a mysterious sound in the bedroom and wakes Noob to investigate.",
+        "A shadow moves behind the curtains and the floor creaks again.",
+        "A loud alarm makes both friends freeze.",
+        "The scary shadow is just their blanket draped over a rolling desk chair. It is only a microwave timer ringing nearby."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The 3 A.M. Footstep",
+        "The Silly Alarm",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "run",
+        "recoil",
+        "walk",
+        "cheer"
+      ],
+      "expressions": [
+        "grin",
+        "shocked",
+        "worried",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_058",
+      "title": "The 3 A.M. Footstep: The Hidden Shortcut",
+      "backdrop": "bedroom",
+      "hook": "THE 3 A.M. FOOTSTEP!",
+      "narration": "Mo hears a mysterious sound in the bedroom and wakes Noob to investigate. A shadow moves behind the curtains and the floor creaks again. Noob disappears and reappears ahead of Mo. The scary shadow is just their blanket draped over a rolling desk chair. He found a normal doorway that Mo somehow walked past.",
+      "beats": [
+        "Mo hears a mysterious sound in the bedroom and wakes Noob to investigate.",
+        "A shadow moves behind the curtains and the floor creaks again.",
+        "Noob disappears and reappears ahead of Mo.",
+        "The scary shadow is just their blanket draped over a rolling desk chair. He found a normal doorway that Mo somehow walked past."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The 3 A.M. Footstep",
+        "The Hidden Shortcut",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "idle",
+        "run",
+        "recoil"
+      ],
+      "expressions": [
+        "shocked",
+        "smirk",
+        "shocked",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_059",
+      "title": "The 3 A.M. Footstep: The Kindest Ending",
+      "backdrop": "bedroom",
+      "hook": "THE 3 A.M. FOOTSTEP!",
+      "narration": "Mo hears a mysterious sound in the bedroom and wakes Noob to investigate. A shadow moves behind the curtains and the floor creaks again. The challenge becomes harder than either expected. The scary shadow is just their blanket draped over a rolling desk chair. They stop competing and solve it by helping each other.",
+      "beats": [
+        "Mo hears a mysterious sound in the bedroom and wakes Noob to investigate.",
+        "A shadow moves behind the curtains and the floor creaks again.",
+        "The challenge becomes harder than either expected.",
+        "The scary shadow is just their blanket draped over a rolling desk chair. They stop competing and solve it by helping each other."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The 3 A.M. Footstep",
+        "The Kindest Ending",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "cheer",
+        "sit"
+      ],
+      "expressions": [
+        "deadpan",
+        "shocked",
+        "grin",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_060",
+      "title": "The 3 A.M. Footstep: The Big Reveal",
+      "backdrop": "bedroom",
+      "hook": "THE 3 A.M. FOOTSTEP!",
+      "narration": "Mo hears a mysterious sound in the bedroom and wakes Noob to investigate. A shadow moves behind the curtains and the floor creaks again. Mo prepares for a huge dramatic reveal. The scary shadow is just their blanket draped over a rolling desk chair. The surprise is wonderfully ordinary, and both burst out laughing.",
+      "beats": [
+        "Mo hears a mysterious sound in the bedroom and wakes Noob to investigate.",
+        "A shadow moves behind the curtains and the floor creaks again.",
+        "Mo prepares for a huge dramatic reveal.",
+        "The scary shadow is just their blanket draped over a rolling desk chair. The surprise is wonderfully ordinary, and both burst out laughing."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The 3 A.M. Footstep",
+        "The Big Reveal",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "recoil",
+        "walk",
+        "run",
+        "cheer"
+      ],
+      "expressions": [
+        "shocked",
+        "worried",
+        "smirk",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_061",
+      "title": "The Impossible Obby Jump: A Tiny Mix-Up",
+      "backdrop": "obby_sky",
+      "hook": "THE IMPOSSIBLE OBBY JUMP!",
+      "narration": "Mo challenges Noob to cross a floating obstacle course without falling into the clouds. The final platform keeps sliding away just as Mo jumps. At the last moment, the plan goes completely wrong in the funniest possible way. Noob spots a hidden spring pad underneath the starting platform. Noob calmly points out the one tiny detail Mo missed.",
+      "beats": [
+        "Mo challenges Noob to cross a floating obstacle course without falling into the clouds.",
+        "The final platform keeps sliding away just as Mo jumps.",
+        "At the last moment, the plan goes completely wrong in the funniest possible way.",
+        "Noob spots a hidden spring pad underneath the starting platform. Noob calmly points out the one tiny detail Mo missed."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Impossible Obby Jump",
+        "A Tiny Mix-Up",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "recoil",
+        "cheer"
+      ],
+      "expressions": [
+        "shocked",
+        "angry",
+        "shocked",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_062",
+      "title": "The Impossible Obby Jump: The Secret Helper",
+      "backdrop": "obby_sky",
+      "hook": "THE IMPOSSIBLE OBBY JUMP!",
+      "narration": "Mo challenges Noob to cross a floating obstacle course without falling into the clouds. The final platform keeps sliding away just as Mo jumps. A mysterious helper appears and changes everything. Noob spots a hidden spring pad underneath the starting platform. It turns out the helper was quietly helping them all along.",
+      "beats": [
+        "Mo challenges Noob to cross a floating obstacle course without falling into the clouds.",
+        "The final platform keeps sliding away just as Mo jumps.",
+        "A mysterious helper appears and changes everything.",
+        "Noob spots a hidden spring pad underneath the starting platform. It turns out the helper was quietly helping them all along."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Impossible Obby Jump",
+        "The Secret Helper",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "recoil",
+        "run",
+        "sit"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "smirk",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_063",
+      "title": "The Impossible Obby Jump: The Wrong Button",
+      "backdrop": "obby_sky",
+      "hook": "THE IMPOSSIBLE OBBY JUMP!",
+      "narration": "Mo challenges Noob to cross a floating obstacle course without falling into the clouds. The final platform keeps sliding away just as Mo jumps. Mo presses the wrong button and triggers a ridiculous chain reaction. Noob spots a hidden spring pad underneath the starting platform. The button was actually the reset button, and everything returns to normal.",
+      "beats": [
+        "Mo challenges Noob to cross a floating obstacle course without falling into the clouds.",
+        "The final platform keeps sliding away just as Mo jumps.",
+        "Mo presses the wrong button and triggers a ridiculous chain reaction.",
+        "Noob spots a hidden spring pad underneath the starting platform. The button was actually the reset button, and everything returns to normal."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Impossible Obby Jump",
+        "The Wrong Button",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "sit",
+        "cheer"
+      ],
+      "expressions": [
+        "smile",
+        "shocked",
+        "dizzy",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_064",
+      "title": "The Impossible Obby Jump: The Unexpected Winner",
+      "backdrop": "obby_sky",
+      "hook": "THE IMPOSSIBLE OBBY JUMP!",
+      "narration": "Mo challenges Noob to cross a floating obstacle course without falling into the clouds. The final platform keeps sliding away just as Mo jumps. Mo is certain he has won, but Noob quietly takes the lead. Noob spots a hidden spring pad underneath the starting platform. The real winner is the tiny side character nobody noticed.",
+      "beats": [
+        "Mo challenges Noob to cross a floating obstacle course without falling into the clouds.",
+        "The final platform keeps sliding away just as Mo jumps.",
+        "Mo is certain he has won, but Noob quietly takes the lead.",
+        "Noob spots a hidden spring pad underneath the starting platform. The real winner is the tiny side character nobody noticed."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Impossible Obby Jump",
+        "The Unexpected Winner",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "run",
+        "recoil",
+        "idle"
+      ],
+      "expressions": [
+        "shocked",
+        "angry",
+        "smirk",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_065",
+      "title": "The Impossible Obby Jump: The Copycat",
+      "backdrop": "obby_sky",
+      "hook": "THE IMPOSSIBLE OBBY JUMP!",
+      "narration": "Mo challenges Noob to cross a floating obstacle course without falling into the clouds. The final platform keeps sliding away just as Mo jumps. A strange copy of Mo appears and repeats every move. Noob spots a hidden spring pad underneath the starting platform. The copycat is only a reflection in a shiny surface.",
+      "beats": [
+        "Mo challenges Noob to cross a floating obstacle course without falling into the clouds.",
+        "The final platform keeps sliding away just as Mo jumps.",
+        "A strange copy of Mo appears and repeats every move.",
+        "Noob spots a hidden spring pad underneath the starting platform. The copycat is only a reflection in a shiny surface."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Impossible Obby Jump",
+        "The Copycat",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "recoil",
+        "run",
+        "cheer"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "deadpan",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_066",
+      "title": "The Impossible Obby Jump: The Surprise Swap",
+      "backdrop": "obby_sky",
+      "hook": "THE IMPOSSIBLE OBBY JUMP!",
+      "narration": "Mo challenges Noob to cross a floating obstacle course without falling into the clouds. The final platform keeps sliding away just as Mo jumps. The friends suddenly find their places switched. Noob spots a hidden spring pad underneath the starting platform. They discover they were standing on a rotating platform.",
+      "beats": [
+        "Mo challenges Noob to cross a floating obstacle course without falling into the clouds.",
+        "The final platform keeps sliding away just as Mo jumps.",
+        "The friends suddenly find their places switched.",
+        "Noob spots a hidden spring pad underneath the starting platform. They discover they were standing on a rotating platform."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Impossible Obby Jump",
+        "The Surprise Swap",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "sit",
+        "idle",
+        "recoil",
+        "walk"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "shocked",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_067",
+      "title": "The Impossible Obby Jump: The Silly Alarm",
+      "backdrop": "obby_sky",
+      "hook": "THE IMPOSSIBLE OBBY JUMP!",
+      "narration": "Mo challenges Noob to cross a floating obstacle course without falling into the clouds. The final platform keeps sliding away just as Mo jumps. A loud alarm makes both friends freeze. Noob spots a hidden spring pad underneath the starting platform. It is only a microwave timer ringing nearby.",
+      "beats": [
+        "Mo challenges Noob to cross a floating obstacle course without falling into the clouds.",
+        "The final platform keeps sliding away just as Mo jumps.",
+        "A loud alarm makes both friends freeze.",
+        "Noob spots a hidden spring pad underneath the starting platform. It is only a microwave timer ringing nearby."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Impossible Obby Jump",
+        "The Silly Alarm",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "run",
+        "recoil",
+        "walk",
+        "cheer"
+      ],
+      "expressions": [
+        "grin",
+        "shocked",
+        "worried",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_068",
+      "title": "The Impossible Obby Jump: The Hidden Shortcut",
+      "backdrop": "obby_sky",
+      "hook": "THE IMPOSSIBLE OBBY JUMP!",
+      "narration": "Mo challenges Noob to cross a floating obstacle course without falling into the clouds. The final platform keeps sliding away just as Mo jumps. Noob disappears and reappears ahead of Mo. Noob spots a hidden spring pad underneath the starting platform. He found a normal doorway that Mo somehow walked past.",
+      "beats": [
+        "Mo challenges Noob to cross a floating obstacle course without falling into the clouds.",
+        "The final platform keeps sliding away just as Mo jumps.",
+        "Noob disappears and reappears ahead of Mo.",
+        "Noob spots a hidden spring pad underneath the starting platform. He found a normal doorway that Mo somehow walked past."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Impossible Obby Jump",
+        "The Hidden Shortcut",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "idle",
+        "run",
+        "recoil"
+      ],
+      "expressions": [
+        "shocked",
+        "smirk",
+        "shocked",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_069",
+      "title": "The Impossible Obby Jump: The Kindest Ending",
+      "backdrop": "obby_sky",
+      "hook": "THE IMPOSSIBLE OBBY JUMP!",
+      "narration": "Mo challenges Noob to cross a floating obstacle course without falling into the clouds. The final platform keeps sliding away just as Mo jumps. The challenge becomes harder than either expected. Noob spots a hidden spring pad underneath the starting platform. They stop competing and solve it by helping each other.",
+      "beats": [
+        "Mo challenges Noob to cross a floating obstacle course without falling into the clouds.",
+        "The final platform keeps sliding away just as Mo jumps.",
+        "The challenge becomes harder than either expected.",
+        "Noob spots a hidden spring pad underneath the starting platform. They stop competing and solve it by helping each other."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Impossible Obby Jump",
+        "The Kindest Ending",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "cheer",
+        "sit"
+      ],
+      "expressions": [
+        "deadpan",
+        "shocked",
+        "grin",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_070",
+      "title": "The Impossible Obby Jump: The Big Reveal",
+      "backdrop": "obby_sky",
+      "hook": "THE IMPOSSIBLE OBBY JUMP!",
+      "narration": "Mo challenges Noob to cross a floating obstacle course without falling into the clouds. The final platform keeps sliding away just as Mo jumps. Mo prepares for a huge dramatic reveal. Noob spots a hidden spring pad underneath the starting platform. The surprise is wonderfully ordinary, and both burst out laughing.",
+      "beats": [
+        "Mo challenges Noob to cross a floating obstacle course without falling into the clouds.",
+        "The final platform keeps sliding away just as Mo jumps.",
+        "Mo prepares for a huge dramatic reveal.",
+        "Noob spots a hidden spring pad underneath the starting platform. The surprise is wonderfully ordinary, and both burst out laughing."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Impossible Obby Jump",
+        "The Big Reveal",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "recoil",
+        "walk",
+        "run",
+        "cheer"
+      ],
+      "expressions": [
+        "shocked",
+        "worried",
+        "smirk",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_071",
+      "title": "The Runaway Delivery Box: A Tiny Mix-Up",
+      "backdrop": "street",
+      "hook": "THE RUNAWAY DELIVERY BOX!",
+      "narration": "A delivery box rolls down the street and Mo chases it while Noob tries to block the road. The box dodges every turn like it knows where it is going. At the last moment, the plan goes completely wrong in the funniest possible way. A tiny puppy is pushing it from inside because the box is full of squeaky toys. Noob calmly points out the one tiny detail Mo missed.",
+      "beats": [
+        "A delivery box rolls down the street and Mo chases it while Noob tries to block the road.",
+        "The box dodges every turn like it knows where it is going.",
+        "At the last moment, the plan goes completely wrong in the funniest possible way.",
+        "A tiny puppy is pushing it from inside because the box is full of squeaky toys. Noob calmly points out the one tiny detail Mo missed."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Runaway Delivery Box",
+        "A Tiny Mix-Up",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "recoil",
+        "cheer"
+      ],
+      "expressions": [
+        "shocked",
+        "angry",
+        "shocked",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_072",
+      "title": "The Runaway Delivery Box: The Secret Helper",
+      "backdrop": "street",
+      "hook": "THE RUNAWAY DELIVERY BOX!",
+      "narration": "A delivery box rolls down the street and Mo chases it while Noob tries to block the road. The box dodges every turn like it knows where it is going. A mysterious helper appears and changes everything. A tiny puppy is pushing it from inside because the box is full of squeaky toys. It turns out the helper was quietly helping them all along.",
+      "beats": [
+        "A delivery box rolls down the street and Mo chases it while Noob tries to block the road.",
+        "The box dodges every turn like it knows where it is going.",
+        "A mysterious helper appears and changes everything.",
+        "A tiny puppy is pushing it from inside because the box is full of squeaky toys. It turns out the helper was quietly helping them all along."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Runaway Delivery Box",
+        "The Secret Helper",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "recoil",
+        "run",
+        "sit"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "smirk",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_073",
+      "title": "The Runaway Delivery Box: The Wrong Button",
+      "backdrop": "street",
+      "hook": "THE RUNAWAY DELIVERY BOX!",
+      "narration": "A delivery box rolls down the street and Mo chases it while Noob tries to block the road. The box dodges every turn like it knows where it is going. Mo presses the wrong button and triggers a ridiculous chain reaction. A tiny puppy is pushing it from inside because the box is full of squeaky toys. The button was actually the reset button, and everything returns to normal.",
+      "beats": [
+        "A delivery box rolls down the street and Mo chases it while Noob tries to block the road.",
+        "The box dodges every turn like it knows where it is going.",
+        "Mo presses the wrong button and triggers a ridiculous chain reaction.",
+        "A tiny puppy is pushing it from inside because the box is full of squeaky toys. The button was actually the reset button, and everything returns to normal."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Runaway Delivery Box",
+        "The Wrong Button",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "sit",
+        "cheer"
+      ],
+      "expressions": [
+        "smile",
+        "shocked",
+        "dizzy",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_074",
+      "title": "The Runaway Delivery Box: The Unexpected Winner",
+      "backdrop": "street",
+      "hook": "THE RUNAWAY DELIVERY BOX!",
+      "narration": "A delivery box rolls down the street and Mo chases it while Noob tries to block the road. The box dodges every turn like it knows where it is going. Mo is certain he has won, but Noob quietly takes the lead. A tiny puppy is pushing it from inside because the box is full of squeaky toys. The real winner is the tiny side character nobody noticed.",
+      "beats": [
+        "A delivery box rolls down the street and Mo chases it while Noob tries to block the road.",
+        "The box dodges every turn like it knows where it is going.",
+        "Mo is certain he has won, but Noob quietly takes the lead.",
+        "A tiny puppy is pushing it from inside because the box is full of squeaky toys. The real winner is the tiny side character nobody noticed."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Runaway Delivery Box",
+        "The Unexpected Winner",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "run",
+        "recoil",
+        "idle"
+      ],
+      "expressions": [
+        "shocked",
+        "angry",
+        "smirk",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_075",
+      "title": "The Runaway Delivery Box: The Copycat",
+      "backdrop": "street",
+      "hook": "THE RUNAWAY DELIVERY BOX!",
+      "narration": "A delivery box rolls down the street and Mo chases it while Noob tries to block the road. The box dodges every turn like it knows where it is going. A strange copy of Mo appears and repeats every move. A tiny puppy is pushing it from inside because the box is full of squeaky toys. The copycat is only a reflection in a shiny surface.",
+      "beats": [
+        "A delivery box rolls down the street and Mo chases it while Noob tries to block the road.",
+        "The box dodges every turn like it knows where it is going.",
+        "A strange copy of Mo appears and repeats every move.",
+        "A tiny puppy is pushing it from inside because the box is full of squeaky toys. The copycat is only a reflection in a shiny surface."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Runaway Delivery Box",
+        "The Copycat",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "recoil",
+        "run",
+        "cheer"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "deadpan",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_076",
+      "title": "The Runaway Delivery Box: The Surprise Swap",
+      "backdrop": "street",
+      "hook": "THE RUNAWAY DELIVERY BOX!",
+      "narration": "A delivery box rolls down the street and Mo chases it while Noob tries to block the road. The box dodges every turn like it knows where it is going. The friends suddenly find their places switched. A tiny puppy is pushing it from inside because the box is full of squeaky toys. They discover they were standing on a rotating platform.",
+      "beats": [
+        "A delivery box rolls down the street and Mo chases it while Noob tries to block the road.",
+        "The box dodges every turn like it knows where it is going.",
+        "The friends suddenly find their places switched.",
+        "A tiny puppy is pushing it from inside because the box is full of squeaky toys. They discover they were standing on a rotating platform."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Runaway Delivery Box",
+        "The Surprise Swap",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "sit",
+        "idle",
+        "recoil",
+        "walk"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "shocked",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_077",
+      "title": "The Runaway Delivery Box: The Silly Alarm",
+      "backdrop": "street",
+      "hook": "THE RUNAWAY DELIVERY BOX!",
+      "narration": "A delivery box rolls down the street and Mo chases it while Noob tries to block the road. The box dodges every turn like it knows where it is going. A loud alarm makes both friends freeze. A tiny puppy is pushing it from inside because the box is full of squeaky toys. It is only a microwave timer ringing nearby.",
+      "beats": [
+        "A delivery box rolls down the street and Mo chases it while Noob tries to block the road.",
+        "The box dodges every turn like it knows where it is going.",
+        "A loud alarm makes both friends freeze.",
+        "A tiny puppy is pushing it from inside because the box is full of squeaky toys. It is only a microwave timer ringing nearby."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Runaway Delivery Box",
+        "The Silly Alarm",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "run",
+        "recoil",
+        "walk",
+        "cheer"
+      ],
+      "expressions": [
+        "grin",
+        "shocked",
+        "worried",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_078",
+      "title": "The Runaway Delivery Box: The Hidden Shortcut",
+      "backdrop": "street",
+      "hook": "THE RUNAWAY DELIVERY BOX!",
+      "narration": "A delivery box rolls down the street and Mo chases it while Noob tries to block the road. The box dodges every turn like it knows where it is going. Noob disappears and reappears ahead of Mo. A tiny puppy is pushing it from inside because the box is full of squeaky toys. He found a normal doorway that Mo somehow walked past.",
+      "beats": [
+        "A delivery box rolls down the street and Mo chases it while Noob tries to block the road.",
+        "The box dodges every turn like it knows where it is going.",
+        "Noob disappears and reappears ahead of Mo.",
+        "A tiny puppy is pushing it from inside because the box is full of squeaky toys. He found a normal doorway that Mo somehow walked past."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Runaway Delivery Box",
+        "The Hidden Shortcut",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "idle",
+        "run",
+        "recoil"
+      ],
+      "expressions": [
+        "shocked",
+        "smirk",
+        "shocked",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_079",
+      "title": "The Runaway Delivery Box: The Kindest Ending",
+      "backdrop": "street",
+      "hook": "THE RUNAWAY DELIVERY BOX!",
+      "narration": "A delivery box rolls down the street and Mo chases it while Noob tries to block the road. The box dodges every turn like it knows where it is going. The challenge becomes harder than either expected. A tiny puppy is pushing it from inside because the box is full of squeaky toys. They stop competing and solve it by helping each other.",
+      "beats": [
+        "A delivery box rolls down the street and Mo chases it while Noob tries to block the road.",
+        "The box dodges every turn like it knows where it is going.",
+        "The challenge becomes harder than either expected.",
+        "A tiny puppy is pushing it from inside because the box is full of squeaky toys. They stop competing and solve it by helping each other."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Runaway Delivery Box",
+        "The Kindest Ending",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "cheer",
+        "sit"
+      ],
+      "expressions": [
+        "deadpan",
+        "shocked",
+        "grin",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_080",
+      "title": "The Runaway Delivery Box: The Big Reveal",
+      "backdrop": "street",
+      "hook": "THE RUNAWAY DELIVERY BOX!",
+      "narration": "A delivery box rolls down the street and Mo chases it while Noob tries to block the road. The box dodges every turn like it knows where it is going. Mo prepares for a huge dramatic reveal. A tiny puppy is pushing it from inside because the box is full of squeaky toys. The surprise is wonderfully ordinary, and both burst out laughing.",
+      "beats": [
+        "A delivery box rolls down the street and Mo chases it while Noob tries to block the road.",
+        "The box dodges every turn like it knows where it is going.",
+        "Mo prepares for a huge dramatic reveal.",
+        "A tiny puppy is pushing it from inside because the box is full of squeaky toys. The surprise is wonderfully ordinary, and both burst out laughing."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Runaway Delivery Box",
+        "The Big Reveal",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "recoil",
+        "walk",
+        "run",
+        "cheer"
+      ],
+      "expressions": [
+        "shocked",
+        "worried",
+        "smirk",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_081",
+      "title": "The Room 404 Mix-Up: A Tiny Mix-Up",
+      "backdrop": "hotel_corridor",
+      "hook": "THE ROOM 404 MIX-UP!",
+      "narration": "Mo and Noob search a hotel corridor for their room after the key card stops working. Every door opens to a different silly surprise. At the last moment, the plan goes completely wrong in the funniest possible way. They discover they have been holding the room key upside down. Noob calmly points out the one tiny detail Mo missed.",
+      "beats": [
+        "Mo and Noob search a hotel corridor for their room after the key card stops working.",
+        "Every door opens to a different silly surprise.",
+        "At the last moment, the plan goes completely wrong in the funniest possible way.",
+        "They discover they have been holding the room key upside down. Noob calmly points out the one tiny detail Mo missed."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Room 404 Mix-Up",
+        "A Tiny Mix-Up",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "recoil",
+        "cheer"
+      ],
+      "expressions": [
+        "shocked",
+        "angry",
+        "shocked",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_082",
+      "title": "The Room 404 Mix-Up: The Secret Helper",
+      "backdrop": "hotel_corridor",
+      "hook": "THE ROOM 404 MIX-UP!",
+      "narration": "Mo and Noob search a hotel corridor for their room after the key card stops working. Every door opens to a different silly surprise. A mysterious helper appears and changes everything. They discover they have been holding the room key upside down. It turns out the helper was quietly helping them all along.",
+      "beats": [
+        "Mo and Noob search a hotel corridor for their room after the key card stops working.",
+        "Every door opens to a different silly surprise.",
+        "A mysterious helper appears and changes everything.",
+        "They discover they have been holding the room key upside down. It turns out the helper was quietly helping them all along."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Room 404 Mix-Up",
+        "The Secret Helper",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "recoil",
+        "run",
+        "sit"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "smirk",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_083",
+      "title": "The Room 404 Mix-Up: The Wrong Button",
+      "backdrop": "hotel_corridor",
+      "hook": "THE ROOM 404 MIX-UP!",
+      "narration": "Mo and Noob search a hotel corridor for their room after the key card stops working. Every door opens to a different silly surprise. Mo presses the wrong button and triggers a ridiculous chain reaction. They discover they have been holding the room key upside down. The button was actually the reset button, and everything returns to normal.",
+      "beats": [
+        "Mo and Noob search a hotel corridor for their room after the key card stops working.",
+        "Every door opens to a different silly surprise.",
+        "Mo presses the wrong button and triggers a ridiculous chain reaction.",
+        "They discover they have been holding the room key upside down. The button was actually the reset button, and everything returns to normal."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Room 404 Mix-Up",
+        "The Wrong Button",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "sit",
+        "cheer"
+      ],
+      "expressions": [
+        "smile",
+        "shocked",
+        "dizzy",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_084",
+      "title": "The Room 404 Mix-Up: The Unexpected Winner",
+      "backdrop": "hotel_corridor",
+      "hook": "THE ROOM 404 MIX-UP!",
+      "narration": "Mo and Noob search a hotel corridor for their room after the key card stops working. Every door opens to a different silly surprise. Mo is certain he has won, but Noob quietly takes the lead. They discover they have been holding the room key upside down. The real winner is the tiny side character nobody noticed.",
+      "beats": [
+        "Mo and Noob search a hotel corridor for their room after the key card stops working.",
+        "Every door opens to a different silly surprise.",
+        "Mo is certain he has won, but Noob quietly takes the lead.",
+        "They discover they have been holding the room key upside down. The real winner is the tiny side character nobody noticed."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Room 404 Mix-Up",
+        "The Unexpected Winner",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "run",
+        "recoil",
+        "idle"
+      ],
+      "expressions": [
+        "shocked",
+        "angry",
+        "smirk",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_085",
+      "title": "The Room 404 Mix-Up: The Copycat",
+      "backdrop": "hotel_corridor",
+      "hook": "THE ROOM 404 MIX-UP!",
+      "narration": "Mo and Noob search a hotel corridor for their room after the key card stops working. Every door opens to a different silly surprise. A strange copy of Mo appears and repeats every move. They discover they have been holding the room key upside down. The copycat is only a reflection in a shiny surface.",
+      "beats": [
+        "Mo and Noob search a hotel corridor for their room after the key card stops working.",
+        "Every door opens to a different silly surprise.",
+        "A strange copy of Mo appears and repeats every move.",
+        "They discover they have been holding the room key upside down. The copycat is only a reflection in a shiny surface."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Room 404 Mix-Up",
+        "The Copycat",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "recoil",
+        "run",
+        "cheer"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "deadpan",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_086",
+      "title": "The Room 404 Mix-Up: The Surprise Swap",
+      "backdrop": "hotel_corridor",
+      "hook": "THE ROOM 404 MIX-UP!",
+      "narration": "Mo and Noob search a hotel corridor for their room after the key card stops working. Every door opens to a different silly surprise. The friends suddenly find their places switched. They discover they have been holding the room key upside down. They discover they were standing on a rotating platform.",
+      "beats": [
+        "Mo and Noob search a hotel corridor for their room after the key card stops working.",
+        "Every door opens to a different silly surprise.",
+        "The friends suddenly find their places switched.",
+        "They discover they have been holding the room key upside down. They discover they were standing on a rotating platform."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Room 404 Mix-Up",
+        "The Surprise Swap",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "sit",
+        "idle",
+        "recoil",
+        "walk"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "shocked",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_087",
+      "title": "The Room 404 Mix-Up: The Silly Alarm",
+      "backdrop": "hotel_corridor",
+      "hook": "THE ROOM 404 MIX-UP!",
+      "narration": "Mo and Noob search a hotel corridor for their room after the key card stops working. Every door opens to a different silly surprise. A loud alarm makes both friends freeze. They discover they have been holding the room key upside down. It is only a microwave timer ringing nearby.",
+      "beats": [
+        "Mo and Noob search a hotel corridor for their room after the key card stops working.",
+        "Every door opens to a different silly surprise.",
+        "A loud alarm makes both friends freeze.",
+        "They discover they have been holding the room key upside down. It is only a microwave timer ringing nearby."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Room 404 Mix-Up",
+        "The Silly Alarm",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "run",
+        "recoil",
+        "walk",
+        "cheer"
+      ],
+      "expressions": [
+        "grin",
+        "shocked",
+        "worried",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_088",
+      "title": "The Room 404 Mix-Up: The Hidden Shortcut",
+      "backdrop": "hotel_corridor",
+      "hook": "THE ROOM 404 MIX-UP!",
+      "narration": "Mo and Noob search a hotel corridor for their room after the key card stops working. Every door opens to a different silly surprise. Noob disappears and reappears ahead of Mo. They discover they have been holding the room key upside down. He found a normal doorway that Mo somehow walked past.",
+      "beats": [
+        "Mo and Noob search a hotel corridor for their room after the key card stops working.",
+        "Every door opens to a different silly surprise.",
+        "Noob disappears and reappears ahead of Mo.",
+        "They discover they have been holding the room key upside down. He found a normal doorway that Mo somehow walked past."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Room 404 Mix-Up",
+        "The Hidden Shortcut",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "idle",
+        "run",
+        "recoil"
+      ],
+      "expressions": [
+        "shocked",
+        "smirk",
+        "shocked",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_089",
+      "title": "The Room 404 Mix-Up: The Kindest Ending",
+      "backdrop": "hotel_corridor",
+      "hook": "THE ROOM 404 MIX-UP!",
+      "narration": "Mo and Noob search a hotel corridor for their room after the key card stops working. Every door opens to a different silly surprise. The challenge becomes harder than either expected. They discover they have been holding the room key upside down. They stop competing and solve it by helping each other.",
+      "beats": [
+        "Mo and Noob search a hotel corridor for their room after the key card stops working.",
+        "Every door opens to a different silly surprise.",
+        "The challenge becomes harder than either expected.",
+        "They discover they have been holding the room key upside down. They stop competing and solve it by helping each other."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Room 404 Mix-Up",
+        "The Kindest Ending",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "cheer",
+        "sit"
+      ],
+      "expressions": [
+        "deadpan",
+        "shocked",
+        "grin",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_090",
+      "title": "The Room 404 Mix-Up: The Big Reveal",
+      "backdrop": "hotel_corridor",
+      "hook": "THE ROOM 404 MIX-UP!",
+      "narration": "Mo and Noob search a hotel corridor for their room after the key card stops working. Every door opens to a different silly surprise. Mo prepares for a huge dramatic reveal. They discover they have been holding the room key upside down. The surprise is wonderfully ordinary, and both burst out laughing.",
+      "beats": [
+        "Mo and Noob search a hotel corridor for their room after the key card stops working.",
+        "Every door opens to a different silly surprise.",
+        "Mo prepares for a huge dramatic reveal.",
+        "They discover they have been holding the room key upside down. The surprise is wonderfully ordinary, and both burst out laughing."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Room 404 Mix-Up",
+        "The Big Reveal",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "recoil",
+        "walk",
+        "run",
+        "cheer"
+      ],
+      "expressions": [
+        "shocked",
+        "worried",
+        "smirk",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_091",
+      "title": "The Lava Bridge Shortcut: A Tiny Mix-Up",
+      "backdrop": "lava_bridge",
+      "hook": "THE LAVA BRIDGE SHORTCUT!",
+      "narration": "Mo chooses a daring shortcut across a glowing lava bridge while Noob studies the safe stepping stones. The bridge starts to wobble and the last stone disappears. At the last moment, the plan goes completely wrong in the funniest possible way. Noob reveals the glowing path is a harmless training simulator. Noob calmly points out the one tiny detail Mo missed.",
+      "beats": [
+        "Mo chooses a daring shortcut across a glowing lava bridge while Noob studies the safe stepping stones.",
+        "The bridge starts to wobble and the last stone disappears.",
+        "At the last moment, the plan goes completely wrong in the funniest possible way.",
+        "Noob reveals the glowing path is a harmless training simulator. Noob calmly points out the one tiny detail Mo missed."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Lava Bridge Shortcut",
+        "A Tiny Mix-Up",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "recoil",
+        "cheer"
+      ],
+      "expressions": [
+        "shocked",
+        "angry",
+        "shocked",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_092",
+      "title": "The Lava Bridge Shortcut: The Secret Helper",
+      "backdrop": "lava_bridge",
+      "hook": "THE LAVA BRIDGE SHORTCUT!",
+      "narration": "Mo chooses a daring shortcut across a glowing lava bridge while Noob studies the safe stepping stones. The bridge starts to wobble and the last stone disappears. A mysterious helper appears and changes everything. Noob reveals the glowing path is a harmless training simulator. It turns out the helper was quietly helping them all along.",
+      "beats": [
+        "Mo chooses a daring shortcut across a glowing lava bridge while Noob studies the safe stepping stones.",
+        "The bridge starts to wobble and the last stone disappears.",
+        "A mysterious helper appears and changes everything.",
+        "Noob reveals the glowing path is a harmless training simulator. It turns out the helper was quietly helping them all along."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Lava Bridge Shortcut",
+        "The Secret Helper",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "recoil",
+        "run",
+        "sit"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "smirk",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_093",
+      "title": "The Lava Bridge Shortcut: The Wrong Button",
+      "backdrop": "lava_bridge",
+      "hook": "THE LAVA BRIDGE SHORTCUT!",
+      "narration": "Mo chooses a daring shortcut across a glowing lava bridge while Noob studies the safe stepping stones. The bridge starts to wobble and the last stone disappears. Mo presses the wrong button and triggers a ridiculous chain reaction. Noob reveals the glowing path is a harmless training simulator. The button was actually the reset button, and everything returns to normal.",
+      "beats": [
+        "Mo chooses a daring shortcut across a glowing lava bridge while Noob studies the safe stepping stones.",
+        "The bridge starts to wobble and the last stone disappears.",
+        "Mo presses the wrong button and triggers a ridiculous chain reaction.",
+        "Noob reveals the glowing path is a harmless training simulator. The button was actually the reset button, and everything returns to normal."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Lava Bridge Shortcut",
+        "The Wrong Button",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "sit",
+        "cheer"
+      ],
+      "expressions": [
+        "smile",
+        "shocked",
+        "dizzy",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_094",
+      "title": "The Lava Bridge Shortcut: The Unexpected Winner",
+      "backdrop": "lava_bridge",
+      "hook": "THE LAVA BRIDGE SHORTCUT!",
+      "narration": "Mo chooses a daring shortcut across a glowing lava bridge while Noob studies the safe stepping stones. The bridge starts to wobble and the last stone disappears. Mo is certain he has won, but Noob quietly takes the lead. Noob reveals the glowing path is a harmless training simulator. The real winner is the tiny side character nobody noticed.",
+      "beats": [
+        "Mo chooses a daring shortcut across a glowing lava bridge while Noob studies the safe stepping stones.",
+        "The bridge starts to wobble and the last stone disappears.",
+        "Mo is certain he has won, but Noob quietly takes the lead.",
+        "Noob reveals the glowing path is a harmless training simulator. The real winner is the tiny side character nobody noticed."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Lava Bridge Shortcut",
+        "The Unexpected Winner",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "run",
+        "recoil",
+        "idle"
+      ],
+      "expressions": [
+        "shocked",
+        "angry",
+        "smirk",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_095",
+      "title": "The Lava Bridge Shortcut: The Copycat",
+      "backdrop": "lava_bridge",
+      "hook": "THE LAVA BRIDGE SHORTCUT!",
+      "narration": "Mo chooses a daring shortcut across a glowing lava bridge while Noob studies the safe stepping stones. The bridge starts to wobble and the last stone disappears. A strange copy of Mo appears and repeats every move. Noob reveals the glowing path is a harmless training simulator. The copycat is only a reflection in a shiny surface.",
+      "beats": [
+        "Mo chooses a daring shortcut across a glowing lava bridge while Noob studies the safe stepping stones.",
+        "The bridge starts to wobble and the last stone disappears.",
+        "A strange copy of Mo appears and repeats every move.",
+        "Noob reveals the glowing path is a harmless training simulator. The copycat is only a reflection in a shiny surface."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Lava Bridge Shortcut",
+        "The Copycat",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "recoil",
+        "run",
+        "cheer"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "deadpan",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_096",
+      "title": "The Lava Bridge Shortcut: The Surprise Swap",
+      "backdrop": "lava_bridge",
+      "hook": "THE LAVA BRIDGE SHORTCUT!",
+      "narration": "Mo chooses a daring shortcut across a glowing lava bridge while Noob studies the safe stepping stones. The bridge starts to wobble and the last stone disappears. The friends suddenly find their places switched. Noob reveals the glowing path is a harmless training simulator. They discover they were standing on a rotating platform.",
+      "beats": [
+        "Mo chooses a daring shortcut across a glowing lava bridge while Noob studies the safe stepping stones.",
+        "The bridge starts to wobble and the last stone disappears.",
+        "The friends suddenly find their places switched.",
+        "Noob reveals the glowing path is a harmless training simulator. They discover they were standing on a rotating platform."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Lava Bridge Shortcut",
+        "The Surprise Swap",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "sit",
+        "idle",
+        "recoil",
+        "walk"
+      ],
+      "expressions": [
+        "sleepy",
+        "shocked",
+        "shocked",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_097",
+      "title": "The Lava Bridge Shortcut: The Silly Alarm",
+      "backdrop": "lava_bridge",
+      "hook": "THE LAVA BRIDGE SHORTCUT!",
+      "narration": "Mo chooses a daring shortcut across a glowing lava bridge while Noob studies the safe stepping stones. The bridge starts to wobble and the last stone disappears. A loud alarm makes both friends freeze. Noob reveals the glowing path is a harmless training simulator. It is only a microwave timer ringing nearby.",
+      "beats": [
+        "Mo chooses a daring shortcut across a glowing lava bridge while Noob studies the safe stepping stones.",
+        "The bridge starts to wobble and the last stone disappears.",
+        "A loud alarm makes both friends freeze.",
+        "Noob reveals the glowing path is a harmless training simulator. It is only a microwave timer ringing nearby."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Lava Bridge Shortcut",
+        "The Silly Alarm",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "run",
+        "recoil",
+        "walk",
+        "cheer"
+      ],
+      "expressions": [
+        "grin",
+        "shocked",
+        "worried",
+        "grin"
+      ]
+    },
+    {
+      "id": "episode_098",
+      "title": "The Lava Bridge Shortcut: The Hidden Shortcut",
+      "backdrop": "lava_bridge",
+      "hook": "THE LAVA BRIDGE SHORTCUT!",
+      "narration": "Mo chooses a daring shortcut across a glowing lava bridge while Noob studies the safe stepping stones. The bridge starts to wobble and the last stone disappears. Noob disappears and reappears ahead of Mo. Noob reveals the glowing path is a harmless training simulator. He found a normal doorway that Mo somehow walked past.",
+      "beats": [
+        "Mo chooses a daring shortcut across a glowing lava bridge while Noob studies the safe stepping stones.",
+        "The bridge starts to wobble and the last stone disappears.",
+        "Noob disappears and reappears ahead of Mo.",
+        "Noob reveals the glowing path is a harmless training simulator. He found a normal doorway that Mo somehow walked past."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Lava Bridge Shortcut",
+        "The Hidden Shortcut",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "walk",
+        "idle",
+        "run",
+        "recoil"
+      ],
+      "expressions": [
+        "shocked",
+        "smirk",
+        "shocked",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_099",
+      "title": "The Lava Bridge Shortcut: The Kindest Ending",
+      "backdrop": "lava_bridge",
+      "hook": "THE LAVA BRIDGE SHORTCUT!",
+      "narration": "Mo chooses a daring shortcut across a glowing lava bridge while Noob studies the safe stepping stones. The bridge starts to wobble and the last stone disappears. The challenge becomes harder than either expected. Noob reveals the glowing path is a harmless training simulator. They stop competing and solve it by helping each other.",
+      "beats": [
+        "Mo chooses a daring shortcut across a glowing lava bridge while Noob studies the safe stepping stones.",
+        "The bridge starts to wobble and the last stone disappears.",
+        "The challenge becomes harder than either expected.",
+        "Noob reveals the glowing path is a harmless training simulator. They stop competing and solve it by helping each other."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Lava Bridge Shortcut",
+        "The Kindest Ending",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "idle",
+        "run",
+        "cheer",
+        "sit"
+      ],
+      "expressions": [
+        "deadpan",
+        "shocked",
+        "grin",
+        "smile"
+      ]
+    },
+    {
+      "id": "episode_100",
+      "title": "The Lava Bridge Shortcut: The Big Reveal",
+      "backdrop": "lava_bridge",
+      "hook": "THE LAVA BRIDGE SHORTCUT!",
+      "narration": "Mo chooses a daring shortcut across a glowing lava bridge while Noob studies the safe stepping stones. The bridge starts to wobble and the last stone disappears. Mo prepares for a huge dramatic reveal. Noob reveals the glowing path is a harmless training simulator. The surprise is wonderfully ordinary, and both burst out laughing.",
+      "beats": [
+        "Mo chooses a daring shortcut across a glowing lava bridge while Noob studies the safe stepping stones.",
+        "The bridge starts to wobble and the last stone disappears.",
+        "Mo prepares for a huge dramatic reveal.",
+        "Noob reveals the glowing path is a harmless training simulator. The surprise is wonderfully ordinary, and both burst out laughing."
+      ],
+      "chat": [
+        "WAIT!",
+        "OH NO!",
+        "WHAT?!",
+        "WE DID IT!"
+      ],
+      "captions": [
+        "The Lava Bridge Shortcut",
+        "The Big Reveal",
+        "THE BIG TWIST",
+        "FRIENDS WIN TOGETHER"
+      ],
+      "poses": [
+        "recoil",
+        "walk",
+        "run",
+        "cheer"
+      ],
+      "expressions": [
+        "shocked",
+        "worried",
+        "smirk",
+        "grin"
+      ]
+    }
+  ]
+}
