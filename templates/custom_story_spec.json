@@ -5,7 +5,7 @@
   "rig": "chibi-blocky",
   "material": "smooth-plastic",
   "aspect": "9:16",
-  "durationSeconds": 45,
+  "durationSeconds": 15,
   "loop": false,
   "backdrop": "subway_car",
   "constraints": {
@@ -393,5 +393,6 @@
       ],
       "props": []
     }
-  ]
+  ],
+  "narrationEn": "Rush hour is chaos, and Mo has just spotted the last empty seat on the subway. He looks at Noob, then back at the seat. It is a race! Mo charges down the aisle, sure that victory is his. But Noob calmly takes a shortcut and sits down first. Mo skids to a stop. He cannot believe it. The train suddenly jolts, and Mo grabs the overhead strap to keep from falling. Now he is dangling beside Noob like a human keychain. Noob barely even looks up. Mo sighs and says, what a terrible commute!"
 }
