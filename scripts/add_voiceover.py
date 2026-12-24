@@ -15,13 +15,11 @@ VOICE_DIR.mkdir(parents=True, exist_ok=True)
 VOICE_FILE = VOICE_DIR / "full_story.mp3"
 OUTPUT = ROOT / "rblox_tales_voiceover.mp4"
 
-# One narrator tells the entire story. No character voice changes or overlapping dialogue.
+# Short, continuous narration designed to fit the 15-second Short.
 STORY = (
-    "Morning rush hour, and there is only one empty seat on the subway. "
-    "Mo spots it and makes a dash for it. But Noob quietly takes the shortcut "
-    "and grabs the seat first! Mo arrives too late and freezes in disbelief. "
-    "With no seat left, Mo has to hang from the overhead strap. "
-    "What a terrible commute!"
+    "Rush hour! Mo spots the last empty subway seat and races for it. "
+    "But Noob gets there first! Mo loses the seat and ends up hanging "
+    "from the train strap. What a commute!"
 )
 
 PREFERRED_VOICE = "en-US-GuyNeural"
