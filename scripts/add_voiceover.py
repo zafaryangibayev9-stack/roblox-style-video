@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Create one continuous narrator voice-over for the RBlox Tales short."""
+"""Create one continuous narrator voice-over for a 45-second RBlox Tales Short."""
 import asyncio
 import subprocess
 from pathlib import Path
@@ -15,11 +15,14 @@ VOICE_DIR.mkdir(parents=True, exist_ok=True)
 VOICE_FILE = VOICE_DIR / "full_story.mp3"
 OUTPUT = ROOT / "rblox_tales_voiceover.mp4"
 
-# Short, continuous narration designed to fit the 15-second Short.
+# Continuous narration designed for the 45-second Short.
 STORY = (
-    "Rush hour! Mo spots the last empty subway seat and races for it. "
-    "But Noob gets there first! Mo loses the seat and ends up hanging "
-    "from the train strap. What a commute!"
+    "Rush hour is chaos, and Mo has just spotted the last empty seat on the subway. "
+    "He looks at Noob, then back at the seat. It is a race! Mo charges down the aisle, "
+    "sure that victory is his. But Noob calmly takes a shortcut and sits down first. "
+    "Mo skids to a stop. He cannot believe it. The train suddenly jolts, and Mo grabs "
+    "the overhead strap to keep from falling. Now he is dangling beside Noob like a "
+    "human keychain. Noob barely even looks up. Mo sighs and says, what a terrible commute!"
 )
 
 PREFERRED_VOICE = "en-US-GuyNeural"
