@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Select one of 100 unique stories, build its shot beats, and time it from narration."""
+"""Select one of 100 unique stories, build four distinct scene cuts, and time the episode."""
 import json
 import math
 import os
@@ -14,8 +14,6 @@ stories = bank.get("stories", [])
 if len(stories) != 100:
     raise SystemExit(f"Expected exactly 100 stories, found {len(stories)}")
 
-# GitHub increments this number for each new run of this workflow.
-# Re-running the same failed run intentionally reproduces the same episode.
 run_number = max(1, int(os.environ.get("GITHUB_RUN_NUMBER", "1")))
 episode_index = (run_number - 1) % len(stories)
 story = stories[episode_index]
@@ -27,25 +25,34 @@ shots = spec.get("shots", [])
 if len(shots) < 4:
     raise SystemExit("The base scene must contain at least four shots.")
 
+scene_route = story.get("sceneRoute", [])
+if len(scene_route) < 4 or len(set(scene_route[:4])) != 4:
+    raise SystemExit(f"Story {story['id']} must have four different scene backdrops.")
+scene_route = scene_route[:4]
+
 spec["slug"] = story["id"]
 spec["titleEn"] = story["title"]
 spec["titleZh"] = story["title"]
-spec["backdrop"] = story["backdrop"]
+spec["backdrop"] = scene_route[0]
 spec["hookText"] = story["hook"]
 spec["narrationEn"] = story["narration"]
 spec["captions"] = "en"
 spec.pop("stageTargets", None)
-spec["environmentEn"] = f"Roblox-style {story['backdrop'].replace('_', ' ')} scene for {story['title']}."
+spec["environmentEn"] = "Four-cut Roblox story journey: " + " -> ".join(
+    name.replace("_", " ") for name in scene_route
+)
 
 camera_presets = ["close_up", "medium", "wide_two_shot", "medium"]
 for index, shot in enumerate(shots):
     beat = story["beats"][index % len(story["beats"])]
+    backdrop = scene_route[index]
     shot["role"] = ["Hook", "Build-up", "Unexpected twist", "Funny payoff"][index]
-    shot["backdrop"] = story["backdrop"]
+    shot["backdrop"] = backdrop
+    shot["environmentEn"] = f"Distinct Roblox-style {backdrop.replace('_', ' ')} location."
     shot["beatIntent"] = beat
     shot["audienceRead"] = beat
     shot["actionEn"] = beat
-    shot["cameraEn"] = f"{camera_presets[index]} framing in the {story['backdrop'].replace('_', ' ')} setting"
+    shot["cameraEn"] = f"{camera_presets[index]} framing in a visibly different {backdrop.replace('_', ' ')} location"
     shot["faceEn"] = "Mo reacts with expressive Roblox face animation while Noob stays playfully deadpan."
     shot["chatEn"] = story["chat"][index]
     shot["caption"] = story["captions"][index]
@@ -83,7 +90,7 @@ with SPEC_PATH.open("w", encoding="utf-8") as f:
 
 print(f"Selected episode {episode_index + 1}/100: {story['id']}")
 print(f"Title: {story['title']}")
-print(f"Backdrop: {story['backdrop']}")
+print("Scene route: " + " -> ".join(scene_route))
 print(f"Story words: {words}")
 print(f"Estimated narration: {speech_seconds:.1f}s")
 print(f"Rendered episode target: {target_seconds}s")
