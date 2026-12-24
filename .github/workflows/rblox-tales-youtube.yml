@@ -10,7 +10,7 @@ on:
         options:
           - standard
           - high
-        default: standard
+        default: high
       visibility:
         description: YouTube visibility after upload
         required: true
@@ -20,9 +20,13 @@ on:
           - private
           - public
         default: unlisted
+  schedule:
+    # 03:00 and 05:00 Uzbekistan time (UTC+5).
+    - cron: "0 22 * * *"
+    - cron: "0 0 * * *"
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: rblox-tales-youtube-short
@@ -30,13 +34,15 @@ concurrency:
 
 jobs:
   generate:
-    name: Render YouTube Short with English Voices
+    name: Render and publish RBlox Tales Short
     runs-on: ubuntu-latest
     timeout-minutes: 45
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -66,21 +72,20 @@ jobs:
           test -f templates/custom_story_spec.json
           test -f stories/story_bank.json
           test -f scripts/prepare_story_timing.py
+          test -f stories/story_state.json
 
-      - name: Select a unique story and set video length
-        env:
-          GITHUB_RUN_NUMBER: ${{ github.run_number }}
+      - name: Select story part and prepare persistent state
         run: python scripts/prepare_story_timing.py
 
       - name: Render Roblox MP4
         run: |
-          node scripts/render_preview.mjs \
-            --spec templates/custom_story_spec.json \
-            --out-dir out/rblox-tales-youtube-short \
-            --backend auto \
-            --style clear \
-            --quality "${{ inputs.quality }}" \
-            --no-publish-kit \
+          node scripts/render_preview.mjs \\
+            --spec templates/custom_story_spec.json \\
+            --out-dir out/rblox-tales-youtube-short \\
+            --backend auto \\
+            --style clear \\
+            --quality "${{ inputs.quality || 'high' }}" \\
+            --no-publish-kit \\
             --force
 
       - name: Add English narrator and character voices
@@ -96,11 +101,11 @@ jobs:
 
       - name: Create YouTube publish kit
         run: |
-          node scripts/publish_kit.mjs \
-            --video out/rblox-tales-youtube-short/rblox_tales_voiceover.mp4 \
-            --spec templates/custom_story_spec.json \
-            --out-dir out/rblox-tales-youtube-short \
-            --platform shorts \
+          node scripts/publish_kit.mjs \\
+            --video out/rblox-tales-youtube-short/rblox_tales_voiceover.mp4 \\
+            --spec templates/custom_story_spec.json \\
+            --out-dir out/rblox-tales-youtube-short \\
+            --platform shorts \\
             --lang en
 
       - name: Upload Short to YouTube
@@ -108,8 +113,20 @@ jobs:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
-          YOUTUBE_VISIBILITY: ${{ inputs.visibility }}
+          YOUTUBE_VISIBILITY: ${{ github.event_name == 'schedule' && 'public' || inputs.visibility || 'unlisted' }}
         run: python scripts/upload_to_youtube.py
+
+      - name: Save story progress after successful upload
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stories/story_state.json
+          if git diff --cached --quiet; then
+            echo "Story state unchanged."
+          else
+            git commit -m "Advance RBlox Tales story progress"
+            git push
+          fi
 
       - name: Upload YouTube-ready backup files
         uses: actions/upload-artifact@v4
