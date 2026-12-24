@@ -21,7 +21,7 @@ concurrency:
 
 jobs:
   generate:
-    name: Render YouTube Short
+    name: Render YouTube Short with English Voices
     runs-on: ubuntu-latest
     timeout-minutes: 45
 
@@ -34,10 +34,17 @@ jobs:
         with:
           node-version: 22
 
-      - name: Install FFmpeg
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install FFmpeg and voice generator
         run: |
           sudo apt-get update
           sudo apt-get install -y ffmpeg
+          python -m pip install --upgrade pip
+          python -m pip install edge-tts
 
       - name: Verify project files
         run: |
@@ -45,6 +52,7 @@ jobs:
           ffmpeg -version
           test -f scripts/render_preview.mjs
           test -f scripts/publish_kit.mjs
+          test -f scripts/add_voiceover.py
           test -f templates/custom_story_spec.json
 
       - name: Render Roblox MP4
@@ -58,25 +66,22 @@ jobs:
             --no-publish-kit \
             --force
 
-      - name: Verify MP4 exists
-        shell: bash
-        run: |
-          find out/rblox-tales-youtube-short -maxdepth 2 -type f -printf '%p (%s bytes)\\n'
-          MP4="$(find out/rblox-tales-youtube-short -maxdepth 1 -type f -name '*.mp4' -print -quit)"
-          if [ -z "$MP4" ] || [ ! -s "$MP4" ]; then
-            echo "ERROR: MP4 was not generated."
-            exit 1
-          fi
-          echo "MP4 ready: $MP4"
+      - name: Add English narrator and character voices
+        run: python scripts/add_voiceover.py
 
-      - name: Create English YouTube cover and publish kit
-        id: publish
-        continue-on-error: true
+      - name: Verify final MP4
         shell: bash
         run: |
-          MP4="$(find out/rblox-tales-youtube-short -maxdepth 1 -type f -name '*.mp4' -print -quit)"
+          FINAL="out/rblox-tales-youtube-short/rblox_tales_voiceover.mp4"
+          test -s "$FINAL"
+          ffprobe -v error -select_streams a:0 -show_entries stream=codec_name,channels -of default=noprint_wrappers=1 "$FINAL"
+          echo "Final voice-over video ready: $FINAL"
+
+      - name: Create YouTube publish kit
+        continue-on-error: true
+        run: |
           node scripts/publish_kit.mjs \
-            --video "$MP4" \
+            --video out/rblox-tales-youtube-short/rblox_tales_voiceover.mp4 \
             --spec templates/custom_story_spec.json \
             --out-dir out/rblox-tales-youtube-short \
             --platform shorts \
@@ -85,7 +90,7 @@ jobs:
       - name: Upload YouTube-ready files
         uses: actions/upload-artifact@v4
         with:
-          name: RBlox-Tales-YouTube-Ready-Short
+          name: RBlox-Tales-YouTube-Ready-Short-Voice
           path: out/rblox-tales-youtube-short/
           if-no-files-found: error
           retention-days: 7
