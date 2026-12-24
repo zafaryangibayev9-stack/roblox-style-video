@@ -54,6 +54,8 @@ jobs:
           test -f scripts/publish_kit.mjs
           test -f scripts/add_voiceover.py
           test -f templates/custom_story_spec.json
+          test -f stories/story_bank.json
+          test -f scripts/prepare_story_timing.py
 
       - name: Select a unique story and set video length
         env:
