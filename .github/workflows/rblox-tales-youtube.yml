@@ -44,9 +44,10 @@ jobs:
           node --version
           ffmpeg -version
           test -f scripts/render_preview.mjs
+          test -f scripts/publish_kit.mjs
           test -f templates/custom_story_spec.json
 
-      - name: Render Roblox video and YouTube publish kit
+      - name: Render Roblox MP4
         run: |
           node scripts/render_preview.mjs \
             --spec templates/custom_story_spec.json \
@@ -54,28 +55,38 @@ jobs:
             --backend auto \
             --style clear \
             --quality "${{ inputs.quality }}" \
+            --no-publish-kit \
             --force
 
-      - name: Verify MP4 and publish assets
+      - name: Verify MP4 exists
         shell: bash
         run: |
-          echo "Generated files:"
-          find out/rblox-tales-youtube-short -maxdepth 3 -type f -printf '%p (%s bytes)\\n'
+          find out/rblox-tales-youtube-short -maxdepth 2 -type f -printf '%p (%s bytes)\\n'
           MP4="$(find out/rblox-tales-youtube-short -maxdepth 1 -type f -name '*.mp4' -print -quit)"
-          if [ -z "$MP4" ]; then
-            echo "ERROR: No MP4 video was generated."
+          if [ -z "$MP4" ] || [ ! -s "$MP4" ]; then
+            echo "ERROR: MP4 was not generated."
             exit 1
           fi
-          test -s "$MP4"
-          echo "VIDEO_FILE=$MP4" >> "$GITHUB_ENV"
           echo "MP4 ready: $MP4"
+
+      - name: Create English YouTube cover and publish kit
+        id: publish
+        continue-on-error: true
+        shell: bash
+        run: |
+          MP4="$(find out/rblox-tales-youtube-short -maxdepth 1 -type f -name '*.mp4' -print -quit)"
+          node scripts/publish_kit.mjs \
+            --video "$MP4" \
+            --spec templates/custom_story_spec.json \
+            --out-dir out/rblox-tales-youtube-short \
+            --platform shorts \
+            --lang en
 
       - name: Upload YouTube-ready files
         uses: actions/upload-artifact@v4
         with:
           name: RBlox-Tales-YouTube-Ready-Short
-          path: |
-            out/rblox-tales-youtube-short/
+          path: out/rblox-tales-youtube-short/
           if-no-files-found: error
           retention-days: 7
           compression-level: 0
