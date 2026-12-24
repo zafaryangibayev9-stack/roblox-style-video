@@ -5,7 +5,7 @@
   "rig": "chibi-blocky",
   "material": "smooth-plastic",
   "aspect": "9:16",
-  "durationSeconds": 15,
+  "durationSeconds": 45,
   "loop": false,
   "backdrop": "subway_car",
   "constraints": {
@@ -61,16 +61,35 @@
     }
   ],
   "stageTargets": [
-    { "id": "empty_seat", "pos": [0.62, -0.32, -0.78], "descriptionEn": "last empty teal commuter seat on the right" },
-    { "id": "center_strap", "pos": [0.0, 1.06, 0.04], "descriptionEn": "overhead amber subway strap handle" }
+    {
+      "id": "empty_seat",
+      "pos": [
+        0.62,
+        -0.32,
+        -0.78
+      ],
+      "descriptionEn": "last empty teal commuter seat on the right"
+    },
+    {
+      "id": "center_strap",
+      "pos": [
+        0,
+        1.06,
+        0.04
+      ],
+      "descriptionEn": "overhead amber subway strap handle"
+    }
   ],
   "environmentEn": "bright miniature subway carriage with smooth flat slate floor, teal commuter seat, steel-blue window band, and overhead amber strap handles",
   "environmentZh": "明亮微缩地铁车厢，平整光滑的深灰地板、青绿色单人座位、冷蓝车窗带与琥珀色刚性吊环扶手",
   "shots": [
     {
       "role": "Hook / 黄金前3秒",
-      "durationSec": 3.5,
-      "castIds": ["mo", "noob"],
+      "durationSec": 10.5,
+      "castIds": [
+        "mo",
+        "noob"
+      ],
       "beatIntent": "Spotted the last empty teal seat while realizing rival Noob noticed it at the exact same instant",
       "beatIntentZh": "发现车厢最后一个青绿空座，同时察觉身旁对手Noob也刚盯上它",
       "audienceRead": "Both commuters are about to sprint for that single open seat",
@@ -103,34 +122,70 @@
       "sfxCue": "chime",
       "sfx": "地铁行驶低频声 + 清脆叮声",
       "caption": "早高峰最后一个空座！",
-      "camera": { "preset": "push_in" },
+      "camera": {
+        "preset": "push_in"
+      },
       "actors": [
         {
           "castId": "mo",
-          "pos": [-0.62, 0, 0.14],
+          "pos": [
+            -0.62,
+            0,
+            0.14
+          ],
           "yaw": 0.22,
           "pose": "idle",
           "expression": "shocked",
           "brows": "left-up-right-down",
-          "gaze": { "targetId": "empty_seat" }
+          "gaze": {
+            "targetId": "empty_seat"
+          }
         },
         {
           "castId": "noob",
-          "pos": [-0.04, 0, -0.14],
+          "pos": [
+            -0.04,
+            0,
+            -0.14
+          ],
           "yaw": 0.18,
           "pose": "idle",
           "expression": "deadpan",
-          "gaze": { "targetId": "empty_seat" }
+          "gaze": {
+            "targetId": "empty_seat"
+          }
         }
       ],
       "props": [
-        { "id": "seat_marker", "type": "box", "pos": [0.62, -0.37, -0.74], "size": [0.16, 0.012, 0.12], "color": [45, 212, 191], "roughness": 0.1 }
+        {
+          "id": "seat_marker",
+          "type": "box",
+          "pos": [
+            0.62,
+            -0.37,
+            -0.74
+          ],
+          "size": [
+            0.16,
+            0.012,
+            0.12
+          ],
+          "color": [
+            45,
+            212,
+            191
+          ],
+          "roughness": 0.1
+        }
       ]
     },
     {
       "role": "Escalation 1 / 动作推进",
-      "durationSec": 4.0,
-      "castIds": ["mo", "noob"],
+      "durationSec": 12,
+      "castIds": [
+        "mo",
+        "noob"
+      ],
       "beatIntent": "Mo commits full-tilt across the aisle thinking the seat is secured, unaware Noob has the shorter inside line",
       "beatIntentZh": "Mo以为稳拿空座全力迈步冲刺，没意识到内侧Noob路线更近",
       "audienceRead": "Mo is sprinting hard from the left, but Noob is already right beside the cushion",
@@ -155,34 +210,60 @@
       "sfxCue": "boing",
       "sfx": "车厢顿挫声 + 两声清脆塑料踏步声",
       "caption": "冲啊！这把稳了",
-      "camera": { "preset": "medium", "shake": 0.02 },
+      "camera": {
+        "preset": "medium",
+        "shake": 0.02
+      },
       "actors": [
         {
           "castId": "mo",
-          "fromPos": [-0.58, 0, 0.14],
-          "toPos": [-0.14, 0, 0.08],
+          "fromPos": [
+            -0.58,
+            0,
+            0.14
+          ],
+          "toPos": [
+            -0.14,
+            0,
+            0.08
+          ],
           "yaw": 0.42,
           "pose": "run",
           "expression": "grin",
           "brows": "furrowed",
-          "gaze": { "targetId": "empty_seat" }
+          "gaze": {
+            "targetId": "empty_seat"
+          }
         },
         {
           "castId": "noob",
-          "fromPos": [0.16, 0, -0.24],
-          "toPos": [0.48, 0, -0.52],
+          "fromPos": [
+            0.16,
+            0,
+            -0.24
+          ],
+          "toPos": [
+            0.48,
+            0,
+            -0.52
+          ],
           "yaw": 0.15,
           "pose": "walk",
           "expression": "deadpan",
-          "gaze": { "targetId": "empty_seat" }
+          "gaze": {
+            "targetId": "empty_seat"
+          }
         }
       ],
       "props": []
     },
     {
       "role": "Escalation 2 / 反转截胡",
-      "durationSec": 4.0,
-      "castIds": ["noob", "mo"],
+      "durationSec": 12,
+      "castIds": [
+        "noob",
+        "mo"
+      ],
       "beatIntent": "Noob claims the seat effortlessly half a beat before Mo arrives, stopping Mo dead in their tracks",
       "beatIntentZh": "Noob抢先半拍毫无波澜落座，把冲到一半的Mo当场定在原地",
       "audienceRead": "Seat stolen — Mo lost the race by half a step",
@@ -207,21 +288,33 @@
       "sfxCue": "clack",
       "sfx": "清脆塑料落座声 (Clack!)",
       "caption": "黄皮新手：丝滑截胡",
-      "camera": { "preset": "medium" },
+      "camera": {
+        "preset": "medium"
+      },
       "actors": [
         {
           "castId": "mo",
-          "pos": [-0.36, 0, 0.08],
+          "pos": [
+            -0.36,
+            0,
+            0.08
+          ],
           "yaw": 0.28,
           "pose": "recoil",
           "expression": "shocked",
           "brows": "worried",
-          "gaze": { "targetId": "noob" }
+          "gaze": {
+            "targetId": "noob"
+          }
         },
         {
           "castId": "noob",
-          "pos": [0.62, -0.06, -0.64],
-          "yaw": 0.0,
+          "pos": [
+            0.62,
+            -0.06,
+            -0.64
+          ],
+          "yaw": 0,
           "pose": "sit",
           "expression": "deadpan"
         }
@@ -230,8 +323,11 @@
     },
     {
       "role": "Payoff / 挂件收尾",
-      "durationSec": 3.5,
-      "castIds": ["mo", "noob"],
+      "durationSec": 10.5,
+      "castIds": [
+        "mo",
+        "noob"
+      ],
       "beatIntent": "Defeated Mo accepts fate as a dangling overhead strap commuter while side-eyeing the comfy rival",
       "beatIntentZh": "抢座失败的Mo认命挂上车顶吊环当塑料挂件，死鱼眼斜睨旁边安稳端坐的Noob",
       "audienceRead": "Mo is literally hanging off the subway strap like a toy keychain next to the seated winner",
@@ -264,21 +360,33 @@
       "sfxCue": "drop",
       "sfx": "黑胶急停 + 塑料挂件轻晃叮声",
       "caption": "喜提早高峰塑料挂件体验卡",
-      "camera": { "preset": "wide_two_shot" },
+      "camera": {
+        "preset": "wide_two_shot"
+      },
       "actors": [
         {
           "castId": "mo",
-          "pos": [-0.17, 0, 0.04],
-          "yaw": 0.0,
+          "pos": [
+            -0.17,
+            0,
+            0.04
+          ],
+          "yaw": 0,
           "pose": "hang_strap",
           "expression": "deadpan",
           "brows": "right-up-left-down",
-          "gaze": { "targetId": "noob" }
+          "gaze": {
+            "targetId": "noob"
+          }
         },
         {
           "castId": "noob",
-          "pos": [0.62, -0.06, -0.64],
-          "yaw": 0.0,
+          "pos": [
+            0.62,
+            -0.06,
+            -0.64
+          ],
+          "yaw": 0,
           "pose": "sit",
           "expression": "deadpan"
         }
