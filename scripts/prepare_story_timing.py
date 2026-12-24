@@ -31,7 +31,7 @@ spec["durationSeconds"] = target_seconds
 
 with SPEC_PATH.open("w", encoding="utf-8") as f:
     json.dump(spec, f, ensure_ascii=False, indent=2)
-    f.write("\\n")
+    f.write("\n")
 
 print(f"Story words: {words}")
 print(f"Estimated narration: {speech_seconds:.1f}s")
