@@ -20,8 +20,6 @@ def load_engine_history():
         with urlopen(request, timeout=20) as response:
             return json.loads(response.read().decode("utf-8"))
     except HTTPError as exc:
-        if exc.code == 404:
-            return []
         raise SystemExit(f"Cannot verify Roblox-Shorts-Engine history (HTTP {exc.code}); refusing to risk duplicate content.")
     except Exception as exc:
         raise SystemExit(f"Cannot verify cross-project story history ({exc}); refusing to risk duplicate content.")
