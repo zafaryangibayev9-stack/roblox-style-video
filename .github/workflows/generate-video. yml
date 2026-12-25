@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: rblox-tales-video
@@ -38,6 +38,9 @@ jobs:
           test -f templates/custom_story_spec.json
           test -f scripts/render_preview.mjs
 
+      - name: Select next unused story
+        run: python scripts/prepare_story_timing.py
+
       - name: Generate Roblox video
         run: |
           node scripts/render_preview.mjs \
@@ -57,6 +60,19 @@ jobs:
           if ! find out/subway-demo -type f -name "*.mp4" | grep -q .; then
             echo "ERROR: MP4 was not generated"
             exit 1
+          fi
+
+      - name: Save story progress
+        if: success()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stories/story_state.json
+          if git diff --cached --quiet; then
+            echo "Story progress unchanged."
+          else
+            git commit -m "Advance unique Roblox story after render"
+            git push
           fi
 
       - name: Upload video artifacts
