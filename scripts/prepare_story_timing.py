@@ -1,28 +1,44 @@
 #!/usr/bin/env python3
+"""Choose a unique RBlox Tales story, build four distinct scene shots, and persist story progress."""
 import json, math, re
 from pathlib import Path
+
 SPEC_PATH=Path("templates/custom_story_spec.json")
 BANK_PATH=Path("stories/story_bank.json")
 STATE_PATH=Path("stories/story_state.json")
 MAX_PART_WORDS=90
+
 def sentences(text):
-    return [x.strip() for x in re.split(r"(?<=[.!?])\s+", str(text).strip()) if x.strip()]
+    return [x.strip() for x in re.split(r"(?<=[.!?])\\s+", str(text).strip()) if x.strip()]
+
 def split_parts(text):
     out=[]; current=[]
     for sentence in sentences(text):
         if current and len(" ".join(current+[sentence]).split())>MAX_PART_WORDS:
             out.append(" ".join(current)); current=[sentence]
-        else: current.append(sentence)
+        else:
+            current.append(sentence)
     if current: out.append(" ".join(current))
     return out or [str(text).strip()]
+
 bank=json.loads(BANK_PATH.read_text(encoding="utf-8"))
 stories=bank.get("stories",[])
-if not stories: raise SystemExit("No stories found in story_bank.json")
-state=json.loads(STATE_PATH.read_text(encoding="utf-8")) if STATE_PATH.exists() else {"next_story_index":0,"active_story_id":None,"next_part_index":0}
+if len(stories)<20: raise SystemExit("Story bank must contain at least 20 stories")
+ids=[s.get("id") for s in stories]
+titles=[s.get("title","").strip().casefold() for s in stories]
+narrations=[" ".join(s.get("narration","").split()).casefold() for s in stories]
+if len(set(ids))!=len(ids): raise SystemExit("Duplicate story IDs detected")
+if len(set(titles))!=len(titles): raise SystemExit("Duplicate story titles detected")
+if len(set(narrations))!=len(narrations): raise SystemExit("Duplicate story narrations detected")
+scene_sets=bank.get("sceneSets",{})
+if len(scene_sets)<8: raise SystemExit("At least 8 custom scene sets are required")
+
+default_state={"version":2,"next_story_index":0,"active_story_id":None,"next_part_index":0,"total_parts":0}
+state=json.loads(STATE_PATH.read_text(encoding="utf-8")) if STATE_PATH.exists() else default_state
 active=state.get("active_story_id")
 if active:
     idx=next((i for i,s in enumerate(stories) if s["id"]==active),None)
-    if idx is None: raise SystemExit("Saved active story is missing from story bank: "+str(active))
+    if idx is None: raise SystemExit("Saved active story is missing: "+str(active))
     story=stories[idx]; parts=split_parts(story["narration"]); part=int(state.get("next_part_index",0))
 else:
     idx=int(state.get("next_story_index",0))%len(stories)
@@ -32,36 +48,39 @@ narration=parts[part]
 beat_lines=sentences(narration)
 beats=(beat_lines+story.get("beats",[]))[:4]
 while len(beats)<4: beats.append(narration)
-defaults={"captions":["THE STORY","THE PROBLEM","THE TWIST","THE END"],"chat":["WAIT!","OH NO!","WHAT?!","WOW!"],"poses":["idle","run","recoil","cheer"],"expressions":["shocked","angry","shocked","grin"]}
+defaults={"chat":["WAIT!","LOOK!","NO WAY!","LET'S GO!"],"poses":["idle","run","recoil","cheer"],"expressions":["shocked","angry","shocked","grin"]}
 values={}
 for key,fallback in defaults.items():
     values[key]=list(story.get(key,fallback))[:4]
     while len(values[key])<4: values[key].append(fallback[len(values[key])])
+route=list(story.get("sceneRoute",[]))
+if len(route)<4 or len(set(route[:4]))!=4: raise SystemExit("Story must use four different locations: "+story["id"])
+route=route[:4]
+missing=[x for x in route if x not in scene_sets]
+if missing: raise SystemExit("Story uses unknown scene sets: "+", ".join(missing))
 title=story["title"] if len(parts)==1 else f"{story['title']} (Part {part+1})"
-hook=story["hook"] if part==0 else f"PART {part+1}: {story['title'].upper()}"
+hook=story.get("hook",story["title"].upper()) if part==0 else f"PART {part+1}: {story['title'].upper()}"
 with SPEC_PATH.open(encoding="utf-8") as f: spec=json.load(f)
 shots=spec.get("shots",[])
 if len(shots)<4: raise SystemExit("Base scene needs at least four shots")
-route=list(story.get("sceneRoute",[]))
-if len(route)<4 or len(set(route[:4]))!=4: raise SystemExit("Story needs four different scene backdrops: "+story["id"])
-route=route[:4]
-if part:
-    shift=part%4; route=route[shift:]+route[:shift]
+spec["backdrops"]=scene_sets
 spec["slug"]=f"{story['id']}_part_{part+1}"
 spec["titleEn"]=title; spec["titleZh"]=title; spec["backdrop"]=route[0]
 spec["hookText"]=hook; spec["narrationEn"]=narration; spec["captions"]="en"
+spec["environmentEn"]="Four-scene Roblox story: "+" -> ".join(x.replace("_"," ") for x in route)
 spec.pop("stageTargets",None)
-spec["environmentEn"]="Roblox story journey: "+" -> ".join(x.replace("_"," ") for x in route)
 cameras=["close_up","medium","wide_two_shot","medium"]
 roles=["Hook","Build-up","Unexpected twist","Payoff"]
 for i,shot in enumerate(shots[:4]):
     beat=beats[i]; backdrop=route[i]
     shot["role"]=roles[i]; shot["backdrop"]=backdrop
-    shot["environmentEn"]=f"Distinct Roblox-style {backdrop.replace('_',' ')} location."
+    shot["environmentEn"]=f"Custom 3D Roblox location: {backdrop.replace('_',' ')}. Show its scene-specific landmark, colors and props."
     shot["beatIntent"]=beat; shot["audienceRead"]=beat; shot["actionEn"]=beat
-    shot["cameraEn"]=f"{cameras[i]} framing in a visibly different {backdrop.replace('_',' ')} location"
-    shot["faceEn"]="Mo reacts with expressive Roblox face animation while Noob stays playfully deadpan."
-    shot["chatEn"]=values["chat"][i]; shot["caption"]=values["captions"][i]
+    shot["cameraEn"]=f"{cameras[i]} framing in a clearly recognizable {backdrop.replace('_',' ')} set"
+    shot["faceEn"]="Mo and Noob react naturally to the story with expressive classic Roblox faces."
+    shot["chatEn"]=values["chat"][i]
+    caps=list(story.get("captions",[]))
+    shot["caption"]=caps[i] if i<len(caps) else " ".join(beat.split()[:5]).upper()
     shot["camera"]={"preset":cameras[i]}
     shot.pop("interaction",None); shot.pop("props",None)
     for j,actor in enumerate(shot.get("actors",[])):
@@ -75,17 +94,17 @@ for i,shot in enumerate(shots[:4]):
         shot["performance"]["primaryEmotion"]=values["expressions"][i]
 words=len(narration.split()); speech=words/145*60
 target=max(15,min(180,math.ceil(speech+2.5)))
-weights=[max(0.1,float(x.get("durationSec",1))) for x in shots]
+weights=[max(0.1,float(x.get("durationSec",1))) for x in shots[:4]]
 total=sum(weights); durations=[round(target*x/total,3) for x in weights]
 durations[-1]=round(target-sum(durations[:-1]),3)
-for shot,duration in zip(shots,durations): shot["durationSec"]=duration
+for shot,duration in zip(shots[:4],durations): shot["durationSec"]=duration
 spec["durationSeconds"]=target
-SPEC_PATH.write_text(json.dumps(spec,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+SPEC_PATH.write_text(json.dumps(spec,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
 if part+1<len(parts):
-    newstate={"version":1,"next_story_index":idx,"active_story_id":story["id"],"next_part_index":part+1,"total_parts":len(parts)}
+    newstate={"version":2,"next_story_index":idx,"active_story_id":story["id"],"next_part_index":part+1,"total_parts":len(parts)}
 else:
-    newstate={"version":1,"next_story_index":(idx+1)%len(stories),"active_story_id":None,"next_part_index":0,"total_parts":0}
-STATE_PATH.write_text(json.dumps(newstate,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    newstate={"version":2,"next_story_index":(idx+1)%len(stories),"active_story_id":None,"next_part_index":0,"total_parts":0}
+STATE_PATH.write_text(json.dumps(newstate,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
 print(f"Story: {story['id']} — {title}")
 print(f"Part: {part+1}/{len(parts)}; words: {words}; estimated narration: {speech:.1f}s; target: {target}s")
 print("Scene route: "+" -> ".join(route))
