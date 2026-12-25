@@ -2,11 +2,29 @@
 """Choose a unique RBlox Tales story, build four distinct scene shots, and persist story progress."""
 import json, math, re
 from pathlib import Path
+from urllib.request import Request, urlopen
+from urllib.error import HTTPError
 
 SPEC_PATH=Path("templates/custom_story_spec.json")
 BANK_PATH=Path("stories/story_bank.json")
 STATE_PATH=Path("stories/story_state.json")
 MAX_PART_WORDS=90
+ENGINE_HISTORY_URL="https://raw.githubusercontent.com/zafaryangibayev9-stack/Roblox-Shorts-Engine/main/roblox-shorts/history.json"
+
+def normalize_text(value):
+    return re.sub(r"[^a-z0-9]+", " ", str(value or "").lower()).strip()
+
+def load_engine_history():
+    request=Request(ENGINE_HISTORY_URL, headers={"User-Agent":"RBlox-Tales-story-dedup/1.0"})
+    try:
+        with urlopen(request, timeout=20) as response:
+            return json.loads(response.read().decode("utf-8"))
+    except HTTPError as exc:
+        if exc.code == 404:
+            return []
+        raise SystemExit(f"Cannot verify Roblox-Shorts-Engine history (HTTP {exc.code}); refusing to risk duplicate content.")
+    except Exception as exc:
+        raise SystemExit(f"Cannot verify cross-project story history ({exc}); refusing to risk duplicate content.")
 
 def sentences(text):
     return [x.strip() for x in re.split(r"(?<=[.!?])\s+", str(text).strip()) if x.strip()]
@@ -45,6 +63,17 @@ else:
     if idx < 0 or idx >= len(stories):
         raise SystemExit(f"Unique story bank exhausted ({len(stories)} stories). Add new original stories; refusing to recycle old content.")
     story=stories[idx]; parts=split_parts(story["narration"]); part=0
+engine_history=load_engine_history()
+candidate_title=normalize_text(story.get("title"))
+candidate_text=normalize_text(" ".join(sentences(story.get("narration",""))))
+for previous in engine_history:
+    if candidate_title and candidate_title == normalize_text(previous.get("title")):
+        raise SystemExit("Duplicate story title already used in Roblox-Shorts-Engine: "+story["title"])
+    previous_key=str(previous.get("storyKey",""))
+    if candidate_text and previous_key:
+        previous_text=" ".join(previous_key.split("|")[1:])
+        if candidate_text == normalize_text(previous_text):
+            raise SystemExit("Duplicate story narration already used in Roblox-Shorts-Engine: "+story["title"])
 if not 0<=part<len(parts): raise SystemExit("Saved story part index is invalid")
 narration=parts[part]
 beat_lines=sentences(narration)
