@@ -9,7 +9,7 @@ STATE_PATH=Path("stories/story_state.json")
 MAX_PART_WORDS=90
 
 def sentences(text):
-    return [x.strip() for x in re.split(r"(?<=[.!?])\\s+", str(text).strip()) if x.strip()]
+    return [x.strip() for x in re.split(r"(?<=[.!?])\s+", str(text).strip()) if x.strip()]
 
 def split_parts(text):
     out=[]; current=[]
@@ -99,12 +99,12 @@ total=sum(weights); durations=[round(target*x/total,3) for x in weights]
 durations[-1]=round(target-sum(durations[:-1]),3)
 for shot,duration in zip(shots[:4],durations): shot["durationSec"]=duration
 spec["durationSeconds"]=target
-SPEC_PATH.write_text(json.dumps(spec,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+SPEC_PATH.write_text(json.dumps(spec,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 if part+1<len(parts):
     newstate={"version":2,"next_story_index":idx,"active_story_id":story["id"],"next_part_index":part+1,"total_parts":len(parts)}
 else:
     newstate={"version":2,"next_story_index":(idx+1)%len(stories),"active_story_id":None,"next_part_index":0,"total_parts":0}
-STATE_PATH.write_text(json.dumps(newstate,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+STATE_PATH.write_text(json.dumps(newstate,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 print(f"Story: {story['id']} — {title}")
 print(f"Part: {part+1}/{len(parts)}; words: {words}; estimated narration: {speech:.1f}s; target: {target}s")
 print("Scene route: "+" -> ".join(route))
