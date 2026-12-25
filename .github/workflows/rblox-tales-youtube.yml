@@ -15,8 +15,10 @@ on:
         options: [unlisted, private, public]
         default: unlisted
   schedule:
-    - cron: "0 22 * * *"
+    - cron: "0 21 * * *"
     - cron: "0 0 * * *"
+    - cron: "0 9 * * *"
+    - cron: "0 18 * * *"
 permissions:
   contents: write
 concurrency:
