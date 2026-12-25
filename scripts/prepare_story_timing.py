@@ -41,7 +41,9 @@ if active:
     if idx is None: raise SystemExit("Saved active story is missing: "+str(active))
     story=stories[idx]; parts=split_parts(story["narration"]); part=int(state.get("next_part_index",0))
 else:
-    idx=int(state.get("next_story_index",0))%len(stories)
+    idx=int(state.get("next_story_index",0))
+    if idx < 0 or idx >= len(stories):
+        raise SystemExit(f"Unique story bank exhausted ({len(stories)} stories). Add new original stories; refusing to recycle old content.")
     story=stories[idx]; parts=split_parts(story["narration"]); part=0
 if not 0<=part<len(parts): raise SystemExit("Saved story part index is invalid")
 narration=parts[part]
@@ -103,7 +105,7 @@ SPEC_PATH.write_text(json.dumps(spec,ensure_ascii=False,indent=2)+"\n",encoding=
 if part+1<len(parts):
     newstate={"version":2,"next_story_index":idx,"active_story_id":story["id"],"next_part_index":part+1,"total_parts":len(parts)}
 else:
-    newstate={"version":2,"next_story_index":(idx+1)%len(stories),"active_story_id":None,"next_part_index":0,"total_parts":0}
+    newstate={"version":2,"next_story_index":idx+1,"active_story_id":None,"next_part_index":0,"total_parts":0}
 STATE_PATH.write_text(json.dumps(newstate,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 print(f"Story: {story['id']} — {title}")
 print(f"Part: {part+1}/{len(parts)}; words: {words}; estimated narration: {speech:.1f}s; target: {target}s")
