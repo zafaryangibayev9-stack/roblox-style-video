@@ -43,7 +43,7 @@ def load_metadata():
         # Put a small, relevant hashtag set in the description as well as YouTube's tag field.
         hashtag_line = " ".join(x if x.startswith("#") else f"#{x}" for x in hashtags[:3])
         if hashtag_line and hashtag_line.lower() not in description.lower():
-            description = (description.rstrip() + "\\n\\n" + hashtag_line).strip()
+            description = (description.rstrip() + "\n\n" + hashtag_line).strip()
         if title and description:
             return title[:100], description[:5000], tags
 
