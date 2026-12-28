@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Choose a unique RBlox Tales story, build four distinct scene shots, and persist story progress."""
-import json, math, re, time
+import html, json, math, re, time
 from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError
+from urllib.parse import urlencode
 
 SPEC_PATH=Path("templates/custom_story_spec.json")
 BANK_PATH=Path("stories/story_bank.json")
@@ -18,36 +19,79 @@ def translate_uz(value, cache):
         raise RuntimeError("Translation cache was not primed for: "+source[:80])
     return cache[source]
 
+def translate_with_mymemory(source):
+    # Primary provider: MyMemory, avoiding the Google-only shared-runner 429.
+    # Keep each request below the service's short-text limit.
+    pieces=[]
+    remaining=source
+    while remaining:
+        if len(remaining)<=450:
+            piece=remaining
+            remaining=""
+        else:
+            cut=max(remaining.rfind(". ",0,450),remaining.rfind("? ",0,450),remaining.rfind("! ",0,450),remaining.rfind(" ",0,450))
+            if cut<120: cut=450
+            piece=remaining[:cut].strip()
+            remaining=remaining[cut:].strip()
+        params=urlencode({"q":piece,"langpair":"en|uz"})
+        request=Request(
+            "https://api.mymemory.translated.net/get?"+params,
+            headers={"User-Agent":"RBlox-Tales-Uzbek-Translator/1.0"}
+        )
+        with urlopen(request,timeout=25) as response:
+            payload=json.loads(response.read().decode("utf-8"))
+        if int(payload.get("responseStatus",0))!=200:
+            raise RuntimeError("MyMemory returned status "+str(payload.get("responseStatus")))
+        translated=html.unescape(str((payload.get("responseData") or {}).get("translatedText",""))).strip()
+        if not translated:
+            raise RuntimeError("MyMemory returned empty translation")
+        pieces.append(translated)
+        if remaining: time.sleep(0.8)
+    return " ".join(pieces)
+
 def prime_translation_cache(values, cache):
-    # Translate the whole selected story in ONE request. Calling Google once
-    # per title/beat/caption triggers 429s on shared GitHub-hosted runner IPs.
     sources=list(dict.fromkeys(str(x or "").strip() for x in values if str(x or "").strip()))
     missing=[x for x in sources if x not in cache]
     if not missing: return
+
+    failed=[]
+    for index, original in enumerate(missing, start=1):
+        try:
+            cache[original]=translate_with_mymemory(original)
+            print(f"MyMemory Uzbek translation: {index}/{len(missing)}")
+            time.sleep(0.35)
+        except Exception as exc:
+            failed.append(original)
+            print(f"MyMemory failed for field {index}/{len(missing)}: {exc}")
+
+    if not failed:
+        print(f"Uzbek translation completed with MyMemory: {len(missing)} fields.")
+        return
+
+    # Secondary fallback: Google batch translation. English publishing remains blocked
+    # if both providers fail; never silently publish untranslated text.
     from deep_translator import GoogleTranslator
     translator=GoogleTranslator(source="auto", target="uz")
     marker="\n\nRBLOX_ITEM_BOUNDARY_7F3A9C\n\n"
-    payload=marker.join(missing)
+    payload=marker.join(failed)
     last_error=None
-    for attempt in range(1, 4):
+    for attempt in range(1, 3):
         try:
             translated=translator.translate(payload)
-            if not translated or not translated.strip():
-                raise RuntimeError("Translator returned empty Uzbek text")
-            parts=translated.split(marker)
-            if len(parts)!=len(missing):
-                raise RuntimeError(f"Batch translation boundaries changed ({len(parts)} for {len(missing)} items)")
-            for original, result in zip(missing, parts):
+            parts=translated.split(marker) if translated else []
+            if len(parts)!=len(failed):
+                raise RuntimeError(f"Google fallback boundaries changed ({len(parts)} for {len(failed)} items)")
+            for original,result in zip(failed,parts):
                 result=result.strip()
-                if not result: raise RuntimeError("Translator returned an empty story field")
+                if not result: raise RuntimeError("Google fallback returned an empty field")
                 cache[original]=result
-            print(f"Uzbek translation: {len(missing)} text fields translated in one request.")
+            print(f"Google fallback translated {len(failed)} remaining fields.")
             return
         except Exception as exc:
             last_error=exc
-            print(f"Uzbek batch translation retry {attempt}/3: {exc}")
-            if attempt < 3: time.sleep(30 * attempt)
-    raise SystemExit(f"Uzbek batch translation failed; refusing to publish English content: {last_error}")
+            print(f"Google fallback retry {attempt}/2: {exc}")
+            if attempt<2: time.sleep(20*attempt)
+    raise SystemExit(f"Uzbek translation failed with both providers; refusing to publish English content: {last_error}")
 
 def normalize_text(value):
     return re.sub(r"[^a-z0-9]+", " ", str(value or "").lower()).strip()
