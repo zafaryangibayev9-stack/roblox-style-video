@@ -731,7 +731,7 @@ const PLATFORM_FACTS = {
   wechat: { cover: "cover.jpg", en: "Upload cover.jpg as the cover.", zh: "上传 cover.jpg 作为封面。" }
 };
 
-const BASE_TAGS = { zh: ["roblox", "罗布乐思", "roblox剧情", "方块人", "动画短片"], en: ["roblox", "robloxstory", "robloxanimation", "robloxedit", "shorts"] };
+const BASE_TAGS = { zh: ["roblox", "罗布乐思", "roblox剧情", "方块人", "动画短片"], en: ["roblox", "robloxshorts", "robloxstories", "robloxanimation", "robloxfunny", "robloxmemes", "shorts"] };
 const TONE_TAGS = {
   comedy: { zh: ["搞笑", "沙雕动画"], en: ["funny", "robloxmemes"] },
   drama: { zh: ["剧情", "反转"], en: ["drama", "plottwist"] },
