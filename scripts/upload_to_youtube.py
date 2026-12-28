@@ -91,7 +91,8 @@ def main():
             "description": description,
             "tags": unique_tags,
             "categoryId": "20",
-            "defaultLanguage": "en",
+            "defaultLanguage": "uz",
+            "defaultAudioLanguage": "uz",
         },
         "status": {"privacyStatus": visibility},
     }
