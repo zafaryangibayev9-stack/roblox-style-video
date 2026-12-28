@@ -21,10 +21,10 @@ with SPEC_FILE.open("r", encoding="utf-8") as f:
     SPEC = json.load(f)
 STORY = str(SPEC.get("narrationEn", "")).strip()
 if not STORY:
-    raise SystemExit("narrationEn is missing from templates/custom_story_spec.json")
+    raise SystemExit("Uzbek narration is missing from templates/custom_story_spec.json")
 
-PREFERRED_VOICE = "en-US-GuyNeural"
-FALLBACK_VOICES = ["en-US-ChristopherNeural", "en-US-EricNeural"]
+PREFERRED_VOICE = "uz-UZ-SardorNeural"
+FALLBACK_VOICES = ["uz-UZ-MadinaNeural"]
 
 def probe_duration(path):
     result = subprocess.run(
@@ -45,7 +45,7 @@ async def make_narration():
                     timeout=60
                 )
                 if VOICE_FILE.exists() and VOICE_FILE.stat().st_size > 1000:
-                    print(f"Generated one continuous narration with {voice}")
+                    print(f"Generated one continuous Uzbek narration with {voice}")
                     return voice
                 raise RuntimeError("Empty or incomplete TTS audio")
             except Exception as exc:
