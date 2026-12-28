@@ -234,15 +234,22 @@ hook_uz=translate_uz(hook_source, translation_cache)
 narration_uz=translate_uz(narration, translation_cache)
 beats_uz=[translate_uz(x, translation_cache) for x in beats]
 values_uz={"chat":[translate_uz(x, translation_cache) for x in values["chat"]]}
-# Generate a different ordered four-location route for every story. The old bank
-# repeated only 16 route patterns across 100 stories, making the visuals feel recycled.
+# Keep the story's intended opening location, but vary the next three sets.
+# The old bank repeated only 16 complete routes across 100 stories.
 scene_names=list(scene_sets)
 if len(scene_names)<4: raise SystemExit("At least four unique scene sets are required")
-coprime_strides=[x for x in range(1,len(scene_names)) if math.gcd(x,len(scene_names))==1]
-if not coprime_strides: raise SystemExit("Cannot generate unique scene routes from the scene-set bank")
-stride=coprime_strides[(idx//len(scene_names))%len(coprime_strides)]
-start=idx%len(scene_names)
-route=[scene_names[(start+i*stride)%len(scene_names)] for i in range(4)]
+original_route=list(story.get("sceneRoute",[]))
+anchor=original_route[0] if original_route and original_route[0] in scene_sets else scene_names[idx%len(scene_names)]
+other_names=[name for name in scene_names if name!=anchor]
+route_rank=sum(1 for previous in stories[:idx] if previous.get("sceneRoute") and previous["sceneRoute"][0]==anchor)
+# Factorial unranking gives each story with the same opening set a distinct three-set route.
+first_index=route_rank%len(other_names)
+first=other_names.pop(first_index)
+second_index=(route_rank//(len(scene_names)-1))%len(other_names)
+second=other_names.pop(second_index)
+third_index=(route_rank//((len(scene_names)-1)*(len(scene_names)-2)))%len(other_names)
+third=other_names.pop(third_index)
+route=[anchor,first,second,third]
 if len(set(route))!=4: raise SystemExit("Generated scene route is not unique: "+story["id"])
 title=title_uz if len(parts)==1 else f"{title_uz} ({part+1}-qism)"
 hook=hook_uz
