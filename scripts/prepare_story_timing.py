@@ -211,6 +211,22 @@ values={}
 for key,fallback in defaults.items():
     values[key]=list(story.get(key,fallback))[:4]
     while len(values[key])<4: values[key].append(fallback[len(values[key])])
+# The previous bank reused the exact same four poses, expressions and dialogue for
+# every story. Select a deterministic, story-specific performance and camera grammar.
+visual_profiles=[
+    {"poses":["idle","run","recoil","cheer"],"other":["deadpan","walk","sit","idle"],"faces":["shocked","angry","dizzy","grin"],"other_faces":["deadpan","smile","chill","smile"],"cameras":["close_up","side_track","fall_follow","wide_two_shot"]},
+    {"poses":["walk","jump","head_turn","wave"],"other":["idle","run","walk","cheer"],"faces":["smile","scared","shocked","happy"],"other_faces":["chill","shocked","deadpan","grin"],"cameras":["push_in","high_iso","side_track","pull_out"]},
+    {"poses":["sit","run","slam","wave"],"other":["walk","idle","recoil","cheer"],"faces":["deadpan","shocked","angry","smile"],"other_faces":["smirk","chill","dizzy","grin"],"cameras":["hero_low","close_up","fall_follow","wide_aisle"]},
+    {"poses":["walk","push_cart","recoil","cheer"],"other":["idle","walk","sit","wave"],"faces":["chill","smirk","shocked","happy"],"other_faces":["smile","deadpan","scared","grin"],"cameras":["side_track","wide_two_shot","high_iso","push_in"]},
+    {"poses":["idle","zombie_walk","faceplant","wave"],"other":["walk","run","recoil","cheer"],"faces":["sleepy","scared","tears","grin"],"other_faces":["deadpan","angry","shocked","smile"],"cameras":["high_iso","side_track","close_up","pull_out"]},
+    {"poses":["run","ride_cart","recoil","cheer"],"other":["idle","walk","sit","wave"],"faces":["happy","angry","dizzy","smile"],"other_faces":["chill","smirk","shocked","grin"],"cameras":["push_in","wide_aisle","fall_follow","hero_low"]},
+    {"poses":["walk","hang_strap","one_leg_freeze","wave"],"other":["idle","sit","run","cheer"],"faces":["smirk","shocked","deadpan","grin"],"other_faces":["smile","chill","scared","happy"],"cameras":["close_up","fall_follow","high_iso","wide_two_shot"]},
+    {"poses":["idle","sword_slash","plank_fall","cheer"],"other":["walk","run","recoil","wave"],"faces":["chill","angry","shocked","happy"],"other_faces":["deadpan","smile","dizzy","grin"],"cameras":["hero_low","side_track","fall_follow","pull_out"]}
+]
+profile=visual_profiles[idx%len(visual_profiles)]
+values["poses"]=profile["poses"]
+values["expressions"]=profile["faces"]
+values["chat"]=[" ".join(x.split()[:6]) for x in beats]
 caps=list(story.get("captions",[]))
 prime_translation_cache([story["title"],hook_source,narration,*beats,*values["chat"],*caps], translation_cache)
 title_uz=translate_uz(story["title"], translation_cache)
@@ -218,11 +234,16 @@ hook_uz=translate_uz(hook_source, translation_cache)
 narration_uz=translate_uz(narration, translation_cache)
 beats_uz=[translate_uz(x, translation_cache) for x in beats]
 values_uz={"chat":[translate_uz(x, translation_cache) for x in values["chat"]]}
-route=list(story.get("sceneRoute",[]))
-if len(route)<4 or len(set(route[:4]))!=4: raise SystemExit("Story must use four different locations: "+story["id"])
-route=route[:4]
-missing=[x for x in route if x not in scene_sets]
-if missing: raise SystemExit("Story uses unknown scene sets: "+", ".join(missing))
+# Generate a different ordered four-location route for every story. The old bank
+# repeated only 16 route patterns across 100 stories, making the visuals feel recycled.
+scene_names=list(scene_sets)
+if len(scene_names)<4: raise SystemExit("At least four unique scene sets are required")
+coprime_strides=[x for x in range(1,len(scene_names)) if math.gcd(x,len(scene_names))==1]
+if not coprime_strides: raise SystemExit("Cannot generate unique scene routes from the scene-set bank")
+stride=coprime_strides[(idx//len(scene_names))%len(coprime_strides)]
+start=idx%len(scene_names)
+route=[scene_names[(start+i*stride)%len(scene_names)] for i in range(4)]
+if len(set(route))!=4: raise SystemExit("Generated scene route is not unique: "+story["id"])
 title=title_uz if len(parts)==1 else f"{title_uz} ({part+1}-qism)"
 hook=hook_uz
 with SPEC_PATH.open(encoding="utf-8") as f: spec=json.load(f)
@@ -244,25 +265,34 @@ spec["publish"]={
 }
 spec["environmentEn"]="Four-scene Roblox story: "+" -> ".join(x.replace("_"," ") for x in route)
 spec.pop("stageTargets",None)
-cameras=["close_up","medium","wide_two_shot","medium"]
+cameras=profile["cameras"]
 roles=["Hook","Build-up","Unexpected twist","Payoff"]
+formations=[
+    [[-0.58,0,0.16],[0.58,0,-0.24]],
+    [[-0.72,0,-0.12],[0.48,0,0.18]],
+    [[0.48,0,0.16],[-0.62,0,-0.24]],
+    [[-0.22,0,0.26],[0.72,0,-0.34]]
+]
+formation=formations[(idx//len(visual_profiles))%len(formations)]
 for i,shot in enumerate(shots[:4]):
     beat=beats[i]; backdrop=route[i]
     shot["role"]=roles[i]; shot["backdrop"]=backdrop
-    shot["environmentEn"]=f"Custom 3D Roblox location: {backdrop.replace('_',' ')}. Show its scene-specific landmark, colors and props."
+    set_description=scene_sets[backdrop].get("description",backdrop.replace("_"," "))
+    shot["environmentEn"]=f"{set_description} Distinct landmark layout and props must remain visible behind the Roblox characters."
     shot["beatIntent"]=beat; shot["audienceRead"]=beat; shot["actionEn"]=beat
     shot["cameraEn"]=f"{cameras[i]} framing in a clearly recognizable {backdrop.replace('_',' ')} set"
     shot["faceEn"]="Mo and Noob react naturally to the story with expressive classic Roblox faces."
     shot["chatEn"]=values_uz["chat"][i]
     shot["caption"]=translate_uz(caps[i], translation_cache) if i<len(caps) else " ".join(beats_uz[i].split()[:6]).upper()
-    shot["camera"]={"preset":cameras[i]}
+    shot["camera"]={"preset":cameras[i],"shake":[0.0,0.012,0.028,0.008][i]}
     shot.pop("interaction",None); shot.pop("props",None)
     for j,actor in enumerate(shot.get("actors",[])):
         actor.pop("gaze",None)
-        actor["pose"]=values["poses"][i] if j==0 else ("idle" if values["poses"][i]!="idle" else "walk")
-        actor["expression"]=values["expressions"][i] if j==0 else "deadpan"
-        actor["yaw"]=0.0 if j==0 else 0.18
-        actor["pos"]=[-0.38+0.10*i,0,0.12] if j==0 else [0.38-0.08*i,0,-0.12]
+        actor["pose"]=values["poses"][i] if j==0 else profile["other"][i]
+        actor["expression"]=values["expressions"][i] if j==0 else profile["other_faces"][i]
+        actor["yaw"]=([-0.18,0.12,-0.24,0.08][i] if j==0 else [0.16,-0.12,0.20,-0.18][i])
+        mark=formation[j]
+        actor["pos"]=[round(mark[0]+(i-1.5)*0.035*(1 if j==0 else -1),3),mark[1],round(mark[2]+(i%2)*0.06,3)]
     if isinstance(shot.get("performance"),dict):
         shot["performance"]["reactionCause"]=beat
         shot["performance"]["primaryEmotion"]=values["expressions"][i]
