@@ -48,7 +48,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y ffmpeg
           python -m pip install --upgrade pip
-          python -m pip install edge-tts google-api-python-client google-auth
+          python -m pip install edge-tts deep-translator google-api-python-client google-auth
       - name: Verify project files
         run: |
           node --version
@@ -61,7 +61,7 @@ jobs:
           test -f stories/story_bank.json
           test -f scripts/prepare_story_timing.py
           test -f stories/story_state.json
-      - name: Select story part and prepare persistent state
+      - name: Translate story into Uzbek and prepare scenes
         run: python scripts/prepare_story_timing.py
       - name: Render Roblox MP4
         run: |
@@ -73,7 +73,7 @@ jobs:
             --quality "${{ inputs.quality || 'high' }}" \
             --no-publish-kit \
             --force
-      - name: Add English narrator and character voices
+      - name: Add Uzbek AI narrator over background music
         run: python scripts/add_voiceover.py
       - name: Verify final MP4
         shell: bash
