@@ -18,19 +18,22 @@ def translate_uz(value, cache):
     from deep_translator import GoogleTranslator
     translator=GoogleTranslator(source="auto", target="uz")
     last_error=None
-    for attempt in range(1, 4):
+    # Google Translate throttles shared CI runner IPs; space requests well below
+    # its published limit and use exponential backoff for transient 429/5xx errors.
+    for attempt in range(1, 6):
         try:
+            time.sleep(2.0)
             translated=translator.translate(source)
             if not translated or not translated.strip():
                 raise RuntimeError("Translator returned empty Uzbek text")
             cache[source]=translated.strip()
-            time.sleep(0.35)
             return cache[source]
         except Exception as exc:
             last_error=exc
-            print(f"Uzbek translation retry {attempt}/3: {exc}")
-            time.sleep(attempt * 2)
-    raise SystemExit(f"Uzbek translation failed; refusing to publish English content: {last_error}")
+            print(f"Uzbek translation retry {attempt}/5: {exc}")
+            if attempt < 5:
+                time.sleep(min(60, 5 * (2 ** (attempt - 1))))
+    raise SystemExit(f"Uzbek translation failed after 5 attempts; refusing to publish English content: {last_error}")
 
 def normalize_text(value):
     return re.sub(r"[^a-z0-9]+", " ", str(value or "").lower()).strip()
