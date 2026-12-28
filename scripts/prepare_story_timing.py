@@ -19,6 +19,45 @@ def translate_uz(value, cache):
         raise RuntimeError("Translation cache was not primed for: "+source[:80])
     return cache[source]
 
+def translate_with_edge(source):
+    # Primary provider: Microsoft Edge's translation endpoint (no API key).
+    # It is independent of the Google/MyMemory endpoints that rate-limited Actions.
+    pieces=[]
+    remaining=source
+    while remaining:
+        piece=remaining[:900]
+        if len(remaining)>900:
+            cut=max(piece.rfind(". "),piece.rfind("? "),piece.rfind("! "),piece.rfind(" "))
+            if cut>=200: piece=piece[:cut].strip()
+        remaining=remaining[len(piece):].strip()
+        params=urlencode({"to":"uz","from":"en","isEnterpriseClient":"false"})
+        request=Request(
+            "https://edge.microsoft.com/translate/translatetext?"+params,
+            data=json.dumps([piece],ensure_ascii=False).encode("utf-8"),
+            headers={
+                "Content-Type":"application/json",
+                "Accept":"application/json",
+                "User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36 Edg/131.0.0.0"
+            },
+            method="POST"
+        )
+        last_error=None
+        for attempt in range(1,4):
+            try:
+                with urlopen(request,timeout=30) as response:
+                    payload=json.loads(response.read().decode("utf-8"))
+                translated=str(payload[0]["translations"][0]["text"]).strip()
+                if not translated: raise RuntimeError("Microsoft Edge returned empty translation")
+                pieces.append(translated)
+                last_error=None
+                break
+            except Exception as exc:
+                last_error=exc
+                if attempt<3: time.sleep(2**(attempt-1))
+        if last_error: raise last_error
+        if remaining: time.sleep(0.6)
+    return " ".join(pieces)
+
 def translate_with_mymemory(source):
     # Primary provider: MyMemory, avoiding the Google-only shared-runner 429.
     # Keep each request below the service's short-text limit.
@@ -57,18 +96,24 @@ def prime_translation_cache(values, cache):
     failed=[]
     for index, original in enumerate(missing, start=1):
         try:
-            cache[original]=translate_with_mymemory(original)
-            print(f"MyMemory Uzbek translation: {index}/{len(missing)}")
-            time.sleep(0.35)
-        except Exception as exc:
-            failed.append(original)
-            print(f"MyMemory failed for field {index}/{len(missing)}: {exc}")
+            cache[original]=translate_with_edge(original)
+            print(f"Microsoft Edge Uzbek translation: {index}/{len(missing)}")
+            time.sleep(0.6)
+        except Exception as edge_error:
+            print(f"Microsoft Edge failed for field {index}/{len(missing)}: {edge_error}")
+            try:
+                cache[original]=translate_with_mymemory(original)
+                print(f"MyMemory fallback Uzbek translation: {index}/{len(missing)}")
+                time.sleep(0.8)
+            except Exception as exc:
+                failed.append(original)
+                print(f"MyMemory fallback failed for field {index}/{len(missing)}: {exc}")
 
     if not failed:
-        print(f"Uzbek translation completed with MyMemory: {len(missing)} fields.")
+        print(f"Uzbek translation completed with Microsoft Edge/MyMemory: {len(missing)} fields.")
         return
 
-    # Secondary fallback: Google batch translation. English publishing remains blocked
+    # Last fallback: Google batch translation. English publishing remains blocked
     # if both providers fail; never silently publish untranslated text.
     from deep_translator import GoogleTranslator
     translator=GoogleTranslator(source="auto", target="uz")
@@ -91,7 +136,7 @@ def prime_translation_cache(values, cache):
             last_error=exc
             print(f"Google fallback retry {attempt}/2: {exc}")
             if attempt<2: time.sleep(20*attempt)
-    raise SystemExit(f"Uzbek translation failed with both providers; refusing to publish English content: {last_error}")
+    raise SystemExit(f"Uzbek translation failed with all providers; refusing to publish English content: {last_error}")
 
 def normalize_text(value):
     return re.sub(r"[^a-z0-9]+", " ", str(value or "").lower()).strip()
