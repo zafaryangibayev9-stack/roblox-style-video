@@ -16,56 +16,119 @@
         ]
       },
       "wall": {
-        "color": "#64748b",
+        "color": "#334155",
         "width": 5.6,
-        "height": 3.2
+        "height": 2.8,
+        "material": "stone"
       },
       "parts": [
         {
-          "id": "landmark",
+          "id": "school_facade",
           "shape": "box",
           "pos": [
-            -1.35,
             0,
-            -0.85
+            0.72,
+            -1.02
           ],
           "size": [
-            0.75,
-            1.1,
-            0.35
+            2.65,
+            1.35,
+            0.22
           ],
-          "color": "#facc15",
+          "color": "#fef3c7",
+          "material": "stone"
+        },
+        {
+          "id": "school_roof",
+          "shape": "wedge",
+          "pos": [
+            0,
+            1.52,
+            -0.98
+          ],
+          "size": [
+            2.9,
+            0.55,
+            0.38
+          ],
+          "color": "#dc2626",
           "material": "smooth"
         },
         {
-          "id": "accent_prop",
+          "id": "school_door",
+          "shape": "box",
+          "pos": [
+            0.15,
+            0.35,
+            -0.77
+          ],
+          "size": [
+            0.48,
+            0.78,
+            0.06
+          ],
+          "color": "#92400e",
+          "material": "wood"
+        },
+        {
+          "id": "tree_trunk",
+          "shape": "cylinder",
+          "pos": [
+            -1.72,
+            0.55,
+            -0.55
+          ],
+          "radius": 0.14,
+          "height": 1.1,
+          "color": "#92400e",
+          "material": "wood"
+        },
+        {
+          "id": "tree_crown",
           "shape": "sphere",
           "pos": [
-            1.2,
-            1.05,
-            -0.8
+            -1.72,
+            1.35,
+            -0.55
           ],
-          "radius": 0.32,
-          "color": "#93c5fd",
-          "material": "neon"
+          "radius": 0.55,
+          "color": "#22c55e",
+          "material": "smooth"
         },
         {
-          "id": "scene_sign",
+          "id": "courtyard_bench",
           "shape": "box",
           "pos": [
-            0,
-            1.75,
-            -1
+            1.42,
+            0.24,
+            -0.42
           ],
           "size": [
-            1.5,
-            0.38,
-            0.08
+            0.82,
+            0.12,
+            0.28
           ],
-          "color": "#cbd5e1",
-          "material": "smooth"
+          "color": "#a16207",
+          "material": "wood"
+        },
+        {
+          "id": "school_flag",
+          "shape": "box",
+          "pos": [
+            1.85,
+            1.65,
+            -0.8
+          ],
+          "size": [
+            0.46,
+            0.26,
+            0.04
+          ],
+          "color": "#facc15",
+          "material": "fabric"
         }
-      ]
+      ],
+      "description": "A bright Roblox school courtyard with a school facade, red roof, entrance, leafy trees, benches and a flag."
     },
     "arcade_floor": {
       "base": "none",
@@ -83,54 +146,124 @@
       "wall": {
         "color": "#1e1b4b",
         "width": 5.6,
-        "height": 3.2
+        "height": 3.1,
+        "material": "matte"
       },
       "parts": [
         {
-          "id": "landmark",
+          "id": "arcade_machine_left",
           "shape": "box",
           "pos": [
             -1.35,
-            0,
+            0.62,
             -0.85
           ],
           "size": [
-            0.75,
-            1.1,
-            0.35
+            0.62,
+            1.22,
+            0.34
           ],
           "color": "#ec4899",
           "material": "smooth"
         },
         {
-          "id": "accent_prop",
-          "shape": "sphere",
+          "id": "arcade_screen_left",
+          "shape": "box",
           "pos": [
-            1.2,
-            1.05,
-            -0.8
+            -1.35,
+            0.94,
+            -0.65
           ],
-          "radius": 0.32,
-          "color": "#a78bfa",
-          "material": "neon"
+          "size": [
+            0.44,
+            0.42,
+            0.04
+          ],
+          "color": "#22d3ee",
+          "material": "screen"
         },
         {
-          "id": "scene_sign",
+          "id": "arcade_machine_center",
           "shape": "box",
           "pos": [
             0,
-            1.75,
+            0.68,
             -1
           ],
           "size": [
-            1.5,
-            0.38,
-            0.08
+            0.7,
+            1.32,
+            0.38
           ],
-          "color": "#475569",
+          "color": "#7c3aed",
+          "material": "smooth"
+        },
+        {
+          "id": "arcade_screen_center",
+          "shape": "box",
+          "pos": [
+            0,
+            1.02,
+            -0.78
+          ],
+          "size": [
+            0.5,
+            0.48,
+            0.04
+          ],
+          "color": "#a3e635",
+          "material": "screen"
+        },
+        {
+          "id": "arcade_machine_right",
+          "shape": "box",
+          "pos": [
+            1.35,
+            0.62,
+            -0.85
+          ],
+          "size": [
+            0.62,
+            1.22,
+            0.34
+          ],
+          "color": "#2563eb",
+          "material": "smooth"
+        },
+        {
+          "id": "arcade_screen_right",
+          "shape": "box",
+          "pos": [
+            1.35,
+            0.94,
+            -0.65
+          ],
+          "size": [
+            0.44,
+            0.42,
+            0.04
+          ],
+          "color": "#facc15",
+          "material": "screen"
+        },
+        {
+          "id": "prize_counter",
+          "shape": "box",
+          "pos": [
+            0,
+            -0.18,
+            -0.35
+          ],
+          "size": [
+            1.25,
+            0.22,
+            0.36
+          ],
+          "color": "#f472b6",
           "material": "smooth"
         }
-      ]
+      ],
+      "description": "A neon Roblox arcade with three colorful game cabinets, glowing screens, prize counter and token lights."
     },
     "beach_boardwalk": {
       "base": "none",
@@ -148,54 +281,104 @@
       "wall": {
         "color": "#0e7490",
         "width": 5.6,
-        "height": 3.2
+        "height": 2.7,
+        "material": "matte"
       },
       "parts": [
         {
-          "id": "landmark",
+          "id": "palm_trunk_left",
           "shape": "cylinder",
           "pos": [
-            -1.35,
-            0,
-            -0.85
+            -1.8,
+            0.72,
+            -0.9
           ],
-          "size": [
-            0.5,
-            1.35,
-            0.5
+          "radius": 0.12,
+          "height": 1.45,
+          "color": "#a16207",
+          "material": "wood"
+        },
+        {
+          "id": "palm_leaves_left",
+          "shape": "sphere",
+          "pos": [
+            -1.8,
+            1.55,
+            -0.9
           ],
-          "color": "#0ea5e9",
+          "radius": 0.48,
+          "color": "#16a34a",
           "material": "smooth"
         },
         {
-          "id": "accent_prop",
-          "shape": "sphere",
+          "id": "palm_trunk_right",
+          "shape": "cylinder",
           "pos": [
-            1.2,
-            1.05,
-            -0.8
+            1.78,
+            0.62,
+            -1
           ],
-          "radius": 0.32,
-          "color": "#7dd3fc",
-          "material": "neon"
+          "radius": 0.11,
+          "height": 1.25,
+          "color": "#92400e",
+          "material": "wood"
         },
         {
-          "id": "scene_sign",
+          "id": "palm_leaves_right",
+          "shape": "sphere",
+          "pos": [
+            1.78,
+            1.35,
+            -1
+          ],
+          "radius": 0.43,
+          "color": "#15803d",
+          "material": "smooth"
+        },
+        {
+          "id": "boardwalk",
           "shape": "box",
           "pos": [
             0,
-            1.75,
-            -1
+            -0.28,
+            -0.55
           ],
           "size": [
-            1.5,
-            0.38,
-            0.08
+            3,
+            0.16,
+            0.75
           ],
-          "color": "#fcd34d",
-          "material": "smooth"
+          "color": "#d6a15d",
+          "material": "wood"
+        },
+        {
+          "id": "beach_umbrella",
+          "shape": "cone",
+          "pos": [
+            0.95,
+            1.18,
+            -0.55
+          ],
+          "radius": 0.62,
+          "height": 0.48,
+          "radiusTop": 0.08,
+          "color": "#f97316",
+          "material": "fabric"
+        },
+        {
+          "id": "beach_ball",
+          "shape": "sphere",
+          "pos": [
+            -0.82,
+            0.1,
+            -0.28
+          ],
+          "radius": 0.24,
+          "color": "#facc15",
+          "material": "glossy"
         }
-      ]
+      ],
+      "description": "A sunny Roblox beach boardwalk with palm trees, striped umbrella, blue ocean horizon and beach ball."
     },
     "castle_gate": {
       "base": "none",
@@ -211,56 +394,114 @@
         ]
       },
       "wall": {
-        "color": "#6b21a8",
+        "color": "#57534e",
         "width": 5.6,
-        "height": 3.2
+        "height": 3.1,
+        "material": "stone"
       },
       "parts": [
         {
-          "id": "landmark",
+          "id": "castle_tower_left",
+          "shape": "cylinder",
+          "pos": [
+            -1.78,
+            1,
+            -0.9
+          ],
+          "radius": 0.38,
+          "height": 2,
+          "color": "#a8a29e",
+          "material": "stone"
+        },
+        {
+          "id": "castle_roof_left",
+          "shape": "cone",
+          "pos": [
+            -1.78,
+            2.15,
+            -0.9
+          ],
+          "radius": 0.48,
+          "height": 0.62,
+          "color": "#7c3aed",
+          "material": "smooth"
+        },
+        {
+          "id": "castle_tower_right",
+          "shape": "cylinder",
+          "pos": [
+            1.78,
+            1,
+            -0.9
+          ],
+          "radius": 0.38,
+          "height": 2,
+          "color": "#a8a29e",
+          "material": "stone"
+        },
+        {
+          "id": "castle_roof_right",
+          "shape": "cone",
+          "pos": [
+            1.78,
+            2.15,
+            -0.9
+          ],
+          "radius": 0.48,
+          "height": 0.62,
+          "color": "#7c3aed",
+          "material": "smooth"
+        },
+        {
+          "id": "castle_gate",
+          "shape": "box",
+          "pos": [
+            0,
+            0.72,
+            -0.72
+          ],
+          "size": [
+            1.35,
+            1.45,
+            0.16
+          ],
+          "color": "#78350f",
+          "material": "wood"
+        },
+        {
+          "id": "castle_banner_left",
           "shape": "box",
           "pos": [
             -1.35,
-            0,
-            -0.85
+            1.55,
+            -0.55
           ],
           "size": [
-            0.75,
-            1.1,
-            0.35
+            0.28,
+            0.65,
+            0.04
           ],
-          "color": "#f59e0b",
-          "material": "smooth"
+          "color": "#dc2626",
+          "material": "fabric"
         },
         {
-          "id": "accent_prop",
-          "shape": "sphere",
-          "pos": [
-            1.2,
-            1.05,
-            -0.8
-          ],
-          "radius": 0.32,
-          "color": "#c4b5fd",
-          "material": "neon"
-        },
-        {
-          "id": "scene_sign",
+          "id": "castle_banner_right",
           "shape": "box",
           "pos": [
-            0,
-            1.75,
-            -1
+            1.35,
+            1.55,
+            -0.55
           ],
           "size": [
-            1.5,
-            0.38,
-            0.08
+            0.28,
+            0.65,
+            0.04
           ],
-          "color": "#a8a29e",
-          "material": "smooth"
+          "color": "#facc15",
+          "material": "fabric"
         }
-      ]
+      ],
+      "description": "A fantasy Roblox castle entrance with stone towers, pointed roofs, a central gate and royal flags."
     },
     "forest_camp": {
       "base": "none",
@@ -276,56 +517,107 @@
         ]
       },
       "wall": {
-        "color": "#166534",
+        "color": "#14532d",
         "width": 5.6,
-        "height": 3.2
+        "height": 2.8,
+        "material": "matte"
       },
       "parts": [
         {
-          "id": "landmark",
-          "shape": "cylinder",
+          "id": "pine_left",
+          "shape": "cone",
           "pos": [
-            -1.35,
-            0,
-            -0.85
+            -1.75,
+            1,
+            -0.95
           ],
-          "size": [
-            0.5,
-            1.35,
-            0.5
-          ],
-          "color": "#854d0e",
+          "radius": 0.62,
+          "height": 2,
+          "color": "#15803d",
           "material": "smooth"
         },
         {
-          "id": "accent_prop",
-          "shape": "sphere",
+          "id": "pine_right",
+          "shape": "cone",
           "pos": [
-            1.2,
-            1.05,
-            -0.8
+            1.72,
+            0.92,
+            -0.9
           ],
-          "radius": 0.32,
-          "color": "#86efac",
-          "material": "neon"
+          "radius": 0.58,
+          "height": 1.85,
+          "color": "#166534",
+          "material": "smooth"
         },
         {
-          "id": "scene_sign",
+          "id": "camp_tent",
+          "shape": "cone",
+          "pos": [
+            0,
+            0.62,
+            -0.82
+          ],
+          "radius": 0.88,
+          "height": 1.22,
+          "color": "#f97316",
+          "material": "fabric"
+        },
+        {
+          "id": "tent_door",
           "shape": "box",
           "pos": [
             0,
-            1.75,
-            -1
+            0.38,
+            -0.32
           ],
           "size": [
-            1.5,
-            0.38,
-            0.08
+            0.32,
+            0.62,
+            0.04
           ],
-          "color": "#65a30d",
-          "material": "smooth"
+          "color": "#7c2d12",
+          "material": "fabric"
+        },
+        {
+          "id": "camp_log_left",
+          "shape": "cylinder",
+          "pos": [
+            -0.82,
+            0.12,
+            -0.25
+          ],
+          "radius": 0.12,
+          "height": 0.82,
+          "color": "#92400e",
+          "material": "wood"
+        },
+        {
+          "id": "camp_log_right",
+          "shape": "cylinder",
+          "pos": [
+            0.82,
+            0.12,
+            -0.25
+          ],
+          "radius": 0.12,
+          "height": 0.82,
+          "color": "#92400e",
+          "material": "wood"
+        },
+        {
+          "id": "campfire",
+          "shape": "sphere",
+          "pos": [
+            0,
+            -0.05,
+            -0.12
+          ],
+          "radius": 0.22,
+          "color": "#fb923c",
+          "material": "glow"
         }
-      ]
+      ],
+      "description": "A Roblox forest campsite with tall pine trees, a green tent, logs and a glowing campfire."
     },
     "snow_village": {
       "base": "none",
@@ -341,56 +633,128 @@
         ]
       },
       "wall": {
-        "color": "#64748b",
+        "color": "#94a3b8",
         "width": 5.6,
-        "height": 3.2
+        "height": 2.8,
+        "material": "ice"
       },
       "parts": [
         {
-          "id": "landmark",
-          "shape": "sphere",
-          "pos": [
-            -1.35,
-            0,
-            -0.85
-          ],
-          "size": [
-            0.75,
-            1.1,
-            0.35
-          ],
-          "color": "#38bdf8",
-          "material": "smooth"
-        },
-        {
-          "id": "accent_prop",
-          "shape": "sphere",
-          "pos": [
-            1.2,
-            1.05,
-            -0.8
-          ],
-          "radius": 0.32,
-          "color": "#e0f2fe",
-          "material": "neon"
-        },
-        {
-          "id": "scene_sign",
+          "id": "snow_house_left",
           "shape": "box",
           "pos": [
-            0,
-            1.75,
-            -1
+            -1.25,
+            0.58,
+            -0.92
           ],
           "size": [
-            1.5,
-            0.38,
-            0.08
+            1,
+            1.05,
+            0.35
           ],
-          "color": "#cbd5e1",
+          "color": "#e0f2fe",
           "material": "smooth"
+        },
+        {
+          "id": "snow_roof_left",
+          "shape": "wedge",
+          "pos": [
+            -1.25,
+            1.22,
+            -0.9
+          ],
+          "size": [
+            1.2,
+            0.42,
+            0.48
+          ],
+          "color": "#60a5fa",
+          "material": "ice"
+        },
+        {
+          "id": "snow_house_right",
+          "shape": "box",
+          "pos": [
+            1.25,
+            0.48,
+            -0.92
+          ],
+          "size": [
+            0.9,
+            0.86,
+            0.34
+          ],
+          "color": "#f8fafc",
+          "material": "smooth"
+        },
+        {
+          "id": "snow_roof_right",
+          "shape": "wedge",
+          "pos": [
+            1.25,
+            1,
+            -0.9
+          ],
+          "size": [
+            1.1,
+            0.38,
+            0.46
+          ],
+          "color": "#38bdf8",
+          "material": "ice"
+        },
+        {
+          "id": "fir_tree",
+          "shape": "cone",
+          "pos": [
+            -1.95,
+            0.7,
+            -0.55
+          ],
+          "radius": 0.42,
+          "height": 1.4,
+          "color": "#0f766e",
+          "material": "smooth"
+        },
+        {
+          "id": "snowman_body",
+          "shape": "sphere",
+          "pos": [
+            0.12,
+            0.18,
+            -0.35
+          ],
+          "radius": 0.28,
+          "color": "#ffffff",
+          "material": "ice"
+        },
+        {
+          "id": "snowman_head",
+          "shape": "sphere",
+          "pos": [
+            0.12,
+            0.55,
+            -0.35
+          ],
+          "radius": 0.19,
+          "color": "#ffffff",
+          "material": "ice"
+        },
+        {
+          "id": "winter_lamp",
+          "shape": "cylinder",
+          "pos": [
+            1.95,
+            0.7,
+            -0.55
+          ],
+          "radius": 0.08,
+          "height": 1.4,
+          "color": "#facc15",
+          "material": "glow"
         }
-      ]
+      ],
+      "description": "A snowy Roblox village with little cottages, icy roofs, fir trees, snowmen and blue winter lights."
     },
     "space_station": {
       "base": "none",
@@ -408,54 +772,113 @@
       "wall": {
         "color": "#0f172a",
         "width": 5.6,
-        "height": 3.2
+        "height": 3,
+        "material": "matte"
       },
       "parts": [
         {
-          "id": "landmark",
-          "shape": "cylinder",
-          "pos": [
-            -1.35,
-            0,
-            -0.85
-          ],
-          "size": [
-            0.5,
-            1.35,
-            0.5
-          ],
-          "color": "#22d3ee",
-          "material": "smooth"
-        },
-        {
-          "id": "accent_prop",
-          "shape": "sphere",
-          "pos": [
-            1.2,
-            1.05,
-            -0.8
-          ],
-          "radius": 0.32,
-          "color": "#64748b",
-          "material": "neon"
-        },
-        {
-          "id": "scene_sign",
+          "id": "control_console",
           "shape": "box",
           "pos": [
             0,
-            1.75,
-            -1
+            0.42,
+            -0.72
           ],
           "size": [
-            1.5,
-            0.38,
-            0.08
+            2.6,
+            0.82,
+            0.3
           ],
           "color": "#334155",
-          "material": "smooth"
+          "material": "metal"
+        },
+        {
+          "id": "console_screen",
+          "shape": "box",
+          "pos": [
+            0,
+            0.95,
+            -0.5
+          ],
+          "size": [
+            1.8,
+            0.52,
+            0.05
+          ],
+          "color": "#06b6d4",
+          "material": "screen"
+        },
+        {
+          "id": "reactor_core",
+          "shape": "sphere",
+          "pos": [
+            0,
+            1.65,
+            -0.9
+          ],
+          "radius": 0.38,
+          "color": "#22d3ee",
+          "material": "glow"
+        },
+        {
+          "id": "satellite_panel_left",
+          "shape": "box",
+          "pos": [
+            -1.85,
+            1.15,
+            -0.95
+          ],
+          "size": [
+            0.62,
+            0.9,
+            0.08
+          ],
+          "color": "#6366f1",
+          "material": "metal"
+        },
+        {
+          "id": "satellite_panel_right",
+          "shape": "box",
+          "pos": [
+            1.85,
+            1.15,
+            -0.95
+          ],
+          "size": [
+            0.62,
+            0.9,
+            0.08
+          ],
+          "color": "#6366f1",
+          "material": "metal"
+        },
+        {
+          "id": "planet_orb",
+          "shape": "sphere",
+          "pos": [
+            1.25,
+            2,
+            -1.1
+          ],
+          "radius": 0.32,
+          "color": "#f472b6",
+          "material": "glossy"
+        },
+        {
+          "id": "antenna",
+          "shape": "cylinder",
+          "pos": [
+            -1.2,
+            1.8,
+            -0.55
+          ],
+          "radius": 0.045,
+          "height": 0.9,
+          "color": "#cbd5e1",
+          "material": "metal"
         }
-      ]
+      ],
+      "description": "A futuristic Roblox space station with control consoles, glowing reactor core, satellite panels and planets."
     },
     "pirate_dock": {
       "base": "none",
@@ -471,56 +894,117 @@
         ]
       },
       "wall": {
-        "color": "#78350f",
+        "color": "#075985",
         "width": 5.6,
-        "height": 3.2
+        "height": 2.8,
+        "material": "matte"
       },
       "parts": [
         {
-          "id": "landmark",
+          "id": "ship_hull",
           "shape": "box",
           "pos": [
-            -1.35,
             0,
-            -0.85
+            0.28,
+            -0.82
           ],
           "size": [
-            0.75,
-            1.1,
-            0.35
+            2.5,
+            0.5,
+            0.62
           ],
-          "color": "#fbbf24",
-          "material": "smooth"
+          "color": "#78350f",
+          "material": "wood"
         },
         {
-          "id": "accent_prop",
-          "shape": "sphere",
+          "id": "ship_deck",
+          "shape": "box",
           "pos": [
-            1.2,
+            0,
+            0.58,
+            -0.78
+          ],
+          "size": [
+            2.1,
+            0.12,
+            0.48
+          ],
+          "color": "#a16207",
+          "material": "wood"
+        },
+        {
+          "id": "ship_mast",
+          "shape": "cylinder",
+          "pos": [
+            0.05,
+            1.45,
+            -0.9
+          ],
+          "radius": 0.07,
+          "height": 1.9,
+          "color": "#92400e",
+          "material": "wood"
+        },
+        {
+          "id": "ship_sail",
+          "shape": "wedge",
+          "pos": [
+            0.55,
+            1.42,
+            -0.88
+          ],
+          "size": [
+            1,
             1.05,
-            -0.8
-          ],
-          "radius": 0.32,
-          "color": "#fdba74",
-          "material": "neon"
-        },
-        {
-          "id": "scene_sign",
-          "shape": "box",
-          "pos": [
-            0,
-            1.75,
-            -1
-          ],
-          "size": [
-            1.5,
-            0.38,
             0.08
           ],
+          "color": "#fef3c7",
+          "material": "fabric"
+        },
+        {
+          "id": "dock_barrel_left",
+          "shape": "cylinder",
+          "pos": [
+            -1.55,
+            0.26,
+            -0.35
+          ],
+          "radius": 0.22,
+          "height": 0.52,
           "color": "#92400e",
-          "material": "smooth"
+          "material": "wood"
+        },
+        {
+          "id": "dock_barrel_right",
+          "shape": "cylinder",
+          "pos": [
+            1.55,
+            0.26,
+            -0.35
+          ],
+          "radius": 0.22,
+          "height": 0.52,
+          "color": "#a16207",
+          "material": "wood"
+        },
+        {
+          "id": "dock_plank",
+          "shape": "box",
+          "pos": [
+            0,
+            -0.3,
+            -0.2
+          ],
+          "size": [
+            3,
+            0.14,
+            0.8
+          ],
+          "color": "#b45309",
+          "material": "wood"
         }
-      ]
+      ],
+      "description": "A Roblox pirate harbor with a wooden ship hull, tall mast, cream sail, barrels and ocean water."
     },
     "museum_hall": {
       "base": "none",
@@ -538,54 +1022,118 @@
       "wall": {
         "color": "#78716c",
         "width": 5.6,
-        "height": 3.2
+        "height": 3.1,
+        "material": "stone"
       },
       "parts": [
         {
-          "id": "landmark",
-          "shape": "box",
+          "id": "museum_column_left",
+          "shape": "cylinder",
           "pos": [
-            -1.35,
-            0,
-            -0.85
-          ],
-          "size": [
-            0.75,
-            1.1,
-            0.35
-          ],
-          "color": "#a16207",
-          "material": "smooth"
-        },
-        {
-          "id": "accent_prop",
-          "shape": "sphere",
-          "pos": [
-            1.2,
+            -1.85,
             1.05,
-            -0.8
+            -0.95
           ],
-          "radius": 0.32,
-          "color": "#fef08a",
-          "material": "neon"
+          "radius": 0.2,
+          "height": 2.1,
+          "color": "#e7e5e4",
+          "material": "stone"
         },
         {
-          "id": "scene_sign",
+          "id": "museum_column_right",
+          "shape": "cylinder",
+          "pos": [
+            1.85,
+            1.05,
+            -0.95
+          ],
+          "radius": 0.2,
+          "height": 2.1,
+          "color": "#e7e5e4",
+          "material": "stone"
+        },
+        {
+          "id": "museum_frame_left",
           "shape": "box",
           "pos": [
-            0,
-            1.75,
-            -1
+            -0.95,
+            1.35,
+            -0.72
           ],
           "size": [
-            1.5,
-            0.38,
+            0.72,
+            0.78,
             0.08
           ],
-          "color": "#d6d3d1",
+          "color": "#b45309",
+          "material": "wood"
+        },
+        {
+          "id": "museum_art_left",
+          "shape": "box",
+          "pos": [
+            -0.95,
+            1.35,
+            -0.65
+          ],
+          "size": [
+            0.58,
+            0.64,
+            0.035
+          ],
+          "color": "#38bdf8",
           "material": "smooth"
+        },
+        {
+          "id": "museum_frame_right",
+          "shape": "box",
+          "pos": [
+            0.95,
+            1.35,
+            -0.72
+          ],
+          "size": [
+            0.72,
+            0.78,
+            0.08
+          ],
+          "color": "#b45309",
+          "material": "wood"
+        },
+        {
+          "id": "museum_art_right",
+          "shape": "box",
+          "pos": [
+            0.95,
+            1.35,
+            -0.65
+          ],
+          "size": [
+            0.58,
+            0.64,
+            0.035
+          ],
+          "color": "#a78bfa",
+          "material": "smooth"
+        },
+        {
+          "id": "museum_pedestal",
+          "shape": "box",
+          "pos": [
+            0,
+            0.36,
+            -0.35
+          ],
+          "size": [
+            0.62,
+            0.72,
+            0.48
+          ],
+          "color": "#d6d3d1",
+          "material": "stone"
         }
-      ]
+      ],
+      "description": "A grand Roblox museum with marble columns, framed exhibits, display pedestals and velvet ropes."
     },
     "sports_arena": {
       "base": "none",
@@ -603,54 +1151,114 @@
       "wall": {
         "color": "#1e293b",
         "width": 5.6,
-        "height": 3.2
+        "height": 3,
+        "material": "matte"
       },
       "parts": [
         {
-          "id": "landmark",
-          "shape": "cylinder",
-          "pos": [
-            -1.35,
-            0,
-            -0.85
-          ],
-          "size": [
-            0.5,
-            1.35,
-            0.5
-          ],
-          "color": "#ef4444",
-          "material": "smooth"
-        },
-        {
-          "id": "accent_prop",
-          "shape": "sphere",
-          "pos": [
-            1.2,
-            1.05,
-            -0.8
-          ],
-          "radius": 0.32,
-          "color": "#fca5a5",
-          "material": "neon"
-        },
-        {
-          "id": "scene_sign",
+          "id": "arena_scoreboard",
           "shape": "box",
           "pos": [
             0,
-            1.75,
+            1.95,
             -1
           ],
           "size": [
-            1.5,
-            0.38,
-            0.08
+            1.7,
+            0.62,
+            0.12
           ],
-          "color": "#475569",
+          "color": "#0f172a",
           "material": "smooth"
+        },
+        {
+          "id": "scoreboard_screen",
+          "shape": "box",
+          "pos": [
+            0,
+            1.95,
+            -0.91
+          ],
+          "size": [
+            1.35,
+            0.34,
+            0.04
+          ],
+          "color": "#22c55e",
+          "material": "screen"
+        },
+        {
+          "id": "goal_left_post",
+          "shape": "cylinder",
+          "pos": [
+            -1.25,
+            0.75,
+            -0.65
+          ],
+          "radius": 0.055,
+          "height": 1.5,
+          "color": "#f8fafc",
+          "material": "metal"
+        },
+        {
+          "id": "goal_right_post",
+          "shape": "cylinder",
+          "pos": [
+            1.25,
+            0.75,
+            -0.65
+          ],
+          "radius": 0.055,
+          "height": 1.5,
+          "color": "#f8fafc",
+          "material": "metal"
+        },
+        {
+          "id": "goal_crossbar",
+          "shape": "box",
+          "pos": [
+            0,
+            1.48,
+            -0.65
+          ],
+          "size": [
+            1.3,
+            0.07,
+            0.07
+          ],
+          "color": "#f8fafc",
+          "material": "metal"
+        },
+        {
+          "id": "arena_bleachers",
+          "shape": "box",
+          "pos": [
+            0,
+            0.25,
+            -1.2
+          ],
+          "size": [
+            2.8,
+            0.48,
+            0.25
+          ],
+          "color": "#2563eb",
+          "material": "smooth"
+        },
+        {
+          "id": "sports_ball",
+          "shape": "sphere",
+          "pos": [
+            0.9,
+            -0.12,
+            -0.2
+          ],
+          "radius": 0.23,
+          "color": "#f97316",
+          "material": "rubber"
         }
-      ]
+      ],
+      "description": "A Roblox sports arena with a scoreboard, goal frame, blue bleachers, court markings and a ball."
     },
     "candy_factory": {
       "base": "none",
@@ -668,54 +1276,108 @@
       "wall": {
         "color": "#9d174d",
         "width": 5.6,
-        "height": 3.2
+        "height": 3,
+        "material": "smooth"
       },
       "parts": [
         {
-          "id": "landmark",
+          "id": "candy_vat_left",
           "shape": "cylinder",
           "pos": [
-            -1.35,
-            0,
-            -0.85
+            -1.45,
+            0.62,
+            -0.88
           ],
-          "size": [
-            0.5,
-            1.35,
-            0.5
-          ],
+          "radius": 0.42,
+          "height": 1.25,
           "color": "#ec4899",
-          "material": "smooth"
+          "material": "glossy"
         },
         {
-          "id": "accent_prop",
-          "shape": "sphere",
+          "id": "candy_vat_right",
+          "shape": "cylinder",
           "pos": [
-            1.2,
-            1.05,
-            -0.8
+            1.45,
+            0.62,
+            -0.88
           ],
-          "radius": 0.32,
-          "color": "#f9a8d4",
-          "material": "neon"
+          "radius": 0.42,
+          "height": 1.25,
+          "color": "#8b5cf6",
+          "material": "glossy"
         },
         {
-          "id": "scene_sign",
+          "id": "factory_pipe",
+          "shape": "cylinder",
+          "pos": [
+            0,
+            1.5,
+            -0.98
+          ],
+          "radius": 0.12,
+          "height": 1.8,
+          "color": "#facc15",
+          "material": "metal"
+        },
+        {
+          "id": "conveyor_belt",
           "shape": "box",
           "pos": [
             0,
-            1.75,
-            -1
+            -0.22,
+            -0.42
           ],
           "size": [
-            1.5,
-            0.38,
+            2.7,
+            0.16,
+            0.55
+          ],
+          "color": "#475569",
+          "material": "metal"
+        },
+        {
+          "id": "giant_lollipop_stick",
+          "shape": "cylinder",
+          "pos": [
+            0.78,
+            0.65,
+            -0.25
+          ],
+          "radius": 0.045,
+          "height": 1.2,
+          "color": "#f8fafc",
+          "material": "smooth"
+        },
+        {
+          "id": "giant_lollipop",
+          "shape": "sphere",
+          "pos": [
+            0.78,
+            1.35,
+            -0.25
+          ],
+          "radius": 0.34,
+          "color": "#fb7185",
+          "material": "glossy"
+        },
+        {
+          "id": "candy_sign",
+          "shape": "box",
+          "pos": [
+            0,
+            2.15,
+            -0.92
+          ],
+          "size": [
+            1.8,
+            0.34,
             0.08
           ],
-          "color": "#fbcfe8",
-          "material": "smooth"
+          "color": "#f9a8d4",
+          "material": "neon"
         }
-      ]
+      ],
+      "description": "A colorful Roblox candy factory with striped vats, candy pipes, conveyor belt and giant lollipop decorations."
     },
     "rooftop_garden": {
       "base": "none",
@@ -733,54 +1395,126 @@
       "wall": {
         "color": "#365314",
         "width": 5.6,
-        "height": 3.2
+        "height": 2.8,
+        "material": "matte"
       },
       "parts": [
         {
-          "id": "landmark",
-          "shape": "cylinder",
+          "id": "planter_left",
+          "shape": "box",
           "pos": [
-            -1.35,
-            0,
-            -0.85
+            -1.45,
+            0.12,
+            -0.62
           ],
           "size": [
-            0.5,
-            1.35,
-            0.5
+            0.85,
+            0.28,
+            0.52
           ],
+          "color": "#92400e",
+          "material": "wood"
+        },
+        {
+          "id": "planter_right",
+          "shape": "box",
+          "pos": [
+            1.45,
+            0.12,
+            -0.62
+          ],
+          "size": [
+            0.85,
+            0.28,
+            0.52
+          ],
+          "color": "#92400e",
+          "material": "wood"
+        },
+        {
+          "id": "garden_shrub_left",
+          "shape": "sphere",
+          "pos": [
+            -1.45,
+            0.62,
+            -0.65
+          ],
+          "radius": 0.38,
+          "color": "#22c55e",
+          "material": "smooth"
+        },
+        {
+          "id": "garden_shrub_right",
+          "shape": "sphere",
+          "pos": [
+            1.45,
+            0.62,
+            -0.65
+          ],
+          "radius": 0.38,
           "color": "#16a34a",
           "material": "smooth"
         },
         {
-          "id": "accent_prop",
-          "shape": "sphere",
+          "id": "trellis_post_left",
+          "shape": "cylinder",
           "pos": [
-            1.2,
+            -1,
             1.05,
-            -0.8
+            -1
           ],
-          "radius": 0.32,
-          "color": "#bbf7d0",
-          "material": "neon"
+          "radius": 0.06,
+          "height": 2.1,
+          "color": "#a16207",
+          "material": "wood"
         },
         {
-          "id": "scene_sign",
+          "id": "trellis_post_right",
+          "shape": "cylinder",
+          "pos": [
+            1,
+            1.05,
+            -1
+          ],
+          "radius": 0.06,
+          "height": 2.1,
+          "color": "#a16207",
+          "material": "wood"
+        },
+        {
+          "id": "trellis_beam",
           "shape": "box",
           "pos": [
             0,
-            1.75,
+            2.08,
             -1
           ],
           "size": [
-            1.5,
-            0.38,
-            0.08
+            2.1,
+            0.1,
+            0.1
           ],
-          "color": "#65a30d",
-          "material": "smooth"
+          "color": "#a16207",
+          "material": "wood"
+        },
+        {
+          "id": "garden_bench",
+          "shape": "box",
+          "pos": [
+            0,
+            0.22,
+            -0.25
+          ],
+          "size": [
+            0.9,
+            0.12,
+            0.3
+          ],
+          "color": "#d97706",
+          "material": "wood"
         }
-      ]
+      ],
+      "description": "A sunny Roblox rooftop garden with raised planters, leafy plants, trellis, flowers and a small bench."
     },
     "underwater_lab": {
       "base": "none",
@@ -798,54 +1532,107 @@
       "wall": {
         "color": "#164e63",
         "width": 5.6,
-        "height": 3.2
+        "height": 3,
+        "material": "glass"
       },
       "parts": [
         {
-          "id": "landmark",
-          "shape": "sphere",
+          "id": "observation_window",
+          "shape": "cylinder",
           "pos": [
-            -1.35,
             0,
-            -0.85
-          ],
-          "size": [
-            0.75,
             1.1,
-            0.35
+            -1.1
           ],
-          "color": "#06b6d4",
-          "material": "smooth"
+          "radius": 1.05,
+          "height": 0.12,
+          "color": "#0e7490",
+          "material": "glass"
         },
         {
-          "id": "accent_prop",
-          "shape": "sphere",
-          "pos": [
-            1.2,
-            1.05,
-            -0.8
-          ],
-          "radius": 0.32,
-          "color": "#67e8f9",
-          "material": "neon"
-        },
-        {
-          "id": "scene_sign",
+          "id": "lab_console",
           "shape": "box",
           "pos": [
             0,
-            1.75,
-            -1
+            0.3,
+            -0.55
+          ],
+          "size": [
+            2.4,
+            0.62,
+            0.35
+          ],
+          "color": "#155e75",
+          "material": "metal"
+        },
+        {
+          "id": "lab_screen",
+          "shape": "box",
+          "pos": [
+            0,
+            0.75,
+            -0.34
           ],
           "size": [
             1.5,
-            0.38,
-            0.08
+            0.36,
+            0.04
           ],
-          "color": "#0891b2",
-          "material": "smooth"
+          "color": "#22d3ee",
+          "material": "screen"
+        },
+        {
+          "id": "bubble_left",
+          "shape": "sphere",
+          "pos": [
+            -1.55,
+            1.75,
+            -0.5
+          ],
+          "radius": 0.2,
+          "color": "#67e8f9",
+          "material": "glow"
+        },
+        {
+          "id": "bubble_right",
+          "shape": "sphere",
+          "pos": [
+            1.55,
+            1.45,
+            -0.5
+          ],
+          "radius": 0.28,
+          "color": "#67e8f9",
+          "material": "glow"
+        },
+        {
+          "id": "lab_pipe_left",
+          "shape": "cylinder",
+          "pos": [
+            -1.9,
+            0.8,
+            -0.9
+          ],
+          "radius": 0.09,
+          "height": 1.6,
+          "color": "#cbd5e1",
+          "material": "metal"
+        },
+        {
+          "id": "lab_pipe_right",
+          "shape": "cylinder",
+          "pos": [
+            1.9,
+            0.8,
+            -0.9
+          ],
+          "radius": 0.09,
+          "height": 1.6,
+          "color": "#cbd5e1",
+          "material": "metal"
         }
-      ]
+      ],
+      "description": "A deep-sea Roblox research lab with a giant observation window, glowing bubbles, pipes and science consoles."
     },
     "desert_market": {
       "base": "none",
@@ -863,54 +1650,115 @@
       "wall": {
         "color": "#92400e",
         "width": 5.6,
-        "height": 3.2
+        "height": 2.8,
+        "material": "stone"
       },
       "parts": [
         {
-          "id": "landmark",
+          "id": "market_stall_left",
           "shape": "box",
           "pos": [
-            -1.35,
-            0,
-            -0.85
+            -1.3,
+            0.45,
+            -0.72
           ],
           "size": [
-            0.75,
-            1.1,
-            0.35
+            1,
+            0.9,
+            0.38
           ],
-          "color": "#f97316",
-          "material": "smooth"
+          "color": "#b45309",
+          "material": "wood"
         },
         {
-          "id": "accent_prop",
-          "shape": "sphere",
+          "id": "market_awning_left",
+          "shape": "wedge",
           "pos": [
-            1.2,
-            1.05,
-            -0.8
+            -1.3,
+            1.08,
+            -0.72
           ],
-          "radius": 0.32,
-          "color": "#fcd34d",
-          "material": "neon"
+          "size": [
+            1.2,
+            0.34,
+            0.52
+          ],
+          "color": "#ef4444",
+          "material": "fabric"
         },
         {
-          "id": "scene_sign",
+          "id": "market_stall_right",
           "shape": "box",
           "pos": [
-            0,
-            1.75,
+            1.3,
+            0.45,
+            -0.72
+          ],
+          "size": [
+            1,
+            0.9,
+            0.38
+          ],
+          "color": "#a16207",
+          "material": "wood"
+        },
+        {
+          "id": "market_awning_right",
+          "shape": "wedge",
+          "pos": [
+            1.3,
+            1.08,
+            -0.72
+          ],
+          "size": [
+            1.2,
+            0.34,
+            0.52
+          ],
+          "color": "#facc15",
+          "material": "fabric"
+        },
+        {
+          "id": "clay_jar_left",
+          "shape": "cylinder",
+          "pos": [
+            -0.55,
+            0.2,
+            -0.28
+          ],
+          "radius": 0.2,
+          "height": 0.4,
+          "color": "#c2410c",
+          "material": "stone"
+        },
+        {
+          "id": "clay_jar_right",
+          "shape": "cylinder",
+          "pos": [
+            0.55,
+            0.2,
+            -0.28
+          ],
+          "radius": 0.2,
+          "height": 0.4,
+          "color": "#c2410c",
+          "material": "stone"
+        },
+        {
+          "id": "market_palm",
+          "shape": "cone",
+          "pos": [
+            1.95,
+            0.85,
             -1
           ],
-          "size": [
-            1.5,
-            0.38,
-            0.08
-          ],
-          "color": "#d97706",
+          "radius": 0.42,
+          "height": 1.7,
+          "color": "#16a34a",
           "material": "smooth"
         }
-      ]
+      ],
+      "description": "A warm Roblox desert bazaar with striped market awnings, stalls, clay jars, baskets and palm trees."
     },
     "music_stage": {
       "base": "none",
@@ -928,54 +1776,115 @@
       "wall": {
         "color": "#581c87",
         "width": 5.6,
-        "height": 3.2
+        "height": 3,
+        "material": "matte"
       },
       "parts": [
         {
-          "id": "landmark",
-          "shape": "cylinder",
-          "pos": [
-            -1.35,
-            0,
-            -0.85
-          ],
-          "size": [
-            0.5,
-            1.35,
-            0.5
-          ],
-          "color": "#d946ef",
-          "material": "smooth"
-        },
-        {
-          "id": "accent_prop",
-          "shape": "sphere",
-          "pos": [
-            1.2,
-            1.05,
-            -0.8
-          ],
-          "radius": 0.32,
-          "color": "#f0abfc",
-          "material": "neon"
-        },
-        {
-          "id": "scene_sign",
+          "id": "stage_platform",
           "shape": "box",
           "pos": [
             0,
-            1.75,
-            -1
+            -0.18,
+            -0.75
           ],
           "size": [
-            1.5,
-            0.38,
-            0.08
+            2.9,
+            0.3,
+            0.8
           ],
           "color": "#7e22ce",
           "material": "smooth"
+        },
+        {
+          "id": "speaker_left",
+          "shape": "box",
+          "pos": [
+            -1.75,
+            0.75,
+            -0.82
+          ],
+          "size": [
+            0.55,
+            1.5,
+            0.38
+          ],
+          "color": "#111827",
+          "material": "rubber"
+        },
+        {
+          "id": "speaker_right",
+          "shape": "box",
+          "pos": [
+            1.75,
+            0.75,
+            -0.82
+          ],
+          "size": [
+            0.55,
+            1.5,
+            0.38
+          ],
+          "color": "#111827",
+          "material": "rubber"
+        },
+        {
+          "id": "stage_screen",
+          "shape": "box",
+          "pos": [
+            0,
+            1.65,
+            -1.05
+          ],
+          "size": [
+            2.2,
+            0.78,
+            0.08
+          ],
+          "color": "#c026d3",
+          "material": "neon"
+        },
+        {
+          "id": "spotlight_left",
+          "shape": "cone",
+          "pos": [
+            -1.15,
+            2,
+            -0.45
+          ],
+          "radius": 0.32,
+          "height": 0.7,
+          "color": "#f0abfc",
+          "material": "glow"
+        },
+        {
+          "id": "spotlight_right",
+          "shape": "cone",
+          "pos": [
+            1.15,
+            2,
+            -0.45
+          ],
+          "radius": 0.32,
+          "height": 0.7,
+          "color": "#67e8f9",
+          "material": "glow"
+        },
+        {
+          "id": "microphone_stand",
+          "shape": "cylinder",
+          "pos": [
+            0.25,
+            0.48,
+            -0.22
+          ],
+          "radius": 0.035,
+          "height": 0.9,
+          "color": "#cbd5e1",
+          "material": "metal"
         }
-      ]
+      ],
+      "description": "A Roblox concert stage with raised platform, speaker towers, spotlights, microphone and purple neon panels."
     },
     "mountain_cabin": {
       "base": "none",
@@ -993,54 +1902,112 @@
       "wall": {
         "color": "#44403c",
         "width": 5.6,
-        "height": 3.2
+        "height": 3,
+        "material": "stone"
       },
       "parts": [
         {
-          "id": "landmark",
+          "id": "cabin_body",
           "shape": "box",
           "pos": [
-            -1.35,
             0,
-            -0.85
+            0.62,
+            -0.92
           ],
           "size": [
-            0.75,
-            1.1,
-            0.35
+            1.9,
+            1.18,
+            0.42
           ],
-          "color": "#0f766e",
-          "material": "smooth"
+          "color": "#92400e",
+          "material": "wood"
         },
         {
-          "id": "accent_prop",
-          "shape": "sphere",
-          "pos": [
-            1.2,
-            1.05,
-            -0.8
-          ],
-          "radius": 0.32,
-          "color": "#bfdbfe",
-          "material": "neon"
-        },
-        {
-          "id": "scene_sign",
-          "shape": "box",
+          "id": "cabin_roof",
+          "shape": "wedge",
           "pos": [
             0,
-            1.75,
+            1.42,
+            -0.9
+          ],
+          "size": [
+            2.2,
+            0.7,
+            0.58
+          ],
+          "color": "#57534e",
+          "material": "stone"
+        },
+        {
+          "id": "cabin_door",
+          "shape": "box",
+          "pos": [
+            0.25,
+            0.35,
+            -0.66
+          ],
+          "size": [
+            0.42,
+            0.72,
+            0.05
+          ],
+          "color": "#451a03",
+          "material": "wood"
+        },
+        {
+          "id": "pine_left",
+          "shape": "cone",
+          "pos": [
+            -1.85,
+            0.9,
             -1
           ],
-          "size": [
-            1.5,
-            0.38,
-            0.08
-          ],
-          "color": "#78716c",
+          "radius": 0.5,
+          "height": 1.8,
+          "color": "#166534",
           "material": "smooth"
+        },
+        {
+          "id": "pine_right",
+          "shape": "cone",
+          "pos": [
+            1.85,
+            0.9,
+            -1
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "color": "#15803d",
+          "material": "smooth"
+        },
+        {
+          "id": "mountain_peak_left",
+          "shape": "cone",
+          "pos": [
+            -1,
+            1.85,
+            -1.25
+          ],
+          "radius": 0.75,
+          "height": 1.4,
+          "color": "#94a3b8",
+          "material": "stone"
+        },
+        {
+          "id": "mountain_peak_right",
+          "shape": "cone",
+          "pos": [
+            1,
+            1.85,
+            -1.3
+          ],
+          "radius": 0.8,
+          "height": 1.55,
+          "color": "#64748b",
+          "material": "stone"
         }
-      ]
+      ],
+      "description": "A cozy Roblox mountain cabin with timber walls, steep roof, pine trees and distant snowy peaks."
     }
   },
   "stories": [
