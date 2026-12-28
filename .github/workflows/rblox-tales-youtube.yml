@@ -15,10 +15,11 @@ on:
         options: [unlisted, private, public]
         default: unlisted
   schedule:
-    - cron: "0 21 * * *"
-    - cron: "0 0 * * *"
-    - cron: "0 9 * * *"
-    - cron: "0 18 * * *"
+    # Uzbekistan time (UTC+5): 09:00, 13:00, 18:00, 21:00
+    - cron: "0 4 * * *"
+    - cron: "0 8 * * *"
+    - cron: "0 13 * * *"
+    - cron: "0 16 * * *"
 permissions:
   contents: write
 concurrency:
