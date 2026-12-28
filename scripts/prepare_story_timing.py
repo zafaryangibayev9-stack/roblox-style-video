@@ -14,26 +14,40 @@ ENGINE_HISTORY_URL="https://raw.githubusercontent.com/zafaryangibayev9-stack/Rob
 def translate_uz(value, cache):
     source=str(value or "").strip()
     if not source: return source
-    if source in cache: return cache[source]
+    if source not in cache:
+        raise RuntimeError("Translation cache was not primed for: "+source[:80])
+    return cache[source]
+
+def prime_translation_cache(values, cache):
+    # Translate the whole selected story in ONE request. Calling Google once
+    # per title/beat/caption triggers 429s on shared GitHub-hosted runner IPs.
+    sources=list(dict.fromkeys(str(x or "").strip() for x in values if str(x or "").strip()))
+    missing=[x for x in sources if x not in cache]
+    if not missing: return
     from deep_translator import GoogleTranslator
     translator=GoogleTranslator(source="auto", target="uz")
+    marker="\n\nRBLOX_ITEM_BOUNDARY_7F3A9C\n\n"
+    payload=marker.join(missing)
     last_error=None
-    # Google Translate throttles shared CI runner IPs; space requests well below
-    # its published limit and use exponential backoff for transient 429/5xx errors.
-    for attempt in range(1, 6):
+    for attempt in range(1, 4):
         try:
-            time.sleep(2.0)
-            translated=translator.translate(source)
+            translated=translator.translate(payload)
             if not translated or not translated.strip():
                 raise RuntimeError("Translator returned empty Uzbek text")
-            cache[source]=translated.strip()
-            return cache[source]
+            parts=translated.split(marker)
+            if len(parts)!=len(missing):
+                raise RuntimeError(f"Batch translation boundaries changed ({len(parts)} for {len(missing)} items)")
+            for original, result in zip(missing, parts):
+                result=result.strip()
+                if not result: raise RuntimeError("Translator returned an empty story field")
+                cache[original]=result
+            print(f"Uzbek translation: {len(missing)} text fields translated in one request.")
+            return
         except Exception as exc:
             last_error=exc
-            print(f"Uzbek translation retry {attempt}/5: {exc}")
-            if attempt < 5:
-                time.sleep(min(60, 5 * (2 ** (attempt - 1))))
-    raise SystemExit(f"Uzbek translation failed after 5 attempts; refusing to publish English content: {last_error}")
+            print(f"Uzbek batch translation retry {attempt}/3: {exc}")
+            if attempt < 3: time.sleep(30 * attempt)
+    raise SystemExit(f"Uzbek batch translation failed; refusing to publish English content: {last_error}")
 
 def normalize_text(value):
     return re.sub(r"[^a-z0-9]+", " ", str(value or "").lower()).strip()
@@ -99,19 +113,21 @@ for previous in engine_history:
 if not 0<=part<len(parts): raise SystemExit("Saved story part index is invalid")
 narration=parts[part]
 translation_cache={}
-title_uz=translate_uz(story["title"], translation_cache)
 hook_source=story.get("hook",story["title"].upper()) if part==0 else f"PART {part+1}: {story['title'].upper()}"
-hook_uz=translate_uz(hook_source, translation_cache)
-narration_uz=translate_uz(narration, translation_cache)
 beat_lines=sentences(narration)
 beats=(beat_lines+story.get("beats",[]))[:4]
 while len(beats)<4: beats.append(narration)
-beats_uz=[translate_uz(x, translation_cache) for x in beats]
 defaults={"chat":["WAIT!","LOOK!","NO WAY!","LET'S GO!"],"poses":["idle","run","recoil","cheer"],"expressions":["shocked","angry","shocked","grin"]}
 values={}
 for key,fallback in defaults.items():
     values[key]=list(story.get(key,fallback))[:4]
     while len(values[key])<4: values[key].append(fallback[len(values[key])])
+caps=list(story.get("captions",[]))
+prime_translation_cache([story["title"],hook_source,narration,*beats,*values["chat"],*caps], translation_cache)
+title_uz=translate_uz(story["title"], translation_cache)
+hook_uz=translate_uz(hook_source, translation_cache)
+narration_uz=translate_uz(narration, translation_cache)
+beats_uz=[translate_uz(x, translation_cache) for x in beats]
 values_uz={key:[translate_uz(x, translation_cache) for x in items] for key,items in values.items()}
 route=list(story.get("sceneRoute",[]))
 if len(route)<4 or len(set(route[:4]))!=4: raise SystemExit("Story must use four different locations: "+story["id"])
@@ -149,7 +165,6 @@ for i,shot in enumerate(shots[:4]):
     shot["cameraEn"]=f"{cameras[i]} framing in a clearly recognizable {backdrop.replace('_',' ')} set"
     shot["faceEn"]="Mo and Noob react naturally to the story with expressive classic Roblox faces."
     shot["chatEn"]=values_uz["chat"][i]
-    caps=list(story.get("captions",[]))
     shot["caption"]=translate_uz(caps[i], translation_cache) if i<len(caps) else " ".join(beats_uz[i].split()[:6]).upper()
     shot["camera"]={"preset":cameras[i]}
     shot.pop("interaction",None); shot.pop("props",None)
